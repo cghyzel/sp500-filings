@@ -3,6 +3,8 @@
 Every public SEC filing by S&P 500 companies, explained and summarized weekly, published at
 **https://cghyzel.github.io/sp500-filings/** in the same style as [cghyzel.github.io](https://cghyzel.github.io/).
 
+<img src="docs/demo.gif" width="320" alt="The site on a phone: this week's major developments, a Broadcom earnings summary, then the filing's own page with links to EDGAR.">
+
 - **Weekly digest** of major developments, ranked from 8-K items, form types and summary importance.
 - **One-paragraph summaries** of 10-K and 10-Q reports, written by Claude Sonnet after reading the whole document
   (checked against the cover page before saving), and of earnings releases;
