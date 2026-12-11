@@ -1,0 +1,46 @@
+{
+ "week": "2026-W40",
+ "label": "28 Sep – 2 Oct 2026",
+ "days": [
+  "2026-09-28",
+  "2026-09-29",
+  "2026-09-30",
+  "2026-10-01",
+  "2026-10-02"
+ ],
+ "accs": [
+  "0001628280-26-064366",
+  "0001628280-26-063820",
+  "0001193125-26-410213"
+ ],
+ "count": 742,
+ "by_form": {
+  "144": 5,
+  "4": 22,
+  "424B2": 600,
+  "424B3": 45,
+  "FWP": 66,
+  "8-K": 2,
+  "SCHEDULE 13D/A": 1,
+  "SCHEDULE 13G/A": 1
+ },
+ "by_ticker": {
+  "META": 3,
+  "JPM": 717,
+  "GOOGL": 8,
+  "AAPL": 10,
+  "BRK.B": 2,
+  "TSLA": 2
+ },
+ "by_day": {
+  "2026-09-28": 72,
+  "2026-09-29": 188,
+  "2026-09-30": 98,
+  "2026-10-01": 86,
+  "2026-10-02": 298
+ },
+ "ai": true,
+ "headline": "Tesla reports Q3 deliveries and a new material agreement",
+ "summary": "Tesla delivered 486,532 vehicles and produced 464,391 in the third quarter, and deployed 13.7 GWh of energy storage [0].\n\nTesla also reported entering into and terminating material agreements and taking on a new direct financial obligation [1].\n\nJPMorgan Chase amended its Schedule 13D on its stake in BlackRock MuniHoldings Fund [2].",
+ "model": "claude-opus-5-5"
+}

@@ -1,0 +1,50 @@
+{
+ "week": "2026-W50",
+ "label": "7–11 Dec 2026",
+ "days": [
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "accs": [
+  "0001730168-26-000089",
+  "0001045810-26-000101",
+  "0000019617-26-000424",
+  "0001628280-26-077948",
+  "0001045810-26-000100"
+ ],
+ "count": 444,
+ "by_form": {
+  "144": 4,
+  "PX14A6G": 1,
+  "8-K": 6,
+  "424B3": 47,
+  "424B2": 340,
+  "FWP": 23,
+  "4": 21,
+  "3": 1,
+  "10-Q": 1
+ },
+ "by_ticker": {
+  "NVDA": 10,
+  "MSFT": 14,
+  "META": 3,
+  "TSLA": 3,
+  "JPM": 412,
+  "AVGO": 1,
+  "AAPL": 1
+ },
+ "by_day": {
+  "2026-12-07": 87,
+  "2026-12-08": 98,
+  "2026-12-09": 72,
+  "2026-12-10": 102,
+  "2026-12-11": 85
+ },
+ "ai": true,
+ "headline": "Broadcom's AI revenue soars; Nvidia's 10-Q flags material weaknesses",
+ "summary": "Broadcom's fiscal fourth-quarter revenue rose 97% to $35.4 billion as AI semiconductor revenue reached $22.3 billion, up 245%, and it raised its quarterly dividend to $0.72 [0].\n\nNvidia's delayed 10-Q confirmed revenue of $115.8 billion, up 103%, but disclosed material weaknesses and CEO-related probes. It repurchased $22.2 billion of stock and raised its quarterly dividend to $0.25 [1].\n\nJPMorgan Chase, Meta Platforms and Nvidia each reported director or officer changes [2] [3] [4].",
+ "model": "claude-opus-5-5"
+}

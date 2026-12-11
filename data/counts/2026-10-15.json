@@ -1,0 +1,16 @@
+{
+ "total": 118,
+ "by_form": {
+  "4": 4,
+  "424B2": 94,
+  "424B3": 6,
+  "FWP": 8,
+  "SCHEDULE 13G/A": 6
+ },
+ "by_ticker": {
+  "GOOGL": 1,
+  "AAPL": 1,
+  "JPM": 115,
+  "MSFT": 1
+ }
+}

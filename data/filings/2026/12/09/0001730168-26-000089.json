@@ -1,0 +1,72 @@
+{
+ "acc": "0001730168-26-000089",
+ "cik": 1730168,
+ "ticker": "AVGO",
+ "company": "Broadcom",
+ "form": "8-K",
+ "date": "2026-12-09",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
+ "items": [
+  "2.02",
+  "8.01",
+  "9.01"
+ ],
+ "period": "2026-12-09",
+ "primary": "avgo-20261209.htm",
+ "filers": [
+  {
+   "name": "Broadcom Inc.",
+   "role": "Filer",
+   "cik": 1730168,
+   "file_no": "001-38449"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "avgo-20261209.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "avgo-11012026x8kxex99.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001730168-26-000089.txt",
+   "type": "",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission files archive",
+   "name": "0001730168-26-000089.zip",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+ "headline": "Broadcom Q4 revenue rises 97% to $35.4 billion; dividend raised to $0.72",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [],
+ "summary": "Broadcom reported fourth-quarter fiscal 2026 revenue (quarter ended November 1, 2026) of $35.4 billion, up 97% from $18.0 billion a year earlier. Semiconductor solutions revenue rose 140% to $26.5 billion, and the CEO said AI semiconductor revenue reached $22.3 billion, up 245%. Infrastructure software grew 28% to $8.9 billion. GAAP operating income was $19.4 billion (up 159%), GAAP net income $15.7 billion (up 85%) and GAAP diluted EPS $3.22 (up 85%). Non-GAAP diluted EPS was $3.91, up 101% by the table (the company's CFO cited 100%). Free cash flow was $13.3 billion, up 79%. For the full year, revenue was $106.5 billion (up 67%), GAAP net income $45.5 billion and GAAP diluted EPS $9.31 versus $4.77.\n\nFor the first quarter of fiscal 2027, Broadcom guided to revenue of about $38.7 billion, up 100% year over year, with non-GAAP operating income near 66% of revenue, and expects AI semiconductor revenue of $26.0 billion. The board declared a quarterly dividend of $0.72 per share, 11% above the prior $0.65, payable December 31, 2026 to holders of record December 21. It also authorized up to $20 billion of share repurchases through December 31, 2027, with no obligation to buy any amount. In fiscal 2026 the company repurchased $8.5 billion of stock under its program and paid $12.4 billion in dividends. Cash was $28.6 billion, and long-term debt fell to $57.2 billion from $62.0 billion with no short-term debt. Trade receivables grew to $19.9 billion from $7.1 billion. The release reports no restatements, material weaknesses or going-concern language.",
+ "importance": 4,
+ "tags": [
+  "earnings",
+  "AI semiconductors",
+  "dividend",
+  "share repurchase",
+  "guidance"
+ ],
+ "model": "claude-sonnet-5-5"
+}

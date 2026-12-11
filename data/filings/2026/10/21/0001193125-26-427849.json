@@ -1,0 +1,22 @@
+{
+ "acc": "0001193125-26-427849",
+ "cik": 789019,
+ "ticker": "MSFT",
+ "company": "Microsoft",
+ "form": "DEF 14A",
+ "date": "2026-10-21",
+ "category": "proxy",
+ "form_desc": "Definitive proxy statement: executive pay, director elections, shareholder proposals.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/0001193125-26-427849-index.htm",
+ "items": [],
+ "period": "2026-12-08",
+ "primary": "d61756ddef14a.htm",
+ "filers": [],
+ "documents": [],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm",
+ "headline": "Definitive proxy statement: executive pay, director elections, shareholder proposals",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

@@ -1,0 +1,27 @@
+{
+ "acc": "0001193125-26-438017",
+ "cik": 1326801,
+ "ticker": "META",
+ "company": "Meta Platforms",
+ "form": "8-K",
+ "date": "2026-10-29",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/0001193125-26-438017-index.htm",
+ "items": [
+  "1.01",
+  "3.03",
+  "5.03",
+  "9.01"
+ ],
+ "period": "2026-10-26",
+ "primary": "d183592d8k.htm",
+ "filers": [],
+ "documents": [],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm",
+ "headline": "Entry into a material agreement; Changes to security holders' rights; Bylaw, charter or fiscal-year change",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

@@ -1,0 +1,240 @@
+{
+ "acc": "0000320193-26-000026",
+ "cik": 320193,
+ "ticker": "AAPL",
+ "company": "Apple Inc.",
+ "form": "10-K",
+ "date": "2026-11-03",
+ "category": "periodic",
+ "form_desc": "Annual report: business, risk factors, MD&A and audited financial statements.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.htm",
+ "items": [],
+ "period": "2026-09-26",
+ "primary": "aapl-20260926.htm",
+ "filers": [
+  {
+   "name": "Apple Inc.",
+   "role": "Filer",
+   "cik": 320193,
+   "file_no": "001-36743"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-K",
+   "name": "aapl-20260926.htm",
+   "type": "10-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-4.1",
+   "name": "a10-kexhibit4109262026.htm",
+   "type": "EX-4.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-10.13",
+   "name": "a10-kexhibit101309262026.htm",
+   "type": "EX-10.13",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-10.14",
+   "name": "a10-kexhibit101409262026.htm",
+   "type": "EX-10.14",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-10.15",
+   "name": "a10-kexhibit101509262026.htm",
+   "type": "EX-10.15",
+   "table": "doc"
+  },
+  {
+   "seq": "6",
+   "desc": "EX-10.16",
+   "name": "a10-kexhibit101609262026.htm",
+   "type": "EX-10.16",
+   "table": "doc"
+  },
+  {
+   "seq": "7",
+   "desc": "EX-19.1",
+   "name": "a10-kexhibit1919262026.htm",
+   "type": "EX-19.1",
+   "table": "doc"
+  },
+  {
+   "seq": "8",
+   "desc": "EX-21.1",
+   "name": "a10-kexhibit21109262026.htm",
+   "type": "EX-21.1",
+   "table": "doc"
+  },
+  {
+   "seq": "9",
+   "desc": "EX-23.1",
+   "name": "a10-kexhibit23109262026.htm",
+   "type": "EX-23.1",
+   "table": "doc"
+  },
+  {
+   "seq": "10",
+   "desc": "EX-31.1",
+   "name": "a10-kexhibit31109262026.htm",
+   "type": "EX-31.1",
+   "table": "doc"
+  },
+  {
+   "seq": "11",
+   "desc": "EX-31.2",
+   "name": "a10-kexhibit31209262026.htm",
+   "type": "EX-31.2",
+   "table": "doc"
+  },
+  {
+   "seq": "12",
+   "desc": "EX-32.1",
+   "name": "a10-kexhibit32109262026.htm",
+   "type": "EX-32.1",
+   "table": "doc"
+  },
+  {
+   "seq": "18",
+   "desc": "",
+   "name": "aapl-20260926_g1.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "19",
+   "desc": "",
+   "name": "aapl-20260926_g2.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "20",
+   "desc": "",
+   "name": "image_0.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0000320193-26-000026.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+ "headline": "Apple fiscal 2026 revenue up 15% to $478.8B on iPhone strength",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0000320193-26-000024",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-11-02"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "unit": "USD",
+   "value": 478834000000,
+   "period_end": "2026-09-26",
+   "days": 363,
+   "prior": 416161000000,
+   "change_pct": 15.1
+  },
+  {
+   "label": "Operating income",
+   "concept": "OperatingIncomeLoss",
+   "unit": "USD",
+   "value": 158063000000,
+   "period_end": "2026-09-26",
+   "days": 363,
+   "prior": 133050000000,
+   "change_pct": 18.8
+  },
+  {
+   "label": "Net income",
+   "concept": "NetIncomeLoss",
+   "unit": "USD",
+   "value": 132175000000,
+   "period_end": "2026-09-26",
+   "days": 363,
+   "prior": 112010000000,
+   "change_pct": 18.0
+  },
+  {
+   "label": "Diluted EPS",
+   "concept": "EarningsPerShareDiluted",
+   "unit": "USD/shares",
+   "value": 8.98,
+   "period_end": "2026-09-26",
+   "days": 363,
+   "prior": 7.46,
+   "change_pct": 20.4
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": 145097000000,
+   "period_end": "2026-09-26",
+   "days": 363,
+   "prior": 111482000000,
+   "change_pct": 30.2
+  }
+ ],
+ "summary": "Apple reported fiscal 2026 net sales of $478.83B, up 15.1%, with operating income of $158.06B (+18.8%), net income of $132.18B (+18.0%) and diluted EPS of $8.98 (+20.4%). Operating cash flow was $145.10B (+30.2%). iPhone sales rose 21% to $254.1B on higher Pro model sales, Services grew 13% to $123.3B led by advertising and cloud services, Mac rose 13%, and Greater China grew 28%. Gross margin percentage rose to 48.8% from 46.9%, helped by product mix and tariff refunds after a February 2026 Supreme Court ruling struck down certain tariffs, partly offset by higher memory costs. R&D rose 32% to $45.8B, driven by infrastructure costs including AI investment. The company says supply constraints and rising costs for advanced semiconductors, memory and storage are expected to intensify for memory and storage, and that gross margins face volatility and downward pressure. It repurchased $85.8B of stock, paid $15.7B in dividends, announced a new $100B repurchase program in April 2026, raised the quarterly dividend to $0.27, and cut term debt to $78.1B; capital spending was $9.0B. Inventories rose to $14.5B from $5.7B. Notable disclosures: the Supreme Court will review the civil contempt standard in the Epic Games case, EU Digital Markets Act and DOJ antitrust matters continue, and risk factors expanded on AI. Auditors issued unqualified opinions and controls were effective.",
+ "importance": 3,
+ "tags": [
+  "iPhone",
+  "Services",
+  "Buybacks",
+  "Tariffs",
+  "AI spending"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "Apple Inc.",
+  "form": "10-K",
+  "period_end": "2026-09-26",
+  "sections_read": [
+   "Part I, Item 1. Business",
+   "Item 1A. Risk Factors",
+   "Item 1B. Unresolved Staff Comments",
+   "Item 1C. Cybersecurity",
+   "Item 2. Properties",
+   "Item 3. Legal Proceedings",
+   "Item 4. Mine Safety Disclosures",
+   "Part II, Item 5. Market for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities",
+   "Item 6. [Reserved]",
+   "Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "Item 7A. Quantitative and Qualitative Disclosures About Market Risk",
+   "Item 8. Financial Statements and Supplementary Data",
+   "Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure",
+   "Item 9A. Controls and Procedures",
+   "Item 9B. Other Information",
+   "Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections",
+   "Part III, Items 10-14",
+   "Part IV, Item 15. Exhibit and Financial Statement Schedules",
+   "Item 16. Form 10-K Summary",
+   "Signatures"
+  ],
+  "chars": 234231,
+  "truncated": false
+ }
+}

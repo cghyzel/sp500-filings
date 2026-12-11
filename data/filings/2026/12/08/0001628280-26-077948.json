@@ -1,0 +1,24 @@
+{
+ "acc": "0001628280-26-077948",
+ "cik": 1326801,
+ "ticker": "META",
+ "company": "Meta Platforms",
+ "form": "8-K",
+ "date": "2026-12-08",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.htm",
+ "items": [
+  "5.02"
+ ],
+ "period": "2026-12-03",
+ "primary": "meta-20261203.htm",
+ "filers": [],
+ "documents": [],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+ "headline": "Director or officer changes",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

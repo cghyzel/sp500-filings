@@ -1,0 +1,58 @@
+{
+ "week": "2026-W45",
+ "label": "2–6 Nov 2026",
+ "days": [
+  "2026-11-02",
+  "2026-11-03",
+  "2026-11-04",
+  "2026-11-05",
+  "2026-11-06"
+ ],
+ "accs": [
+  "0000320193-26-000024",
+  "0000320193-26-000026",
+  "0001628280-26-069523",
+  "0001193125-26-448357"
+ ],
+ "count": 724,
+ "by_form": {
+  "144": 4,
+  "424B2": 563,
+  "424B5": 5,
+  "424B8": 2,
+  "8-K": 5,
+  "DEF 14C": 1,
+  "DEFA14A": 2,
+  "DEFA14C": 1,
+  "FWP": 72,
+  "10-K": 1,
+  "10-Q": 1,
+  "13F-HR": 2,
+  "4": 7,
+  "424B3": 53,
+  "144/A": 1,
+  "SCHEDULE 13G/A": 4
+ },
+ "by_ticker": {
+  "META": 14,
+  "JPM": 687,
+  "MSFT": 4,
+  "GOOGL": 5,
+  "AAPL": 6,
+  "TSLA": 2,
+  "AMZN": 4,
+  "BRK.B": 1,
+  "NVDA": 1
+ },
+ "by_day": {
+  "2026-11-02": 107,
+  "2026-11-03": 321,
+  "2026-11-04": 117,
+  "2026-11-05": 99,
+  "2026-11-06": 80
+ },
+ "ai": true,
+ "headline": "Apple's fiscal 2026 revenue climbs 15% to $478.8 billion",
+ "summary": "Apple's September-quarter revenue rose 12% to $114.5 billion on iPhone and Mac, with record Services revenue of $31.6 billion [0]. Its 10-K showed fiscal 2026 revenue up 15% to $478.8 billion and net income up 18% to $132.2 billion, with iPhone sales up 21% and gross margin helped by tariff refunds [1].\n\nJPMorgan Chase's 10-Q confirmed third-quarter net income of $15.3 billion, up 6%, and noted $658 million of securities losses from portfolio repositioning [2].\n\nMicrosoft reported a director or officer change [3].",
+ "model": "claude-opus-5-5"
+}

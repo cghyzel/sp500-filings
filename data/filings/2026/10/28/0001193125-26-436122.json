@@ -1,0 +1,71 @@
+{
+ "acc": "0001193125-26-436122",
+ "cik": 789019,
+ "ticker": "MSFT",
+ "company": "Microsoft",
+ "form": "8-K",
+ "date": "2026-10-28",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/0001193125-26-436122-index.htm",
+ "items": [
+  "2.02",
+  "9.01"
+ ],
+ "period": "2026-10-28",
+ "primary": "msft-20261028.htm",
+ "filers": [
+  {
+   "name": "MICROSOFT CORP",
+   "role": "Filer",
+   "cik": 789019,
+   "file_no": "001-37845"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "msft-20261028.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "msft-ex99_1.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001193125-26-436122.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
+ "headline": "Microsoft Q1 FY2027 revenue rises 19% to $92.3 billion; Azure up 48%",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0001193125-26-436133",
+   "rel": "Full report",
+   "form": "10-Q",
+   "date": "2026-10-28"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "Microsoft reported results for the quarter ended September 30, 2026. Revenue was $92.3 billion, up 19%, and operating income was $45.9 billion, up 21%. GAAP net income was $36.6 billion, up 32%, with diluted EPS of $4.92, up 32%. Excluding the impact of OpenAI investments, non-GAAP net income was $36.4 billion and EPS $4.89, both up 18%. The comparison is flattered by the prior year, when OpenAI investment losses reduced net income by $3.1 billion; this year they added $207 million. Microsoft Cloud revenue was $63.9 billion, up 30%, and Azure revenue rose 48%. Commercial remaining performance obligation grew 73% to $677 billion. Agents and Infra revenue was $76.8 billion, up 25%, while Devices and Consumer revenue was $15.5 billion, down 3%, with Windows OEM and Devices down 22%.\n\nCapital spending was heavy: additions to property and equipment were $39.4 billion, versus $19.4 billion a year earlier, while operating cash flow was $58.0 billion, up from $45.1 billion. Microsoft returned $10.2 billion to shareholders through dividends and share repurchases ($6.8 billion in dividends and $4.4 billion in repurchases per the cash flow statement) and repaid $4.9 billion of debt. Cash and short-term investments were $64.5 billion, down from $76.8 billion at June 30, 2026. The release gives no numerical outlook, saying guidance will be provided on the earnings call. Its forward-looking statements cite risks including competition, large cloud and AI investments that may not earn expected returns, and infrastructure and capacity constraints. The text contains no restatement, material weakness or going-concern language.",
+ "importance": 3,
+ "tags": [
+  "earnings",
+  "Azure",
+  "AI capex",
+  "Microsoft Cloud",
+  "OpenAI"
+ ],
+ "model": "claude-sonnet-5-5"
+}

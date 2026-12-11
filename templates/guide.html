@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% block title %}Filing guide{% endblock %}
+{% block description %}What every SEC filing by an S&amp;P 500 company is, in plain English.{% endblock %}
+{% block main %}
+<section aria-labelledby="h1">
+  <h1 id="h1">Filing guide</h1>
+  <p class="bio">Every document on this site is filed with the U.S. Securities and Exchange Commission and is public on <a href="https://www.sec.gov/edgar/search/">EDGAR</a>. This guide explains what each kind of filing is and why it matters.</p>
+  <ul class="chips toc">{% for k, v in categories.items() %}<li><a href="#{{ k }}">{{ v }}</a></li>{% endfor %}<li><a href="#reference">Reference table</a></li></ul>
+</section>
+
+<section id="periodic" aria-labelledby="h-periodic">
+  <h2 id="h-periodic">Periodic reports</h2>
+  <h3>10-K: annual report</h3>
+  <p>The most complete picture of a company. Large companies file it within 60 days of fiscal year-end. Its main parts:</p>
+  <ul class="bullets">
+    <li><strong>Item 1, Business:</strong> what the company does, its segments, competition and employees.</li>
+    <li><strong>Item 1A, Risk Factors:</strong> everything management thinks could hurt the company. Year-over-year changes are worth watching.</li>
+    <li><strong>Item 1C, Cybersecurity:</strong> how cyber risk is managed (required since 2023).</li>
+    <li><strong>Item 3, Legal Proceedings:</strong> major lawsuits.</li>
+    <li><strong>Item 7, MD&amp;A</strong> (Management's Discussion and Analysis): management's explanation of results, trends, liquidity and outlook; usually the most informative section.</li>
+    <li><strong>Item 7A, Market risk:</strong> exposure to interest rates, currencies and commodities.</li>
+    <li><strong>Item 8, Financial statements:</strong> audited income statement, balance sheet, cash flows and notes, with the auditor's report.</li>
+    <li><strong>Item 9A, Controls:</strong> a "material weakness" here is a red flag.</li>
+    <li><strong>Part III:</strong> executive pay and governance, usually incorporated from the proxy statement.</li>
+  </ul>
+  <h3>10-Q: quarterly report</h3>
+  <p>Filed for Q1 to Q3 (the 10-K covers Q4) within 40 days of quarter-end: unaudited financials, MD&amp;A, legal updates and any new risk factors.</p>
+  <h3>Amendments (10-K/A, 10-Q/A)</h3>
+  <p>Correct or add to an earlier report. Often routine (for example adding Part III); serious when they restate the financials.</p>
+  <h3>NT 10-K and NT 10-Q: late filing notices</h3>
+  <p>The company will miss its deadline. Rare for large companies and usually a warning sign.</p>
+  <h3>Others</h3>
+  <p><strong>11-K</strong>: annual report of an employee stock or 401(k) plan. <strong>SD</strong>: conflict-minerals and resource-payment disclosures, due by May 31. <strong>ARS</strong>: the glossy annual report sent to shareholders. <strong>20-F, 40-F, 6-K</strong>: the equivalents for foreign issuers.</p>
+</section>
+
+<section id="current" aria-labelledby="h-current">
+  <h2 id="h-current">Current reports: Form 8-K</h2>
+  <p>Filed within 4 business days of a material event. Each lists numbered Items saying what happened:</p>
+  <table class="data">
+    <thead><tr><th>Item</th><th>Meaning</th></tr></thead>
+    <tbody>{% for k, v in items_8k.items() %}<tr><td class="nowrap">{{ k }}</td><td>{{ v }}</td></tr>{% endfor %}</tbody>
+  </table>
+  <p>The ones that usually matter most: <strong>2.02</strong> (earnings, with the press release as Exhibit 99.1), <strong>5.02</strong> (CEO or CFO changes), <strong>1.01</strong> and <strong>2.01</strong> (deals signed and closed), <strong>2.05</strong> (layoffs and restructuring), <strong>1.05</strong> (cyber incidents) and <strong>4.02</strong> (restatements). An <strong>8-K/A</strong> amends an earlier 8-K, often to add an acquired company's financials.</p>
+</section>
+
+<section id="proxy" aria-labelledby="h-proxy">
+  <h2 id="h-proxy">Proxy and shareholder votes</h2>
+  <p><strong>DEF 14A</strong>, the definitive proxy statement, comes before the annual meeting: executive pay tables (Compensation Discussion and Analysis, CEO pay ratio, pay versus performance), director nominees, auditor fees, shareholder proposals and the say-on-pay vote. <strong>PRE 14A</strong> is a preliminary proxy for unusual votes; <strong>DEFA14A</strong> is additional material (letters, presentations, proxy-fight rebuttals); <strong>DEFM14A</strong> is a merger proxy; <strong>PX14A6G</strong> is an investor publicly urging a vote.</p>
+</section>
+
+<section id="insider" aria-labelledby="h-insider">
+  <h2 id="h-insider">Insider trading and ownership</h2>
+  <p><strong>Form 3</strong>: an insider's initial holdings, within 10 days of becoming an officer, director or 10% owner. <strong>Form 4</strong>: any change in holdings, within 2 business days; the most common filing. Transaction codes: <strong>P</strong> open-market purchase (the most informative), <strong>S</strong> sale, <strong>A</strong> grant, <strong>M</strong> option exercise, <strong>F</strong> shares withheld for tax, <strong>G</strong> gift. A 10b5-1 note means the trade was scheduled in advance. <strong>Form 5</strong>: an annual catch-up. <strong>Form 144</strong>: notice of an insider's intent to sell restricted or control stock, often followed by a Form 4.</p>
+  <p><strong>Schedule 13D</strong>: anyone buying more than 5% with intent to influence or control (activists), within 5 business days; Item 4 states their plans. <strong>Schedule 13G</strong>: the short form for passive holders such as index funds. <strong>13F-HR</strong>: quarterly holdings of institutional managers.</p>
+  <p>This site doesn't list insider forms; each company page links to its Form 4 filings on EDGAR.</p>
+</section>
+
+<section id="offering" aria-labelledby="h-offering">
+  <h2 id="h-offering">Securities offerings</h2>
+  <p><strong>S-3 / S-3ASR</strong>: a shelf registration letting the company sell stock or debt quickly later; ASR takes effect immediately for large issuers. <strong>424B2, 424B3, 424B5, 424B7</strong>: prospectus supplements giving the terms of an actual sale off the shelf, meaning a new bond or stock deal has priced. Banks file hundreds of 424B2s a month for structured notes. <strong>FWP</strong>: term sheets and offering marketing. <strong>S-1</strong>: a full registration (IPOs, spinoffs). <strong>S-8</strong>: stock for employee plans. <strong>POS AM / POSASR</strong>: amendments to registrations.</p>
+</section>
+
+<section id="deal" aria-labelledby="h-deal">
+  <h2 id="h-deal">Mergers, tender offers and spinoffs</h2>
+  <p><strong>S-4</strong>: registers stock issued in a merger. <strong>425</strong>: communications about a pending deal. <strong>SC TO-T / SC TO-I</strong>: tender offers by a third party or by the company itself (often a buyback). <strong>SC 14D9</strong>: the target's recommendation. <strong>SC 13E3</strong>: going private. <strong>Form 10 (10-12B)</strong>: registers a spinoff's stock.</p>
+</section>
+
+<section id="other" aria-labelledby="h-other">
+  <h2 id="h-other">Other filings</h2>
+  <p><strong>8-A12B</strong>: registers securities on an exchange. <strong>25 / 25-NSE</strong>: delisting, typically after a merger or redemption. <strong>15</strong>: ends SEC reporting. <strong>CORRESP / UPLOAD</strong>: letters between the company and SEC staff, published after a review closes; they show what the SEC questioned. Common exhibits: EX-99 press releases, EX-10 material contracts, EX-21 subsidiaries, EX-31/32 CEO and CFO certifications, EX-101 XBRL financial data.</p>
+</section>
+
+<section id="reference" aria-labelledby="h-ref">
+  <h2 id="h-ref">Reference table</h2>
+  <p class="muted">On this site, <strong>major reports</strong> (10-K, 10-Q, 20-F, 40-F and earnings 8-Ks) get a page and an AI summary: one paragraph written from the full report for 10-K and 10-Q filings. <strong>Notable events</strong> (for example 8-Ks on deals or leadership changes, activist stakes, late-filing notices, mergers and proxy statements) are listed with a link to EDGAR. Everything else is on EDGAR via each company page.</p>
+  <table class="data">
+    <thead><tr><th>Form</th><th>What it is</th><th>On this site</th></tr></thead>
+    <tbody>{% for f, (cat, tier, desc) in forms_table.items() %}<tr id="{{ f | form_slug }}"><td class="nowrap"><strong>{{ f }}</strong></td><td>{{ desc }}</td><td>{{ "Summarized" if tier == "major" else ("Notable event" if f in notable_forms else "Linked on EDGAR") }}</td></tr>{% endfor %}</tbody>
+  </table>
+</section>
+{% endblock %}

@@ -1,0 +1,22 @@
+{
+ "acc": "0001045810-26-000095",
+ "cik": 1045810,
+ "ticker": "NVDA",
+ "company": "Nvidia",
+ "form": "NT 10-Q",
+ "date": "2026-12-04",
+ "category": "periodic",
+ "form_desc": "Notice of late quarterly report; often a warning sign.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm",
+ "items": [],
+ "period": "2026-12-04",
+ "primary": "q3fy27nt10-q.htm",
+ "filers": [],
+ "documents": [],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+ "headline": "Notice of late quarterly report; often a warning sign",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

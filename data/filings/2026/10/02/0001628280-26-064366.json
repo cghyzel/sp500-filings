@@ -1,0 +1,71 @@
+{
+ "acc": "0001628280-26-064366",
+ "cik": 1318605,
+ "ticker": "TSLA",
+ "company": "Tesla, Inc.",
+ "form": "8-K",
+ "date": "2026-10-02",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/0001628280-26-064366-index.htm",
+ "items": [
+  "2.02",
+  "9.01"
+ ],
+ "period": "2026-10-02",
+ "primary": "tsla-20261002.htm",
+ "filers": [
+  {
+   "name": "Tesla, Inc.",
+   "role": "Filer",
+   "cik": 1318605,
+   "file_no": "001-34756"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "tsla-20261002.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "exhibit991111111.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001628280-26-064366.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm",
+ "headline": "Tesla reports Q3 2026 deliveries of 486,532 vehicles and 13.7 GWh storage",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0001628280-26-066775",
+   "rel": "Full report",
+   "form": "10-Q",
+   "date": "2026-10-22"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "Tesla furnished an 8-K under Item 2.02 attaching a press release on its third quarter 2026 production, deliveries and deployments. In the quarter, Tesla produced 464,391 vehicles and delivered 486,532. Model 3/Y accounted for 457,387 produced and 478,237 delivered, while other models accounted for 7,004 produced and 8,295 delivered. The release also states that Tesla deployed 13.7 GWh of energy storage products. A column for vehicles subject to operating lease accounting shows 1% for Model 3/Y, 4% for other models and 1% in total. The excerpt provides no year-over-year comparisons, so none are given here.\n\nThe filing contains no net income, revenue or cash flow figures, and no guidance, risk factor changes, capital allocation items, legal or regulatory matters, or red flags. Tesla notes that deliveries and storage deployments are only two measures of financial performance and should not be relied on as an indicator of quarterly financial results, which depend on factors such as average selling price, cost of sales and foreign exchange, to be disclosed in the 10-Q for the quarter ended September 30, 2026. Tesla said it will post its full Q3 2026 financial results after market close on October 21, 2026, with a live webcast at 4:30 p.m. Central Time. Item 9.01 lists the press release as Exhibit 99.1.",
+ "importance": 3,
+ "tags": [
+  "deliveries",
+  "production",
+  "energy storage",
+  "Q3 2026",
+  "earnings date"
+ ],
+ "model": "claude-sonnet-5-5"
+}

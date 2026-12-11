@@ -1,0 +1,200 @@
+{
+ "acc": "0001628280-26-069523",
+ "cik": 19617,
+ "ticker": "JPM",
+ "company": "JPMorgan Chase",
+ "form": "10-Q",
+ "date": "2026-11-03",
+ "category": "periodic",
+ "form_desc": "Quarterly report: unaudited financials, MD&A and updates for Q1-Q3.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/0001628280-26-069523-index.htm",
+ "items": [],
+ "period": "2026-09-30",
+ "primary": "jpm-20260930.htm",
+ "filers": [
+  {
+   "name": "JPMORGAN CHASE & CO",
+   "role": "Filer",
+   "cik": 19617,
+   "file_no": "001-05805"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-Q",
+   "name": "jpm-20260930.htm",
+   "type": "10-Q",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-15",
+   "name": "corpq32026exhibit15.htm",
+   "type": "EX-15",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-22",
+   "name": "corpq32026exhibit22.htm",
+   "type": "EX-22",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-31.1",
+   "name": "corpq32026exhibit311.htm",
+   "type": "EX-31.1",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-31.2",
+   "name": "corpq32026exhibit312.htm",
+   "type": "EX-31.2",
+   "table": "doc"
+  },
+  {
+   "seq": "6",
+   "desc": "EX-32",
+   "name": "corpq32026exhibit32.htm",
+   "type": "EX-32",
+   "table": "doc"
+  },
+  {
+   "seq": "12",
+   "desc": "",
+   "name": "jpm-20260930_g1.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "13",
+   "desc": "",
+   "name": "jpm-20260930_g2.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "14",
+   "desc": "",
+   "name": "jpm-20260930_g3.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "15",
+   "desc": "",
+   "name": "jpm-20260930_g4.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "16",
+   "desc": "",
+   "name": "jpm-20260930_g5.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "17",
+   "desc": "",
+   "name": "newlogo.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001628280-26-069523.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/jpm-20260930.htm",
+ "headline": "JPMorgan Q3 net income rises 6% to $15.3 billion",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0001628280-26-065582",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-10-13"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "RevenuesNetOfInterestExpense",
+   "unit": "USD",
+   "value": 50172000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 46427000000,
+   "change_pct": 8.1
+  },
+  {
+   "label": "Net income",
+   "concept": "NetIncomeLoss",
+   "unit": "USD",
+   "value": 15305000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 14393000000,
+   "change_pct": 6.3
+  },
+  {
+   "label": "Diluted EPS",
+   "concept": "EarningsPerShareDiluted",
+   "unit": "USD/shares",
+   "value": 5.57,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 5.07,
+   "change_pct": 9.9
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": -203883000000,
+   "period_end": "2026-09-30",
+   "days": 272,
+   "prior": -267506000000,
+   "change_pct": 23.8
+  }
+ ],
+ "summary": "JPMorgan Chase reported third-quarter 2026 net revenue of $50.17 billion, up 8.1%, and net income of $15.30 billion, up 6.3%, or $5.57 per diluted share, up 9.9%. Net interest income rose 13% to $27.0 billion on higher Markets income, deposits, card balances and wholesale loans, while Markets revenue grew 15% to $10.3 billion. Noninterest expense rose 12% to $27.3 billion, and the provision for credit losses fell to $2.7 billion from $3.4 billion. Results included $658 million of investment securities losses from portfolio repositioning. For the nine months, net income was $52.95 billion, helped by a $4.6 billion Visa share gain in the second quarter. Operating cash flow was negative $203.88 billion for the nine months, driven by growth in trading assets. Management expects fourth-quarter net interest income of about $28 billion and full-year 2026 net interest income of about $106.2 billion. The quarterly dividend was raised to $1.65 per share from $1.50. A new $50 billion buyback took effect July 1, but only $1.06 billion of shares were repurchased in the third quarter, versus $8.3 billion a year earlier. The common equity Tier 1 ratio was 14.0%, down from 14.8% a year ago. Litigation includes a lawsuit by President Trump against the bank and its CEO and Russian court judgments; reasonably possible losses above reserves are put at up to $1.3 billion.",
+ "importance": 3,
+ "tags": [
+  "earnings",
+  "banking",
+  "capital",
+  "buybacks",
+  "litigation"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "JPMorgan Chase & Co.",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "sections_read": [
+   "Part I, Item 1. Financial Statements",
+   "Part I, Item 2. Management's Discussion and Analysis",
+   "Part I, Item 3. Quantitative and Qualitative Disclosures About Market Risk",
+   "Part I, Item 4. Controls and Procedures",
+   "Part II, Item 1. Legal Proceedings",
+   "Part II, Item 1A. Risk Factors",
+   "Part II, Item 2. Unregistered Sales of Equity Securities and Use of Proceeds",
+   "Part II, Item 3. Defaults Upon Senior Securities",
+   "Part II, Item 4. Mine Safety Disclosures",
+   "Part II, Item 5. Other Information",
+   "Part II, Item 6. Exhibits"
+  ],
+  "chars": 648626,
+  "truncated": false
+ }
+}

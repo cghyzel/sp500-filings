@@ -1,0 +1,24 @@
+{
+ "acc": "0001193125-26-448357",
+ "cik": 789019,
+ "ticker": "MSFT",
+ "company": "Microsoft",
+ "form": "8-K",
+ "date": "2026-11-05",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/0001193125-26-448357-index.htm",
+ "items": [
+  "5.02"
+ ],
+ "period": "2026-11-04",
+ "primary": "d177209d8k.htm",
+ "filers": [],
+ "documents": [],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm",
+ "headline": "Director or officer changes",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

@@ -1,0 +1,87 @@
+{
+ "acc": "0001628280-26-066700",
+ "cik": 1326801,
+ "ticker": "META",
+ "company": "Meta Platforms",
+ "form": "8-K",
+ "date": "2026-10-21",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/0001628280-26-066700-index.htm",
+ "items": [
+  "1.01",
+  "2.02",
+  "8.01",
+  "9.01"
+ ],
+ "period": "2026-10-19",
+ "primary": "meta-20261019.htm",
+ "filers": [
+  {
+   "name": "Meta Platforms, Inc.",
+   "role": "Filer",
+   "cik": 1326801,
+   "file_no": "001-35551"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "meta-20261019.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-10.1",
+   "name": "meta10202026-ex101.htm",
+   "type": "EX-10.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-99.1",
+   "name": "meta-09302026xexhibit991.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "7",
+   "desc": "",
+   "name": "meta-20261019_g1.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001628280-26-066700.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-20261019.htm",
+ "headline": "Meta Q3 revenue rises 26% to $64.6B; board creates non-voting Class C stock",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0001628280-26-066773",
+   "rel": "Full report",
+   "form": "10-Q",
+   "date": "2026-10-22"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "Meta reported third quarter 2026 revenue of $64.60 billion, up 26% year-over-year on both a reported and constant currency basis. Ad impressions rose 10% and the average price per ad rose 14%. Family daily active people averaged 3.64 billion in September, up 3%. Costs and expenses rose 68% to $51.61 billion, including a $9.89 billion charge for an August 2026 agreement with 52 state attorneys general over teen mental health litigation, which provides for payments of up to about $18.59 billion. Income from operations fell 37% to $12.99 billion, operating margin was 20% versus 40%, and net income was $9.86 billion (up 264%) with diluted EPS of $3.83 (up 265%); the prior-year quarter had a very high 87% tax rate. Excluding the charge, diluted EPS would have been $7.40. Capital expenditures were $34.91 billion, and free cash flow was negative $2.12 billion.\n\nThe filing also reports that the board approved a recapitalization creating non-voting Class C common stock, effective January 19, 2027, with a one-time stock dividend of one Class C share per Class A and Class B share. Meta expects Class A to trade as if split two-for-one, and the stock dividend does not change voting power. A Founder Alignment Agreement with Mark Zuckerberg restricts sales of 80% of his Class C shares unless his voting power falls correspondingly. For Q4 2026, Meta guides revenue of $73-76 billion, full-year expenses of $175-179 billion, and capex of $135-145 billion. It flags continued youth-related legal scrutiny and several trials in the coming months. No buybacks occurred in the quarter; dividends and equivalents were $1.36 billion.",
+ "importance": 4,
+ "tags": [
+  "earnings",
+  "recapitalization",
+  "Class C stock",
+  "legal settlement",
+  "capex"
+ ],
+ "model": "claude-sonnet-5-5"
+}

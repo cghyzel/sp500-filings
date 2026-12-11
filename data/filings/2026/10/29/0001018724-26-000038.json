@@ -1,0 +1,85 @@
+{
+ "acc": "0001018724-26-000038",
+ "cik": 1018724,
+ "ticker": "AMZN",
+ "company": "Amazon",
+ "form": "8-K",
+ "date": "2026-10-29",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/0001018724-26-000038-index.htm",
+ "items": [
+  "2.02",
+  "9.01"
+ ],
+ "period": "2026-10-29",
+ "primary": "amzn-20261029.htm",
+ "filers": [
+  {
+   "name": "AMAZON COM INC",
+   "role": "Filer",
+   "cik": 1018724,
+   "file_no": "001-43202"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "amzn-20261029.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "amzn-20260930xex991.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-99.2",
+   "name": "amzn-20260930xex992.htm",
+   "type": "EX-99.2",
+   "table": "doc"
+  },
+  {
+   "seq": "8",
+   "desc": "",
+   "name": "amazon_logo.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001018724-26-000038.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm",
+ "headline": "Amazon Q3 sales up 12% to $201.9B; AWS grows 39%, operating margin 13.9%",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0001018724-26-000040",
+   "rel": "Full report",
+   "form": "10-Q",
+   "date": "2026-10-30"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "Amazon reported third quarter 2026 results in an 8-K earnings release. Net sales rose 12% to $201.9 billion from $180.2 billion a year earlier (13% excluding foreign exchange). Prime Day moved into Q2 this year, and the company said that shift cost roughly 400 basis points of Q3 growth. Operating income rose to $28.1 billion from $17.4 billion, a 13.9% margin. AWS sales grew 39% to $46.0 billion with operating income of $17.8 billion, versus $11.4 billion. North America sales rose 6% to $112.9 billion with operating income of $8.7 billion, and International sales rose 5% to $43.1 billion with operating income of $1.6 billion. Net income fell to $20.7 billion, or $1.89 per diluted share, from $21.2 billion, or $1.95, mainly because Q3 2025 included $9.5 billion of pre-tax gains on Anthropic investments.\n\nTrailing twelve-month operating cash flow rose 29% to $168.3 billion, but free cash flow was an outflow of $42.4 billion, compared with an inflow of $14.8 billion a year earlier. Purchases of property and equipment, net of proceeds and incentives, rose $94.8 billion, mainly for artificial intelligence. Long-term debt rose to $173.1 billion from $65.6 billion at year-end 2025, with $130.0 billion of long-term debt proceeds over the twelve months. For Q4 2026, Amazon guided to net sales of $240.0 billion to $247.0 billion (12% to 16% growth) and operating income of $28.5 billion to $33.5 billion, versus $25.0 billion a year earlier. It continues to expect about $220 billion of 2026 cash capital expenditures. The filing contains no restatement, material weakness or going-concern language.",
+ "importance": 4,
+ "tags": [
+  "earnings",
+  "AWS",
+  "AI capex",
+  "free cash flow",
+  "debt"
+ ],
+ "model": "claude-sonnet-5-5"
+}

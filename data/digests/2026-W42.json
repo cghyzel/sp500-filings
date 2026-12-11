@@ -1,0 +1,44 @@
+{
+ "week": "2026-W42",
+ "label": "12–16 Oct 2026",
+ "days": [
+  "2026-10-12",
+  "2026-10-13",
+  "2026-10-14",
+  "2026-10-15",
+  "2026-10-16"
+ ],
+ "accs": [
+  "0001628280-26-065582"
+ ],
+ "count": 409,
+ "by_form": {
+  "144": 2,
+  "4/A": 1,
+  "424B2": 345,
+  "424B3": 14,
+  "8-K": 2,
+  "FWP": 17,
+  "SCHEDULE 13G": 6,
+  "SCHEDULE 13G/A": 16,
+  "4": 6
+ },
+ "by_ticker": {
+  "META": 2,
+  "NVDA": 1,
+  "JPM": 401,
+  "MSFT": 2,
+  "GOOGL": 1,
+  "AAPL": 2
+ },
+ "by_day": {
+  "2026-10-13": 117,
+  "2026-10-14": 93,
+  "2026-10-15": 118,
+  "2026-10-16": 81
+ },
+ "ai": true,
+ "headline": "JPMorgan opens earnings season with Q3 profit up 6%",
+ "summary": "JPMorgan Chase reported third-quarter net income of $15.3 billion, or $5.57 per share, up from $14.4 billion. Revenue rose 8% to $50.9 billion on 13% higher net interest income and a 15% rise in markets revenue, while expenses grew 12% and credit-loss provisions fell to $2.7 billion [0].",
+ "model": "claude-opus-5-5"
+}

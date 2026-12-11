@@ -1,0 +1,71 @@
+{
+ "acc": "0001193125-26-452530",
+ "cik": 1067983,
+ "ticker": "BRK.B",
+ "company": "Berkshire Hathaway",
+ "form": "8-K",
+ "date": "2026-11-09",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/0001193125-26-452530-index.htm",
+ "items": [
+  "2.02",
+  "9.01"
+ ],
+ "period": "2026-11-07",
+ "primary": "brka-20261107.htm",
+ "filers": [
+  {
+   "name": "BERKSHIRE HATHAWAY INC",
+   "role": "Filer",
+   "cik": 1067983,
+   "file_no": "001-14905"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "brka-20261107.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "brka-ex99_1.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001193125-26-452530.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-20261107.htm",
+ "headline": "Berkshire Q3 operating earnings fall 6% to $12.7 billion; buybacks reach $9.6 billion",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0001193125-26-452412",
+   "rel": "Full report",
+   "form": "10-Q",
+   "date": "2026-11-09"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "Berkshire Hathaway furnished its November 7, 2026 earnings release for the third quarter and first nine months ended September 30, 2026. Third-quarter net earnings attributable to shareholders were $22.1 billion, down from $30.8 billion a year earlier, mainly because investment gains fell to $9.4 billion from $17.3 billion. Operating earnings, which exclude investment gains and losses, were $12.7 billion versus $13.5 billion. Insurance underwriting earnings dropped to $1.35 billion from $2.37 billion, and insurance investment income fell to $2.73 billion from $3.18 billion. BNSF rose to $1.73 billion from $1.45 billion, Berkshire Hathaway Energy to $1.61 billion from $1.49 billion, and manufacturing, service and retailing to $4.04 billion from $3.62 billion. For the nine months, net earnings were $57.9 billion versus $47.8 billion, and operating earnings were $37.0 billion versus $34.3 billion. The 2025 nine-month figure included a $3.76 billion other-than-temporary impairment of Kraft Heinz.\n\nBerkshire repurchased about $9.6 billion of its shares in the third quarter, bringing nine-month repurchases to roughly $14.4 billion. Class A equivalent shares outstanding were 1,418,900 on September 30, 2026. Insurance float was about $178.5 billion, up roughly $2.1 billion since the end of 2025. The release cautions that quarterly investment gains and losses are not indicative of business performance and urges readers to consult the 10-Q. It gives no forward guidance and reports no legal matters, restatements or going-concern language.",
+ "importance": 3,
+ "tags": [
+  "earnings",
+  "Q3 2026",
+  "buybacks",
+  "insurance",
+  "operating earnings"
+ ],
+ "model": "claude-sonnet-5-5"
+}

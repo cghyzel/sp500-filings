@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% from "macros.html" import filing_card, event_row, ref_item %}
+{% block title %}Week of {{ digest.label }}{% endblock %}
+{% block description %}Major SEC filings by S&amp;P 500 companies in the week of {{ digest.label }}{% if digest.headline %}: {{ digest.headline }}{% endif %}{% endblock %}
+{% block main %}
+<section aria-labelledby="h1">
+  <p class="meta"><a href="index.html">Weekly digests</a> · {{ week }}</p>
+  <h1 id="h1">{{ digest.label }}{% if digest.partial %} <span class="muted">(so far)</span>{% endif %}</h1>
+  <p class="pager">{% if older %}<a href="{{ older }}.html">← Previous week</a>{% endif %}{% if newer %}<a href="{{ newer }}.html">Next week →</a>{% endif %}</p>
+  <div class="digest card">
+    <h2>Major developments</h2>
+    {% if digest.headline %}<p class="digest-headline">{{ digest.headline }}</p>{% endif %}
+    {% if digest.summary %}{{ digest.summary | paragraphs(digest.refs, root) }}
+    {% elif digest.refs %}<ol class="digest-list">{% for r in digest.refs[:8] %}<li>{{ ref_item(r, root) }}: {{ r.headline or r.form_desc }}</li>{% endfor %}</ol>
+    {% else %}<p class="muted">No major reports or notable events.</p>{% endif %}
+  </div>
+</section>
+{% if major %}
+<section aria-labelledby="h-major">
+  <h2 id="h-major">Major reports</h2>
+  {% for r in major %}{{ filing_card(r, root) }}{% endfor %}
+</section>
+{% endif %}
+{% if notable %}
+<section aria-labelledby="h-events">
+  <h2 id="h-events">Notable events</h2>
+  <ul class="events">{% for r in notable %}{{ event_row(r, root) }}{% endfor %}</ul>
+</section>
+{% endif %}
+<section aria-labelledby="h-all">
+  <h2 id="h-all">All filings that week</h2>
+  <p class="muted">{{ digest.count or 0 }} filings by tracked companies, listed on EDGAR.</p>
+  <ul class="chips counts" aria-label="Filings by day">{% for d, n in day_counts %}<li>{{ d | nice_date }}: {{ n }}</li>{% endfor %}</ul>
+  {% if ticker_counts %}
+  <ul class="chips counts" aria-label="Filings by company">{% for t, n in ticker_counts %}{% set c = (companies | selectattr('ticker', 'equalto', t) | first) %}<li><a href="{{ edgar_company(c.cik) if c else '#' }}">{{ t }}</a> × {{ n }}</li>{% endfor %}</ul>
+  <ul class="chips counts" aria-label="Filings by form">{% for f, n in form_counts %}<li>{{ f }} × {{ n }}</li>{% endfor %}</ul>
+  {% endif %}
+</section>
+{% endblock %}

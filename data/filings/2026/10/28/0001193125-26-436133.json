@@ -1,0 +1,174 @@
+{
+ "acc": "0001193125-26-436133",
+ "cik": 789019,
+ "ticker": "MSFT",
+ "company": "Microsoft",
+ "form": "10-Q",
+ "date": "2026-10-28",
+ "category": "periodic",
+ "form_desc": "Quarterly report: unaudited financials, MD&A and updates for Q1-Q3.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+ "items": [],
+ "period": "2026-09-30",
+ "primary": "msft-20260930.htm",
+ "filers": [
+  {
+   "name": "MICROSOFT CORP",
+   "role": "Filer",
+   "cik": 789019,
+   "file_no": "001-37845"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-Q",
+   "name": "msft-20260930.htm",
+   "type": "10-Q",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-10.1",
+   "name": "msft-ex10_1.htm",
+   "type": "EX-10.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-15.1",
+   "name": "msft-ex15_1.htm",
+   "type": "EX-15.1",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-31.1",
+   "name": "msft-ex31_1.htm",
+   "type": "EX-31.1",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-31.2",
+   "name": "msft-ex31_2.htm",
+   "type": "EX-31.2",
+   "table": "doc"
+  },
+  {
+   "seq": "6",
+   "desc": "EX-32.1",
+   "name": "msft-ex32_1.htm",
+   "type": "EX-32.1",
+   "table": "doc"
+  },
+  {
+   "seq": "7",
+   "desc": "EX-32.2",
+   "name": "msft-ex32_2.htm",
+   "type": "EX-32.2",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001193125-26-436133.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+ "headline": "Microsoft Q1 FY2027 revenue up 19% to $92.3B as Azure grows 48%",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0001193125-26-436122",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-10-28"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "unit": "USD",
+   "value": 92279000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 77673000000,
+   "change_pct": 18.8
+  },
+  {
+   "label": "Operating income",
+   "concept": "OperatingIncomeLoss",
+   "unit": "USD",
+   "value": 45915000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 37961000000,
+   "change_pct": 21.0
+  },
+  {
+   "label": "Net income",
+   "concept": "NetIncomeLoss",
+   "unit": "USD",
+   "value": 36629000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 27747000000,
+   "change_pct": 32.0
+  },
+  {
+   "label": "Diluted EPS",
+   "concept": "EarningsPerShareDiluted",
+   "unit": "USD/shares",
+   "value": 4.92,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 3.72,
+   "change_pct": 32.3
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": 58000000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 45057000000,
+   "change_pct": 28.7
+  }
+ ],
+ "summary": "Microsoft reported first-quarter fiscal 2027 revenue of $92.28 billion, up 18.8%, with operating income of $45.91 billion (+21.0%), net income of $36.63 billion (+32.0%) and diluted EPS of $4.92 (+32.3%). Growth came from the new Agents and Infra segment (revenue up 25%), where Azure rose 48% and Microsoft Cloud revenue reached $63.9 billion; Devices and Consumer revenue fell 3%, with Windows OEM and devices down 22%. Net income also benefited from $272 million of OpenAI investment gains versus $4.1 billion of losses a year earlier; adjusted EPS excluding OpenAI was $4.89, up 18%. Microsoft Cloud gross margin fell to 66% on the shift toward Azure. Commercial remaining performance obligation rose 73% to $677 billion, and leases not yet commenced total $364.6 billion. Operating cash flow was $58.0 billion (+28.7%), while additions to property and equipment were $39.4 billion versus $19.4 billion. The company repaid $4.85 billion of debt, repurchased $2.9 billion of stock ($37.7 billion remains authorized) and declared a $0.98 quarterly dividend. New this period: a September 2026 segment reorganization with prior periods recast, and no goodwill impairment on the reallocation. Disclosures include the IRS's $28.9 billion transfer-pricing claim, which Microsoft contests, and a pending LinkedIn GDPR appeal. Controls were deemed effective, and no numeric guidance was given.",
+ "importance": 3,
+ "tags": [
+  "Azure",
+  "AI capex",
+  "OpenAI",
+  "Segment change",
+  "Cloud growth"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "MICROSOFT CORPORATION",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "sections_read": [
+   "Part I, Item 1. Financial Statements (income, comprehensive income, balance sheets, cash flows, stockholders' equity, Notes 1-16, Report of Independent Registered Public Accounting Firm)",
+   "Part I, Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "Part I, Item 3. Quantitative and Qualitative Disclosures About Market Risk",
+   "Part I, Item 4. Controls and Procedures",
+   "Part II, Item 1. Legal Proceedings",
+   "Part II, Item 1A. Risk Factors",
+   "Part II, Item 2. Unregistered Sales of Equity Securities and Use of Proceeds",
+   "Part II, Item 5. Other Information",
+   "Part II, Item 6. Exhibits",
+   "Signature"
+  ],
+  "chars": 202808,
+  "truncated": false
+ }
+}

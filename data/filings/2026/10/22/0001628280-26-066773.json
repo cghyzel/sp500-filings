@@ -1,0 +1,302 @@
+{
+ "acc": "0001628280-26-066773",
+ "cik": 1326801,
+ "ticker": "META",
+ "company": "Meta Platforms",
+ "form": "10-Q",
+ "date": "2026-10-22",
+ "category": "periodic",
+ "form_desc": "Quarterly report: unaudited financials, MD&A and updates for Q1-Q3.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+ "items": [],
+ "period": "2026-09-30",
+ "primary": "meta-20260930.htm",
+ "filers": [
+  {
+   "name": "Meta Platforms, Inc.",
+   "role": "Filer",
+   "cik": 1326801,
+   "file_no": "001-35551"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-Q",
+   "name": "meta-20260930.htm",
+   "type": "10-Q",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-31.1",
+   "name": "meta09302026-ex311.htm",
+   "type": "EX-31.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-31.2",
+   "name": "meta09302026-ex312.htm",
+   "type": "EX-31.2",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-32.1",
+   "name": "meta09302026-ex321.htm",
+   "type": "EX-32.1",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-32.2",
+   "name": "meta09302026-ex322.htm",
+   "type": "EX-32.2",
+   "table": "doc"
+  },
+  {
+   "seq": "11",
+   "desc": "",
+   "name": "meta-20260930_g1.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "12",
+   "desc": "",
+   "name": "meta-20260930_g10.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "13",
+   "desc": "",
+   "name": "meta-20260930_g11.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "14",
+   "desc": "",
+   "name": "meta-20260930_g12.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "15",
+   "desc": "",
+   "name": "meta-20260930_g13.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "16",
+   "desc": "",
+   "name": "meta-20260930_g14.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "17",
+   "desc": "",
+   "name": "meta-20260930_g15.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "18",
+   "desc": "",
+   "name": "meta-20260930_g16.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "19",
+   "desc": "",
+   "name": "meta-20260930_g17.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "20",
+   "desc": "",
+   "name": "meta-20260930_g18.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "21",
+   "desc": "",
+   "name": "meta-20260930_g19.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "22",
+   "desc": "",
+   "name": "meta-20260930_g2.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "23",
+   "desc": "",
+   "name": "meta-20260930_g20.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "24",
+   "desc": "",
+   "name": "meta-20260930_g3.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "25",
+   "desc": "",
+   "name": "meta-20260930_g4.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "26",
+   "desc": "",
+   "name": "meta-20260930_g5.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "27",
+   "desc": "",
+   "name": "meta-20260930_g6.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "28",
+   "desc": "",
+   "name": "meta-20260930_g7.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "29",
+   "desc": "",
+   "name": "meta-20260930_g8.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "30",
+   "desc": "",
+   "name": "meta-20260930_g9.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001628280-26-066773.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+ "headline": "Meta revenue up 26%, but a $9.89B legal charge cut operating income 37%",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0001628280-26-066700",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-10-21"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "unit": "USD",
+   "value": 64601000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 51242000000,
+   "change_pct": 26.1
+  },
+  {
+   "label": "Operating income",
+   "concept": "OperatingIncomeLoss",
+   "unit": "USD",
+   "value": 12988000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 20535000000,
+   "change_pct": -36.8
+  },
+  {
+   "label": "Net income",
+   "concept": "NetIncomeLoss",
+   "unit": "USD",
+   "value": 9860000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 2709000000,
+   "change_pct": 264.0
+  },
+  {
+   "label": "Diluted EPS",
+   "concept": "EarningsPerShareDiluted",
+   "unit": "USD/shares",
+   "value": 3.83,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 1.05,
+   "change_pct": 264.8
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": 96873000000,
+   "period_end": "2026-09-30",
+   "days": 272,
+   "prior": 79586000000,
+   "change_pct": 21.7
+  }
+ ],
+ "summary": "Meta reported third-quarter 2026 revenue of $64.60 billion, up 26.1% year over year, driven by advertising as ad impressions rose 10% and average price per ad rose 14%. Operating income fell 36.8% to $12.99 billion because costs and expenses rose 68%, including a $9.89 billion charge for the August 2026 multistate attorneys general agreement on teen mental health, plus higher data center, cloud and third-party AI token costs. Net income was $9.86 billion (up 264.0%) and diluted EPS was $3.83 (up 264.8%), against a prior-year quarter that included a $15.93 billion discrete tax charge. Nine-month operating cash flow was $96.87 billion, up 21.7%. Capital expenditures were $85.82 billion for nine months; Meta expects 2026 capital expenditures of $135 billion to $145 billion, Reality Labs operating losses of $18 billion to $19 billion, and a fourth-quarter tax rate of 15-17%. It issued $25.00 billion of senior notes in May 2026, raising principal outstanding to $84.00 billion, repurchased no shares, and paid a $0.525 quarterly dividend. Non-cancelable commitments were $454.52 billion. New items include a $25 billion civil penalty ordered on October 21, 2026 in the New Mexico case, which Meta intends to appeal, and an October 2026 recapitalization creating non-voting Class C stock, with a dividend of one Class C share per Class A or B share. Controls were deemed effective.",
+ "importance": 4,
+ "tags": [
+  "Q3 2026",
+  "legal charges",
+  "AI capex",
+  "New Mexico penalty",
+  "recapitalization"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "Meta Platforms, Inc.",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "sections_read": [
+   "Note About Forward-Looking Statements",
+   "Limitations of Key Metrics and Other Data",
+   "Part I, Item 1. Financial Statements (unaudited)",
+   "Part I, Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "Part I, Item 3. Quantitative and Qualitative Disclosures About Market Risk",
+   "Part I, Item 4. Controls and Procedures",
+   "Part II, Item 1. Legal Proceedings",
+   "Part II, Item 1A. Risk Factors",
+   "Part II, Item 2. Unregistered Sales of Equity Securities and Use of Proceeds",
+   "Part II, Item 5. Other Information",
+   "Part II, Item 6. Exhibits",
+   "Signatures"
+  ],
+  "chars": 418846,
+  "truncated": false
+ }
+}

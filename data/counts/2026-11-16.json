@@ -1,0 +1,25 @@
+{
+ "total": 106,
+ "by_form": {
+  "13F-HR": 2,
+  "144": 3,
+  "4": 6,
+  "424B2": 84,
+  "424B3": 2,
+  "DEFA14A": 1,
+  "FWP": 3,
+  "SCHEDULE 13G": 1,
+  "SCHEDULE 13G/A": 4
+ },
+ "by_ticker": {
+  "BRK.B": 8,
+  "NVDA": 1,
+  "AMZN": 2,
+  "AAPL": 1,
+  "META": 1,
+  "GOOGL": 2,
+  "MSFT": 1,
+  "JPM": 89,
+  "TSLA": 1
+ }
+}

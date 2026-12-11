@@ -1,0 +1,182 @@
+{
+ "acc": "0001018724-26-000040",
+ "cik": 1018724,
+ "ticker": "AMZN",
+ "company": "Amazon",
+ "form": "10-Q",
+ "date": "2026-10-30",
+ "category": "periodic",
+ "form_desc": "Quarterly report: unaudited financials, MD&A and updates for Q1-Q3.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+ "items": [],
+ "period": "2026-09-30",
+ "primary": "amzn-20260930.htm",
+ "filers": [
+  {
+   "name": "AMAZON COM INC",
+   "role": "Filer",
+   "cik": 1018724,
+   "file_no": "001-43202"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-Q",
+   "name": "amzn-20260930.htm",
+   "type": "10-Q",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-10.1",
+   "name": "amzn-20260930xex101.htm",
+   "type": "EX-10.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-10.2",
+   "name": "amzn-20260930xex102.htm",
+   "type": "EX-10.2",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-10.3",
+   "name": "amzn-20260930xex103.htm",
+   "type": "EX-10.3",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-31.1",
+   "name": "amzn-20260930xex311.htm",
+   "type": "EX-31.1",
+   "table": "doc"
+  },
+  {
+   "seq": "6",
+   "desc": "EX-31.2",
+   "name": "amzn-20260930xex312.htm",
+   "type": "EX-31.2",
+   "table": "doc"
+  },
+  {
+   "seq": "7",
+   "desc": "EX-32.1",
+   "name": "amzn-20260930xex321.htm",
+   "type": "EX-32.1",
+   "table": "doc"
+  },
+  {
+   "seq": "8",
+   "desc": "EX-32.2",
+   "name": "amzn-20260930xex322.htm",
+   "type": "EX-32.2",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001018724-26-000040.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+ "headline": "Amazon Q3 sales rise 12% and operating income jumps 61% on AWS growth",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0001018724-26-000038",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-10-29"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "unit": "USD",
+   "value": 201944000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 180169000000,
+   "change_pct": 12.1
+  },
+  {
+   "label": "Operating income",
+   "concept": "OperatingIncomeLoss",
+   "unit": "USD",
+   "value": 28076000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 17422000000,
+   "change_pct": 61.2
+  },
+  {
+   "label": "Net income",
+   "concept": "NetIncomeLoss",
+   "unit": "USD",
+   "value": 20685000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 21187000000,
+   "change_pct": -2.4
+  },
+  {
+   "label": "Diluted EPS",
+   "concept": "EarningsPerShareDiluted",
+   "unit": "USD/shares",
+   "value": 1.89,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 1.95,
+   "change_pct": -3.1
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": 42422000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 35525000000,
+   "change_pct": 19.4
+  }
+ ],
+ "summary": "Amazon reported Q3 2026 net sales of $201.94B, up 12.1%, with operating income of $28.08B (+61.2%), net income of $20.68B (-2.4%) and diluted EPS of $1.89 (-3.1%); operating cash flow was $42.42B (+19.4%). AWS sales rose 39% to $46.0B with operating income of $17.8B, while North America grew 6% and International 5%. Net income fell despite higher operating income because other income swung to a $703 million expense from a $10.2B gain a year earlier, which was largely Anthropic-related valuation gains. Capital spending is surging: cash capital expenditures were $75.9B in the quarter, and trailing twelve-month free cash flow was negative $42.4B. Amazon invested the remaining $21.3B of its $50.0B OpenAI commitment, and long-term debt rose to $173.1B from $65.6B at year-end after several note issuances and a $17.5B term loan; it also described a supplier loan facility of up to about $80.0B. There were no share repurchases, with $6.1B left under the authorization. For Q4 2026 it guides net sales of $240.0B to $247.0B and operating income of $28.5B to $33.5B, expects 2026 cash capex of about $220B, and expects a meaningful increase in 2027. New items include the pending Globalstar acquisition (about $10.9B implied value, expected to close in 2027), an FTC and 22-state complaint over advertising auction reserve prices, and an ITC patent investigation. Controls were reported effective.",
+ "importance": 4,
+ "tags": [
+  "AWS",
+  "capex",
+  "debt issuance",
+  "Anthropic",
+  "OpenAI"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "AMAZON.COM, INC.",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "sections_read": [
+   "Part I, Item 1. Financial Statements (cash flows, operations, comprehensive income, balance sheets, Notes 1-8)",
+   "Part I, Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "Part I, Item 3. Quantitative and Qualitative Disclosures About Market Risk",
+   "Part I, Item 4. Controls and Procedures",
+   "Part II, Item 1. Legal Proceedings",
+   "Part II, Item 1A. Risk Factors",
+   "Part II, Item 2. Unregistered Sales of Equity Securities and Use of Proceeds",
+   "Part II, Item 3. Defaults Upon Senior Securities",
+   "Part II, Item 4. Mine Safety Disclosures",
+   "Part II, Item 5. Other Information",
+   "Part II, Item 6. Exhibits"
+  ],
+  "chars": 205686,
+  "truncated": false
+ }
+}

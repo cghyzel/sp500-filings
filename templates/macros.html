@@ -1,0 +1,27 @@
+{% macro form_badge(r, root) %}<a class="badge badge-{{ r.category }}" href="{{ root }}filing-guide.html#{{ r.form | form_slug }}" title="{{ r.form_desc }}">{{ r.form }}</a>{% endmacro %}
+
+{% macro filing_card(r, root, show_company=True, full=False) %}
+<article class="filing filing-major">
+  <div class="filing-head">
+    {{ form_badge(r, root) }}
+    {% if show_company %}<a class="co" href="{{ root }}companies/{{ r.co_slug }}.html">{{ r.company }} <span class="tk">{{ r.ticker }}</span></a>{% endif %}
+    <span class="meta">{{ r.date }}{% if r.period %} · period {{ r.period }}{% endif %}</span>
+  </div>
+  <h3><a href="{{ root }}filings/{{ r.acc }}.html">{{ r.headline or r.form_desc }}</a></h3>
+  {% if r.summary %}
+    {% if full %}{{ r.summary | paragraphs }}{% else %}<div class="excerpt">{{ (r.summary.split('\n\n')[0]) | paragraphs }}</div>{% endif %}
+  {% else %}<p class="muted">Summary pending.</p>{% endif %}
+  <p class="card-links"><a href="{{ root }}filings/{{ r.acc }}.html">Details</a> <a href="{{ r.url_primary }}">Original on EDGAR</a></p>
+</article>
+{% endmacro %}
+
+{% macro event_row(r, root, show_company=True) %}
+<li class="event">
+  {{ form_badge(r, root) }}
+  {% if show_company %}<a class="co" href="{{ root }}companies/{{ r.co_slug }}.html">{{ r.company }}</a>{% endif %}
+  <a href="{{ r.url_index }}">{{ r.headline or r.form_desc }}</a>
+  <span class="meta">{{ r.date }} · EDGAR</span>
+</li>
+{% endmacro %}
+
+{% macro ref_item(r, root) %}{% if has_page(r) %}<a href="{{ root }}filings/{{ r.acc }}.html">{{ r.company }} · {{ r.form }}</a>{% else %}<a href="{{ r.url_index }}">{{ r.company }} · {{ r.form }}</a>{% endif %}{% endmacro %}

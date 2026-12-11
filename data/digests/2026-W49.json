@@ -1,0 +1,48 @@
+{
+ "week": "2026-W49",
+ "label": "30 Nov – 4 Dec 2026",
+ "days": [
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04"
+ ],
+ "accs": [
+  "0001045810-26-000095"
+ ],
+ "count": 694,
+ "by_form": {
+  "144": 2,
+  "4": 15,
+  "424B2": 548,
+  "FWP": 65,
+  "424B3": 52,
+  "DEFA14A": 3,
+  "3": 1,
+  "8-K": 2,
+  "NT 10-Q": 1,
+  "SCHEDULE 13G/A": 5
+ },
+ "by_ticker": {
+  "META": 2,
+  "GOOGL": 9,
+  "AAPL": 2,
+  "JPM": 671,
+  "MSFT": 2,
+  "TSLA": 3,
+  "NVDA": 3,
+  "AMZN": 2
+ },
+ "by_day": {
+  "2026-11-30": 122,
+  "2026-12-01": 158,
+  "2026-12-02": 271,
+  "2026-12-03": 76,
+  "2026-12-04": 67
+ },
+ "ai": true,
+ "headline": "Nvidia says its quarterly report will be late",
+ "summary": "Nvidia filed a notice that its 10-Q for the quarter would be late, a filing that often signals accounting or control questions [0].",
+ "model": "claude-opus-5-5"
+}

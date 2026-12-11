@@ -1,0 +1,52 @@
+{
+ "week": "2026-W43",
+ "label": "19–23 Oct 2026",
+ "days": [
+  "2026-10-19",
+  "2026-10-20",
+  "2026-10-21",
+  "2026-10-22",
+  "2026-10-23"
+ ],
+ "accs": [
+  "0001628280-26-066700",
+  "0001628280-26-066738",
+  "0001628280-26-066773",
+  "0001628280-26-066775",
+  "0001193125-26-427849",
+  "0001104659-26-116700"
+ ],
+ "count": 419,
+ "by_form": {
+  "144": 1,
+  "4": 5,
+  "424B2": 379,
+  "424B3": 3,
+  "ARS": 2,
+  "DEF 14A": 2,
+  "DEFA14A": 5,
+  "FWP": 16,
+  "8-K": 3,
+  "PRE 14C": 1,
+  "10-Q": 2
+ },
+ "by_ticker": {
+  "META": 5,
+  "AAPL": 3,
+  "JPM": 399,
+  "TSLA": 8,
+  "MSFT": 3,
+  "BRK.B": 1
+ },
+ "by_day": {
+  "2026-10-19": 83,
+  "2026-10-20": 154,
+  "2026-10-21": 74,
+  "2026-10-22": 57,
+  "2026-10-23": 51
+ },
+ "ai": true,
+ "headline": "Meta's $9.89 billion legal charge and flat Tesla revenue",
+ "summary": "Meta Platforms grew third-quarter revenue 26% to $64.6 billion, but a $9.89 billion charge for its agreement with state attorneys general over teen mental health cut operating income 37% to $12.99 billion. Net income rose to $9.86 billion against a prior-year tax charge [0] [2].\n\nTesla's third-quarter revenue was flat at $28.05 billion. Research and development rose 69% on AI, Optimus and silicon programs, and net income fell 43% to $787 million [1] [3].\n\nMicrosoft and Tesla filed their definitive proxy statements ahead of annual meetings [4] [5].",
+ "model": "claude-opus-5-5"
+}

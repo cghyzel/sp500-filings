@@ -1,0 +1,165 @@
+/* Palette from meiri-chengyu src/style.css; layout patterns inspired by taniarascia.com.
+   See specs/02-design.md (R-14). */
+:root {
+  --paper: #f7f2e8;
+  --ink: #231f1a;
+  --muted: #6b635a;
+  --seal: #7a1f1f;
+  --line: #d9cfbf;
+  --card: #fffdf8;
+  --link: #9e2a2b;
+  --sans: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace;
+  --kai: "KaiTi", "STKaiti", "Kaiti SC", "AR PL UKai CN", "Noto Serif SC", serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) { /* R-15 */
+  :root { --paper: #1b1916; --ink: #eee6d8; --muted: #a59b8d; --seal: #c0504d; --line: #3a352e; --card: #24211d; --link: #e07a76; }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--sans); }
+
+a { color: var(--link); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 3px; } /* R-17 */
+.kai { font-family: var(--kai); font-weight: 400; }
+ul, ol { list-style: none; margin: 0; padding: 0; }
+
+/* layout: top bar by default, sidebar at >= 900px (R-48) */
+.sidebar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px;
+  padding: 12px 16px; border-bottom: 2px solid var(--seal); background: var(--card);
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 1.05rem; font-weight: 700; }
+.brand img { border-radius: 6px; }
+.sidebar nav ul { display: flex; gap: 2px 16px; }
+.sidebar nav a { color: var(--ink); font-weight: 500; text-decoration: none; }
+.sidebar nav a:hover { color: var(--link); text-decoration: underline; }
+.sidebar nav a[aria-current="page"] { color: var(--link); font-weight: 700; }
+
+main { max-width: 720px; margin: 0 auto; padding: 0 16px; } /* R-46, R-13 */
+
+@media (min-width: 900px) {
+  /* Pin both cells: browser extensions often inject elements into <body>, and auto-placement would
+     push <main> into a second row, one screen down. */
+  .layout { display: grid; grid-template-columns: 240px 1fr; grid-template-rows: auto; align-items: start; }
+  .layout > .sidebar { grid-column: 1; grid-row: 1; }
+  .layout > main { grid-column: 2; grid-row: 1; }
+  .sidebar {
+    position: sticky; top: 0; height: 100vh; overflow-y: auto;
+    display: block; padding: 28px 22px; border-bottom: none; border-right: 1px solid var(--line);
+  }
+  .sidebar nav { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .sidebar nav ul { display: block; }
+  .sidebar nav li a { display: block; padding: 5px 10px; margin: 0 -10px; border-radius: 6px; }
+  .sidebar nav li a:hover { background: var(--paper); text-decoration: none; }
+  .sidebar nav li a[aria-current="page"] { background: var(--paper); }
+  main { margin: 0; padding: 0 48px; }
+}
+
+/* sections */
+section { padding: 36px 0 4px; }
+h1, h2, h3 { color: var(--ink); line-height: 1.25; }
+h1 { font-size: 2.6rem; font-weight: 800; margin: 0 0 14px; letter-spacing: -.01em; }
+h2 { font-size: 1.35rem; font-weight: 700; margin: 0 0 14px; }
+h3 { font-size: 1.05rem; font-weight: 700; margin: 2px 0 6px; }
+.bio { font-size: 1.15rem; margin: 0 0 8px; }
+.section-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.section-head h2 { margin: 0; }
+.pill {
+  display: inline-block; font-size: .8rem; font-weight: 600; text-decoration: none; color: var(--ink);
+  padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+}
+.pill:hover { border-color: var(--seal); color: var(--link); }
+.meta, .when, .year, .chips { font-family: var(--mono); font-size: .8rem; color: var(--muted); font-weight: 400; }
+
+/* timeline (R-33, R-34) */
+.timeline li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 4px 16px; padding: 8px 0; }
+.timeline .when { padding-top: .25em; }
+.timeline p { margin: 0; }
+
+/* project cards (R-28, R-29) */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.card { display: flex; flex-direction: column; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+.card:hover, .card:focus-within { border-color: var(--seal); }
+/* demo clip on top of a card (R-50): full card width, flush with the card's top edge */
+.card .shot { display: block; margin: -14px -16px 12px; border-bottom: 1px solid var(--line); border-radius: 7px 7px 0 0; overflow: hidden; background: var(--paper); }
+.card .shot img { display: block; width: 100%; height: auto; }
+.card h3 a { text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.card h3 .kai { font-size: 1.15rem; }
+.card p { margin: 0 0 10px; font-size: .95rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-bottom: 10px; }
+.chips li::before { content: "#"; color: var(--line); }
+.card .card-links { display: flex; gap: 14px; margin: auto 0 0; font-size: .85rem; }
+
+/* writing */
+.post { display: flex; flex-direction: column; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.post:last-child { border-bottom: none; }
+.post > a { color: var(--ink); text-decoration: none; font-size: 1.05rem; }
+.post > a:hover { color: var(--link); text-decoration: underline; }
+
+/* footer buttons (R-38) */
+.social { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.site-footer a.social-btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  color: var(--ink); font-size: .9rem; font-weight: 600; text-decoration: none;
+}
+.site-footer a.social-btn:hover { border-color: var(--seal); color: var(--link); text-decoration: none; }
+.social-btn svg { flex: none; }
+
+/* footer, as meiri-chengyu .site-footer */
+.site-footer { margin: 48px 0 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 0; }
+.site-footer nav > * { color: var(--muted); font-size: .85rem; font-weight: 400; text-decoration: none; padding: 4px 10px; }
+.site-footer nav > :first-child { padding-left: 0; }
+.site-footer nav > * + * { border-left: 1px solid var(--line); }
+.site-footer a:hover { color: var(--link); text-decoration: underline; }
+
+@media (max-width: 520px) {
+  h1 { font-size: 2.1rem; }
+  .timeline li { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* resume page (R-40, R-49) */
+.resume-head { padding: 36px 0 4px; }
+.resume-head h1 { margin-bottom: 4px; }
+.resume-head .meta a { color: var(--muted); font-weight: 400; }
+.job { padding: 10px 0 14px; border-bottom: 1px solid var(--line); break-inside: avoid; }
+.job:last-child { border-bottom: none; }
+.job-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px; }
+.job-head h3 { margin: 0; font-size: 1.15rem; }
+.role { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px; margin-top: 6px; }
+.role h4 { margin: 0; font-size: 1rem; font-weight: 600; }
+.job > .meta { display: block; margin: 0; }
+ul.bullets { list-style: disc; padding-left: 1.2em; margin: 6px 0 0; }
+ul.bullets li { margin: 3px 0; }
+.skills li::before { content: none; }
+.skills { gap: 6px; }
+.skills li { padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); }
+
+/* print the resume as a clean document (R-44) */
+@media print {
+  :root { --paper: #fff; --card: #fff; --ink: #000; --muted: #333; --line: #bbb; --link: #000; }
+  .layout { display: block; }
+  .sidebar, .social, .site-footer { display: none; }
+  main { max-width: none; margin: 0; padding: 0; }
+  section { padding-top: 14px; }
+  a { text-decoration: none; }
+  body { font-size: 10pt; line-height: 1.45; }
+  @page { margin: 14mm 16mm; }
+  h1 { font-size: 22pt; margin-bottom: 2px; }
+  h2 { font-size: 15pt; margin: 0 0 6px; break-after: avoid; }
+  h3 { font-size: 12pt; }
+  h4 { font-size: 10.5pt; }
+  section { padding: 10px 0 0; }
+  .job { padding: 6px 0; break-inside: auto; }
+  .role, .job-head { break-after: avoid; }
+  ul.bullets li { break-inside: avoid; margin: 1px 0; }
+  .posts li { padding: 4px 0; }
+  .skills li { padding: 1px 8px; font-size: 8.5pt; }
+  .skills-h { margin: 6px 0 4px; }
+}
+.skills-h { font-size: .95rem; margin: 10px 0 6px; color: var(--muted); }

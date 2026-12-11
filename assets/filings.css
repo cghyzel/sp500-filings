@@ -1,0 +1,70 @@
+/* Additions for the filings site. Uses only the homepage's variables (base.css). */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.muted { color: var(--muted); }
+.nowrap { white-space: nowrap; }
+.tk { font-family: var(--mono); font-size: .8rem; color: var(--muted); font-weight: 400; }
+main p { margin: 0 0 12px; }
+
+
+/* filing cards */
+.filing { padding: 14px 16px; margin: 0 0 12px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+.filing:hover, .filing:focus-within { border-color: var(--seal); }
+.filing-major { border-left: 3px solid var(--seal); }
+.filing h3 a { color: var(--ink); text-decoration: none; }
+.filing h3 a:hover { color: var(--link); text-decoration: underline; }
+.filing-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 4px; }
+.filing-head .co { color: var(--ink); text-decoration: none; font-weight: 700; }
+.filing .card-links, p.card-links { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 8px 0 0; font-size: .85rem; }
+.excerpt p, .summary p { font-size: .97rem; }
+.badge { display: inline-block; font-family: var(--mono); font-size: .75rem; font-weight: 700; text-decoration: none;
+  padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); background: var(--paper); white-space: nowrap; }
+.badge:hover { border-color: var(--seal); color: var(--link); text-decoration: none; }
+.badge-periodic { background: var(--seal); border-color: var(--seal); color: var(--paper); }
+.badge-periodic:hover { color: var(--paper); }
+.badge-current { border-color: var(--seal); color: var(--seal); }
+.chips.items li::before { content: none; }
+.chips.items li { padding: 0 8px; border: 1px solid var(--line); border-radius: 999px; }
+.group-head { margin-top: 22px; }
+
+/* digest */
+.digest { display: block; padding: 16px 18px; }
+.digest h2 { margin-top: 0; }
+.digest-headline { font-size: 1.15rem; font-weight: 700; }
+.digest-list { list-style: decimal; padding-left: 1.3em; }
+.digest-list li { margin: 4px 0; }
+a.ref { font-family: var(--mono); font-size: .8rem; text-decoration: none; }
+.pager { display: flex; justify-content: space-between; font-size: .9rem; }
+.counts { margin-top: 12px; }
+.counts li::before { content: none; }
+
+/* roll-ups */
+.rollup { padding: 8px 12px; margin: 0 0 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.rollup summary { cursor: pointer; }
+.rollup summary .co { color: var(--ink); font-weight: 700; text-decoration: none; margin-right: 6px; }
+.rollup ul.bullets { font-size: .9rem; }
+
+/* tables */
+table.data { width: 100%; border-collapse: collapse; font-size: .92rem; margin: 8px 0 16px; }
+table.data th { text-align: left; font-weight: 600; color: var(--muted); border-bottom: 2px solid var(--line); padding: 6px 8px; }
+table.data td { border-bottom: 1px solid var(--line); padding: 6px 8px; vertical-align: top; }
+table.data .num { text-align: right; font-variant-numeric: tabular-nums; }
+table.data tr:target { background: var(--card); outline: 2px solid var(--seal); }
+
+/* company grid */
+
+.toc li::before { content: none; }
+.toc { gap: 6px 14px; }
+.disclaimer { margin-top: 40px; font-size: .82rem; color: var(--muted); }
+.filing-title { font-size: 1.9rem; }
+@media (max-width: 520px) { table.data { font-size: .85rem; } }
+/* seven nav links: wrap on narrow screens instead of overflowing */
+.sidebar nav ul { flex-wrap: wrap; }
+.sidebar nav a { white-space: nowrap; }
+/* notable events: one line each, linking to EDGAR */
+.events { margin: 0 0 16px; }
+.event { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.event:last-child { border-bottom: none; }
+.event .co { color: var(--ink); font-weight: 700; text-decoration: none; }
+.event > a:not(.badge):not(.co) { color: var(--ink); font-weight: 500; }
+.event > a:not(.badge):not(.co):hover { color: var(--link); }
+.edgar-links { gap: 8px; }

@@ -1,0 +1,92 @@
+{
+ "acc": "0001045810-26-000088",
+ "cik": 1045810,
+ "ticker": "NVDA",
+ "company": "Nvidia",
+ "form": "8-K",
+ "date": "2026-11-17",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.htm",
+ "items": [
+  "2.02",
+  "9.01"
+ ],
+ "period": "2026-11-17",
+ "primary": "nvda-20261117.htm",
+ "filers": [
+  {
+   "name": "NVIDIA CORP",
+   "role": "Filer",
+   "cik": 1045810,
+   "file_no": "000-23985"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "nvda-20261117.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "q3fy27pr.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-99.2",
+   "name": "q3fy27cfocommentary.htm",
+   "type": "EX-99.2",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-99.3",
+   "name": "supplementalfinancialinfor.htm",
+   "type": "EX-99.3",
+   "table": "doc"
+  },
+  {
+   "seq": "8",
+   "desc": "NVDA LOGO",
+   "name": "nvdalogoa19.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001045810-26-000088.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+ "headline": "Nvidia Q3 FY2027 revenue doubles to $115.8 billion; guides Q4 to $130 billion",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0001045810-26-000101",
+   "rel": "Full report",
+   "form": "10-Q",
+   "date": "2026-12-09"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "Nvidia reported third-quarter fiscal 2027 revenue (quarter ended October 25, 2026) of $115.8 billion, up 103% from a year ago and 20% from the prior quarter. Data Center revenue was $107.6 billion, up 110% year over year, driven by the Rubin ramp, standalone Vera CPUs and continued Blackwell Ultra growth. Edge Computing revenue was $8.2 billion, up 42%. GAAP gross margin was 74.8% versus 73.4% a year earlier, and GAAP operating income was $77.5 billion, up 115%. GAAP net income was $65.3 billion, up 105%, or $2.70 per diluted share versus $1.30; non-GAAP EPS was $2.68. Operating cash flow was $48.3 billion and free cash flow $43.8 billion. Data Center Hopper shipments to China were $2.4 billion.\n\nFor the fourth quarter, which includes an extra week, Nvidia expects revenue of $130.0 billion, plus or minus 3%, with no Data Center compute revenue from China assumed, and gross margins of 71.0% to 72.0%. The company returned $28.1 billion through buybacks and dividends, added $150 billion to its repurchase authorization (about $227.3 billion remaining), and will pay a $0.25 quarterly dividend on December 23, 2026. It repaid $1.0 billion of senior notes; long-term debt was $32.4 billion. Supply commitments rose to $390 billion, and guarantees reached $118.0 billion maximum gross exposure, including up to $105 billion for an Ohio data center campus leased to OpenAI. Receivables rose to $81.0 billion (64 days sales outstanding). Forward-looking statements cite an interim CEO, a search for a new chief executive, an ongoing independent board committee investigation, and litigation and regulatory inquiries, without further detail.",
+ "importance": 5,
+ "tags": [
+  "earnings",
+  "data center",
+  "Vera Rubin",
+  "buyback",
+  "CEO transition"
+ ],
+ "model": "claude-sonnet-5-5"
+}

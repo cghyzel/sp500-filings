@@ -1,0 +1,78 @@
+{
+ "acc": "0000320193-26-000024",
+ "cik": 320193,
+ "ticker": "AAPL",
+ "company": "Apple Inc.",
+ "form": "8-K",
+ "date": "2026-11-02",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/0000320193-26-000024-index.htm",
+ "items": [
+  "2.02",
+  "9.01"
+ ],
+ "period": "2026-11-02",
+ "primary": "aapl-20261102.htm",
+ "filers": [
+  {
+   "name": "Apple Inc.",
+   "role": "Filer",
+   "cik": 320193,
+   "file_no": "001-36743"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "aapl-20261102.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "a8-kex991q4202609262026.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "7",
+   "desc": "",
+   "name": "aapl-20261102_g1.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0000320193-26-000024.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
+ "headline": "Apple reports record September-quarter revenue of $114.5 billion, up 12 percent",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0000320193-26-000026",
+   "rel": "Full report",
+   "form": "10-K",
+   "date": "2026-11-03"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "Apple reported fiscal fourth quarter 2026 results for the quarter ended September 26, 2026. Net sales were $114.5 billion, up 12 percent from $102.5 billion a year earlier. Products sales rose to $82.9 billion from $73.7 billion, and Services reached an all-time high of $31.6 billion versus $28.8 billion. iPhone revenue was $57.6 billion (from $49.0 billion) and Mac was $10.8 billion (from $8.7 billion), while iPad and Wearables, Home and Accessories declined. Gross margin was 47.9 percent, including a favorable impact of about 1 percentage point from tariff refunds. Net income was $30.7 billion and diluted EPS was $2.10, up 14 percent, including a $0.05 benefit from tariff refunds. Research and development expense rose to $11.7 billion from $8.9 billion. For the full fiscal year, net sales were $478.8 billion versus $416.2 billion, and net income was $132.2 billion versus $112.0 billion.\n\nOn capital allocation, Apple generated $28 billion of operating cash flow in the quarter and returned $28 billion to shareholders. For the year, operating cash flow was $145.1 billion, repurchases were $86.4 billion, dividends were $15.7 billion, and term debt repayments were $12.4 billion with no new term debt issued. The board declared a cash dividend of $0.27 per share, payable November 16, 2026. Inventories rose to $14.5 billion from $5.7 billion. The filing gives no financial guidance. Its forward-looking statements cite risks including economic and trade conditions, supply chain reliance, data security, and legal and regulatory proceedings. It reports no restatements, material weaknesses or going-concern language.",
+ "importance": 3,
+ "tags": [
+  "earnings",
+  "iPhone",
+  "Services",
+  "tariff refunds",
+  "dividend"
+ ],
+ "model": "claude-sonnet-5-5"
+}

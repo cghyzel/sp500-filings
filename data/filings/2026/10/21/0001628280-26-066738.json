@@ -1,0 +1,302 @@
+{
+ "acc": "0001628280-26-066738",
+ "cik": 1318605,
+ "ticker": "TSLA",
+ "company": "Tesla, Inc.",
+ "form": "8-K",
+ "date": "2026-10-21",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/0001628280-26-066738-index.htm",
+ "items": [
+  "2.02",
+  "9.01"
+ ],
+ "period": "2026-10-21",
+ "primary": "tsla-20261021.htm",
+ "filers": [
+  {
+   "name": "Tesla, Inc.",
+   "role": "Filer",
+   "cik": 1318605,
+   "file_no": "001-34756"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "tsla-20261021.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "exhibit9914.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "6",
+   "desc": "",
+   "name": "exhibit9914001.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "7",
+   "desc": "",
+   "name": "exhibit9914002.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "8",
+   "desc": "",
+   "name": "exhibit9914003.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "9",
+   "desc": "",
+   "name": "exhibit9914004.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "10",
+   "desc": "",
+   "name": "exhibit9914005.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "11",
+   "desc": "",
+   "name": "exhibit9914006.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "12",
+   "desc": "",
+   "name": "exhibit9914007.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "13",
+   "desc": "",
+   "name": "exhibit9914008.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "14",
+   "desc": "",
+   "name": "exhibit9914009.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "15",
+   "desc": "",
+   "name": "exhibit9914010.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "16",
+   "desc": "",
+   "name": "exhibit9914011.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "17",
+   "desc": "",
+   "name": "exhibit9914012.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "18",
+   "desc": "",
+   "name": "exhibit9914013.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "19",
+   "desc": "",
+   "name": "exhibit9914014.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "20",
+   "desc": "",
+   "name": "exhibit9914015.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "21",
+   "desc": "",
+   "name": "exhibit9914016.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "22",
+   "desc": "",
+   "name": "exhibit9914017.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "23",
+   "desc": "",
+   "name": "exhibit9914018.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "24",
+   "desc": "",
+   "name": "exhibit9914019.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "25",
+   "desc": "",
+   "name": "exhibit9914020.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "26",
+   "desc": "",
+   "name": "exhibit9914021.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "27",
+   "desc": "",
+   "name": "exhibit9914022.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "28",
+   "desc": "",
+   "name": "exhibit9914023.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "29",
+   "desc": "",
+   "name": "exhibit9914024.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "30",
+   "desc": "",
+   "name": "exhibit9914025.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "31",
+   "desc": "",
+   "name": "exhibit9914026.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "32",
+   "desc": "",
+   "name": "exhibit9914027.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "33",
+   "desc": "",
+   "name": "exhibit9914028.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "34",
+   "desc": "",
+   "name": "exhibit9914029.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "35",
+   "desc": "",
+   "name": "exhibit9914030.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "36",
+   "desc": "",
+   "name": "exhibit9914031.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "37",
+   "desc": "",
+   "name": "exhibit9914032.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "38",
+   "desc": "",
+   "name": "exhibit9914033.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001628280-26-066738.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm",
+ "headline": "Tesla Q3 2026 revenue flat at $28.0B; GAAP net income falls 43% to $787M",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0001628280-26-066775",
+   "rel": "Full report",
+   "form": "10-Q",
+   "date": "2026-10-22"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "Tesla furnished its Third Quarter 2026 Update under Item 2.02. Total revenue was $28,046 million versus $28,095 million a year earlier, roughly flat. Automotive revenue fell to $20,560 million from $21,205 million and energy generation and storage revenue fell to $2,881 million from $3,415 million, partly due to tariff-related customer refunds. Services and other revenue rose to $4,605 million from $3,475 million. Total deliveries were 486,532, down 2%, while production rose 4% to 464,391. Gross profit increased to $5,494 million from $5,054 million, but operating expenses rose to $4,776 million from $3,430 million, driven by SI and other R&D projects, stock-based compensation and SG&A. Operating income fell to $718 million from $1,624 million. GAAP net income attributable to common stockholders was $787 million ($0.22 diluted EPS) versus $1,373 million ($0.39); non-GAAP net income was $1,697 million versus $1,770 million.\n\nOperating cash flow was $6,263 million, but capital expenditures of $4,732 million left free cash flow at $1,531 million versus $3,990 million a year earlier. Cash and short-term investments reached $45.4 billion, up $1.9 billion sequentially. Tesla says it will keep a strong balance sheet while funding its product roadmap and capacity expansion, and that it continues to invest in SI, robotics and energy. It plans 400 MW of SI training compute by year-end. Megafactory Texas, Tesla Semi and Optimus production have begun, and Cybercab joined the Austin Robotaxi fleet. Battery availability remains a limiting factor on vehicle volumes. The update cites no buybacks or dividends and flags no restatements, material weaknesses or going-concern language. Forward-looking statements are subject to risks including tariffs, supply and regulation.",
+ "importance": 3,
+ "tags": [
+  "earnings",
+  "Q3 2026",
+  "deliveries",
+  "capex",
+  "energy storage"
+ ],
+ "model": "claude-sonnet-5-5"
+}

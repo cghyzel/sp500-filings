@@ -1,0 +1,99 @@
+{
+ "acc": "0001628280-26-065582",
+ "cik": 19617,
+ "ticker": "JPM",
+ "company": "JPMorgan Chase",
+ "form": "8-K",
+ "date": "2026-10-13",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/0001628280-26-065582-index.htm",
+ "items": [
+  "2.02",
+  "9.01"
+ ],
+ "period": "2026-10-13",
+ "primary": "jpm-20261013.htm",
+ "filers": [
+  {
+   "name": "JPMORGAN CHASE & CO",
+   "role": "Filer",
+   "cik": 19617,
+   "file_no": "001-05805"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "jpm-20261013.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "JPMORGAN CHASE & CO. EARNINGS RELEASE - THIRD QUARTER 2026 RESULTS",
+   "name": "a3q26erfexhibit991narrative.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "JPMORGAN CHASE & CO. EARNINGS RELEASE FINANCIAL SUPPLEMENT - THIRD QUARTER 2026",
+   "name": "a3q26erfex992supplement.htm",
+   "type": "EX-99.2",
+   "table": "doc"
+  },
+  {
+   "seq": "8",
+   "desc": "",
+   "name": "imagea.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "9",
+   "desc": "",
+   "name": "imageb.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "10",
+   "desc": "",
+   "name": "jpmc_logoxstandardxblackxra.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001628280-26-065582.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/jpm-20261013.htm",
+ "headline": "JPMorgan Chase reports third-quarter net income of $15.3 billion, up 6%",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0001628280-26-069523",
+   "rel": "Full report",
+   "form": "10-Q",
+   "date": "2026-11-03"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "JPMorgan Chase reported third-quarter 2026 net income of $15.3 billion, or $5.57 per share, compared with $14.4 billion, or $5.07, a year earlier. Managed revenue was $50.9 billion, up 8%, with net interest income of $27.1 billion, up 13%, and noninterest revenue of $23.8 billion, up 3%. Markets revenue rose 15% to $10.3 billion, led by Equity Markets, up 49%, and investment banking fees rose 14% to $3.0 billion. Noninterest expense was $27.3 billion, up 12%, mainly on compensation, brokerage, marketing and technology costs. The provision for credit losses was $2.7 billion, down from $3.4 billion, including $2.2 billion of net charge-offs and a $539 million net reserve build. Corporate recorded a $455 million net loss, including $658 million of net investment securities losses; excluding that item, net income was $15.8 billion, or $5.75 per share. Net income fell 28% from the second quarter, which included a $4.6 billion Visa-related gain.\n\nThe standardized CET1 ratio was an estimated 13.9%, down from 14.8% a year ago. The board declared a common dividend of $1.65 per share, up from $1.50. Net common stock repurchases fell to $664 million, with $1.1 billion of aggregate repurchases versus $8.3 billion a year earlier, under a new $50 billion program effective July 1, 2026. CEO Jamie Dimon cited large fiscal deficits, sticky inflation, elevated asset prices, rising interest rates and geopolitical conditions as risks. The filing notes a forward commitment to acquire the Apple Card portfolio and reports firmwide legal expense of $63 million for the quarter. It discloses no restatements, material weaknesses or going-concern language.",
+ "importance": 3,
+ "tags": [
+  "earnings",
+  "banking",
+  "capital returns",
+  "markets revenue",
+  "credit costs"
+ ],
+ "model": "claude-sonnet-5-5"
+}

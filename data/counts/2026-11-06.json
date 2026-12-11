@@ -1,0 +1,19 @@
+{
+ "total": 80,
+ "by_form": {
+  "13F-HR": 1,
+  "4": 2,
+  "424B2": 70,
+  "424B5": 1,
+  "DEFA14A": 1,
+  "FWP": 5
+ },
+ "by_ticker": {
+  "GOOGL": 1,
+  "META": 2,
+  "NVDA": 1,
+  "AAPL": 2,
+  "JPM": 73,
+  "TSLA": 1
+ }
+}

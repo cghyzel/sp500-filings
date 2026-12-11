@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Companies{% endblock %}
+{% block main %}
+<section aria-labelledby="h1">
+  <h1 id="h1">Companies</h1>
+  <p class="bio">{{ companies | length }} tracked companies.</p>
+  <table id="co-table" class="data">
+    <thead><tr><th>Ticker</th><th>Company</th><th>Sector</th><th>Latest major report</th><th>All filings</th></tr></thead>
+    <tbody>
+    {% for c in companies %}
+      <tr><td><a href="{{ c.slug }}.html"><strong>{{ c.ticker }}</strong></a></td><td><a href="{{ c.slug }}.html">{{ c.name }}</a></td><td>{{ c.sector }}</td>
+      <td>{% if c.major %}<a href="{{ root }}filings/{{ c.major[0].acc }}.html">{{ c.major[0].form }} · {{ c.major[0].date }}</a>{% else %}<span class="muted">none in window</span>{% endif %}</td>
+      <td><a href="{{ edgar_company(c.cik) }}">EDGAR</a></td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

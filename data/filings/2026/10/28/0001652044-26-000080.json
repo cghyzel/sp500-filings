@@ -1,0 +1,71 @@
+{
+ "acc": "0001652044-26-000080",
+ "cik": 1652044,
+ "ticker": "GOOGL",
+ "company": "Alphabet Inc. (Class A)",
+ "form": "8-K",
+ "date": "2026-10-28",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/0001652044-26-000080-index.htm",
+ "items": [
+  "2.02",
+  "9.01"
+ ],
+ "period": "2026-10-28",
+ "primary": "goog-20261028.htm",
+ "filers": [
+  {
+   "name": "Alphabet Inc.",
+   "role": "Filer",
+   "cik": 1652044,
+   "file_no": "001-37580"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "8-K",
+   "name": "goog-20261028.htm",
+   "type": "8-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "googexhibit991q32026.htm",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001652044-26-000080.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
+ "headline": "Alphabet Q3 revenue rises 25% to $127.6 billion as Google Cloud revenue doubles",
+ "auto_headline": false,
+ "links": [
+  {
+   "acc": "0001652044-26-000084",
+   "rel": "Full report",
+   "form": "10-Q",
+   "date": "2026-10-29"
+  }
+ ],
+ "referenced_by": [],
+ "summary": "Alphabet reported third quarter 2026 revenue of $127.6 billion, up 25% year over year (25% in constant currency). Google Services revenue rose 11% to $96.3 billion, with Google Search & other up 12% to $63.4 billion. Google Cloud revenue rose 103% to $30.7 billion, which the company attributed to enterprise AI infrastructure and solutions, core Google Cloud Platform services and TPU systems sales. Operating income increased 30% to $40.6 billion, a 31.8% operating margin, with Cloud operating income at $11.1 billion versus $3.6 billion a year earlier. Net income available to common stockholders fell to $26.2 billion from $35.0 billion, and diluted EPS was $2.12 versus $2.87, because other income swung to a $8.2 billion expense from $12.8 billion of income, mainly an $8.7 billion loss on equity securities.\n\nCapital spending was heavy: purchases of property and equipment were $51.4 billion in the quarter (versus $24.0 billion), and operating cash flow of $42.3 billion left free cash flow at negative $9.1 billion; trailing twelve-month free cash flow was $19.7 billion. Alphabet made no stock repurchases in the quarter (versus $11.5 billion a year earlier), issued $28.7 billion of senior unsecured notes, and raised $12.4 billion through its at-the-market program, with $27.6 billion still available. Long-term debt was $125.1 billion at September 30 versus $46.5 billion at year-end 2025. The board declared a $0.22 quarterly common dividend and dividends on its mandatory convertible preferred stock. The filing includes no outlook figures and reports no restatement, material weakness or going-concern language.",
+ "importance": 4,
+ "tags": [
+  "earnings",
+  "Google Cloud",
+  "AI capex",
+  "debt issuance",
+  "Search"
+ ],
+ "model": "claude-sonnet-5-5"
+}

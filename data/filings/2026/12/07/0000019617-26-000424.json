@@ -1,0 +1,24 @@
+{
+ "acc": "0000019617-26-000424",
+ "cik": 19617,
+ "ticker": "JPM",
+ "company": "JPMorgan Chase",
+ "form": "8-K",
+ "date": "2026-12-07",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/0000019617-26-000424-index.htm",
+ "items": [
+  "5.02"
+ ],
+ "period": "2026-12-07",
+ "primary": "jpm-20261207.htm",
+ "filers": [],
+ "documents": [],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm",
+ "headline": "Director or officer changes",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

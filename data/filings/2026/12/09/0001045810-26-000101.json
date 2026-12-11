@@ -1,0 +1,175 @@
+{
+ "acc": "0001045810-26-000101",
+ "cik": 1045810,
+ "ticker": "NVDA",
+ "company": "Nvidia",
+ "form": "10-Q",
+ "date": "2026-12-09",
+ "category": "periodic",
+ "form_desc": "Quarterly report: unaudited financials, MD&A and updates for Q1-Q3.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+ "items": [],
+ "period": "2026-10-25",
+ "primary": "nvda-20261025.htm",
+ "filers": [
+  {
+   "name": "NVIDIA CORP",
+   "role": "Filer",
+   "cik": 1045810,
+   "file_no": "000-23985"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-Q",
+   "name": "nvda-20261025.htm",
+   "type": "10-Q",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-31.1",
+   "name": "nvda2027q3ex311.htm",
+   "type": "EX-31.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-31.2",
+   "name": "nvda2027q3ex312.htm",
+   "type": "EX-31.2",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-32.1",
+   "name": "nvda2027q3ex321.htm",
+   "type": "EX-32.1",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-32.2",
+   "name": "nvda2027q3ex322.htm",
+   "type": "EX-32.2",
+   "table": "doc"
+  },
+  {
+   "seq": "11",
+   "desc": "NVDA LOGO",
+   "name": "nvda-20261025_g1.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001045810-26-000101.txt",
+   "type": "",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission files archive",
+   "name": "0001045810-26-000101.zip",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+ "headline": "Nvidia revenue doubles to $115.8B, but material weaknesses and CEO-related probes emerge",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0001045810-26-000088",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-11-17"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "Revenues",
+   "unit": "USD",
+   "value": 115844000000,
+   "period_end": "2026-10-25",
+   "days": 90,
+   "prior": 57006000000,
+   "change_pct": 103.2
+  },
+  {
+   "label": "Operating income",
+   "concept": "OperatingIncomeLoss",
+   "unit": "USD",
+   "value": 77520000000,
+   "period_end": "2026-10-25",
+   "days": 90,
+   "prior": 36010000000,
+   "change_pct": 115.3
+  },
+  {
+   "label": "Net income",
+   "concept": "NetIncomeLoss",
+   "unit": "USD",
+   "value": 65287000000,
+   "period_end": "2026-10-25",
+   "days": 90,
+   "prior": 31910000000,
+   "change_pct": 104.6
+  },
+  {
+   "label": "Diluted EPS",
+   "concept": "EarningsPerShareDiluted",
+   "unit": "USD/shares",
+   "value": 2.7,
+   "period_end": "2026-10-25",
+   "days": 90,
+   "prior": 1.3,
+   "change_pct": 107.7
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": 122675000000,
+   "period_end": "2026-10-25",
+   "days": 272,
+   "prior": 66530000000,
+   "change_pct": 84.4
+  }
+ ],
+ "summary": "Nvidia reported third-quarter fiscal 2027 revenue of $115.84B, up 103.2% year over year, with operating income of $77.52B (+115.3%), net income of $65.29B (+104.6%) and diluted EPS of $2.70 (+107.7%). Data Center revenue was $107.6 billion, driven by the start of Rubin production shipments and Blackwell Ultra, and gross margin was 74.8%. Nine-month operating cash flow was $122.67B (+84.4%). The filing gives no numerical guidance but says demand continues to outpace supply and supply commitments rose to $390 billion. Nvidia repurchased $22.2 billion of stock in the quarter, paid $6.0 billion in dividends after raising the quarterly dividend to $0.25 from $0.01, has $227.3 billion of buyback authorization left, and agreed to acquire Hugging Face for about $11.9 billion. New this period: management concluded disclosure controls were not effective because of material weaknesses tied to an independent board investigation of CEO Jen-Hsun Huang's relationship with a former Megaspeed executive. Huang resigned on November 11 and was reinstated on November 22, and the prior 10-K internal control conclusion should no longer be relied upon. Multiple securities class actions, derivative suits and government investigations followed. Nvidia also guaranteed up to $105 billion for SB Energy leases supporting OpenAI, recorded $1.8 billion of impairments on non-marketable securities, and stopped shipping H200 chips to China.",
+ "importance": 5,
+ "tags": [
+  "Material weakness",
+  "CEO investigation",
+  "AI data center",
+  "Litigation",
+  "Buybacks"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "NVIDIA CORPORATION",
+  "form": "10-Q",
+  "period_end": "2026-10-25",
+  "sections_read": [
+   "Part I. Financial Information",
+   "Item 1. Financial Statements (Unaudited)",
+   "Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "Item 3. Quantitative and Qualitative Disclosures About Market Risk",
+   "Item 4. Controls and Procedures",
+   "Part II. Other Information",
+   "Item 1. Legal Proceedings",
+   "Item 1A. Risk Factors",
+   "Item 2. Unregistered Sales of Equity Securities and Use of Proceeds",
+   "Item 5. Other Information",
+   "Item 6. Exhibits"
+  ],
+  "chars": 236177,
+  "truncated": false
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "demo-site", "runtimeExecutable": ".venv/Scripts/python", "runtimeArgs": ["-m", "http.server", "8765", "-d", ".cache/demo-site"], "port": 8765 },
+    { "name": "site", "runtimeExecutable": ".venv/Scripts/python", "runtimeArgs": ["-m", "http.server", "8766", "-d", "site"], "port": 8766 }
+  ]
+}

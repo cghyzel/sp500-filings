@@ -1,0 +1,22 @@
+{
+ "acc": "0001104659-26-116700",
+ "cik": 1318605,
+ "ticker": "TSLA",
+ "company": "Tesla, Inc.",
+ "form": "DEF 14A",
+ "date": "2026-10-19",
+ "category": "proxy",
+ "form_desc": "Definitive proxy statement: executive pay, director elections, shareholder proposals.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.htm",
+ "items": [],
+ "period": "2026-12-03",
+ "primary": "tm267596-1_def14a.htm",
+ "filers": [],
+ "documents": [],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+ "headline": "Definitive proxy statement: executive pay, director elections, shareholder proposals",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

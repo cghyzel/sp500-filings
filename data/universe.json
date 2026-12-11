@@ -1,0 +1,162 @@
+[
+ {
+  "ticker": "NVDA",
+  "tickers": [
+   "NVDA"
+  ],
+  "cik": 1045810,
+  "name": "Nvidia",
+  "sector": "Information Technology",
+  "industry": "Semiconductors",
+  "sec_name": "NVIDIA CORP",
+  "former_names": [
+   "NVIDIA CORP/CA"
+  ],
+  "sic": "Semiconductors & Related Devices",
+  "fiscal_year_end": "0131"
+ },
+ {
+  "ticker": "AAPL",
+  "tickers": [
+   "AAPL"
+  ],
+  "cik": 320193,
+  "name": "Apple Inc.",
+  "sector": "Information Technology",
+  "industry": "Technology Hardware, Storage & Peripherals",
+  "sec_name": "Apple Inc.",
+  "former_names": [
+   "APPLE INC",
+   "APPLE COMPUTER INC",
+   "APPLE COMPUTER INC/ FA"
+  ],
+  "sic": "Electronic Computers",
+  "fiscal_year_end": "0925"
+ },
+ {
+  "ticker": "MSFT",
+  "tickers": [
+   "MSFT"
+  ],
+  "cik": 789019,
+  "name": "Microsoft",
+  "sector": "Information Technology",
+  "industry": "Systems Software",
+  "sec_name": "MICROSOFT CORP",
+  "former_names": [],
+  "sic": "Services-Prepackaged Software",
+  "fiscal_year_end": "0630"
+ },
+ {
+  "ticker": "AMZN",
+  "tickers": [
+   "AMZN"
+  ],
+  "cik": 1018724,
+  "name": "Amazon",
+  "sector": "Consumer Discretionary",
+  "industry": "Broadline Retail",
+  "sec_name": "AMAZON COM INC",
+  "former_names": [],
+  "sic": "Retail-Catalog & Mail-Order Houses",
+  "fiscal_year_end": "1231"
+ },
+ {
+  "ticker": "GOOGL",
+  "tickers": [
+   "GOOGL",
+   "GOOG"
+  ],
+  "cik": 1652044,
+  "name": "Alphabet Inc. (Class A)",
+  "sector": "Communication Services",
+  "industry": "Interactive Media & Services",
+  "sec_name": "Alphabet Inc.",
+  "former_names": [],
+  "sic": "Services-Computer Programming, Data Processing, Etc.",
+  "fiscal_year_end": "1231"
+ },
+ {
+  "ticker": "AVGO",
+  "tickers": [
+   "AVGO"
+  ],
+  "cik": 1730168,
+  "name": "Broadcom",
+  "sector": "Information Technology",
+  "industry": "Semiconductors",
+  "sec_name": "Broadcom Inc.",
+  "former_names": [
+   "Broadcom Ltd"
+  ],
+  "sic": "Semiconductors & Related Devices",
+  "fiscal_year_end": "1101"
+ },
+ {
+  "ticker": "META",
+  "tickers": [
+   "META"
+  ],
+  "cik": 1326801,
+  "name": "Meta Platforms",
+  "sector": "Communication Services",
+  "industry": "Interactive Media & Services",
+  "sec_name": "Meta Platforms, Inc.",
+  "former_names": [
+   "Facebook Inc"
+  ],
+  "sic": "Services-Computer Programming, Data Processing, Etc.",
+  "fiscal_year_end": "1231"
+ },
+ {
+  "ticker": "TSLA",
+  "tickers": [
+   "TSLA"
+  ],
+  "cik": 1318605,
+  "name": "Tesla, Inc.",
+  "sector": "Consumer Discretionary",
+  "industry": "Automobile Manufacturers",
+  "sec_name": "Tesla, Inc.",
+  "former_names": [
+   "TESLA MOTORS INC"
+  ],
+  "sic": "Motor Vehicles & Passenger Car Bodies",
+  "fiscal_year_end": "1231"
+ },
+ {
+  "ticker": "BRK.B",
+  "tickers": [
+   "BRK.B"
+  ],
+  "cik": 1067983,
+  "name": "Berkshire Hathaway",
+  "sector": "Financials",
+  "industry": "Multi-Sector Holdings",
+  "sec_name": "BERKSHIRE HATHAWAY INC",
+  "former_names": [
+   "NBH INC"
+  ],
+  "sic": "Fire, Marine & Casualty Insurance",
+  "fiscal_year_end": "1231"
+ },
+ {
+  "ticker": "JPM",
+  "tickers": [
+   "JPM"
+  ],
+  "cik": 19617,
+  "name": "JPMorgan Chase",
+  "sector": "Financials",
+  "industry": "Diversified Banks",
+  "sec_name": "JPMORGAN CHASE & CO",
+  "former_names": [
+   "JPMORGAN CHASE & CO",
+   "J P MORGAN CHASE & CO",
+   "CHASE MANHATTAN CORP /DE/",
+   "CHEMICAL BANKING CORP"
+  ],
+  "sic": "National Commercial Banks",
+  "fiscal_year_end": "1231"
+ }
+]

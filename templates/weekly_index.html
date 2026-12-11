@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Weekly digests{% endblock %}
+{% block main %}
+<section aria-labelledby="h1">
+  <h1 id="h1">Weekly digests</h1>
+  <p class="bio">One page per week (Monday to Friday): major developments, major reports and notable events, with counts of all filings.</p>
+  <ul class="posts">
+  {% for d in digests %}
+    <li class="post"><a href="{{ d.week }}.html">{{ d.label }}{% if d.partial %} (so far){% endif %}</a><span class="meta">{{ d.count or 0 }} filings · {{ d.headline or 'No major developments' }}</span></li>
+  {% endfor %}
+  </ul>
+</section>
+{% endblock %}

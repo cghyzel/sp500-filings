@@ -1,0 +1,19 @@
+{
+ "total": 74,
+ "by_form": {
+  "4": 1,
+  "424B2": 65,
+  "8-K": 2,
+  "ARS": 1,
+  "DEF 14A": 1,
+  "DEFA14A": 1,
+  "FWP": 2,
+  "PRE 14C": 1
+ },
+ "by_ticker": {
+  "META": 3,
+  "JPM": 67,
+  "TSLA": 1,
+  "MSFT": 3
+ }
+}

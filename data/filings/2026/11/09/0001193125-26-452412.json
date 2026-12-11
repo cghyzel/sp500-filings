@@ -1,0 +1,148 @@
+{
+ "acc": "0001193125-26-452412",
+ "cik": 1067983,
+ "ticker": "BRK.B",
+ "company": "Berkshire Hathaway",
+ "form": "10-Q",
+ "date": "2026-11-09",
+ "category": "periodic",
+ "form_desc": "Quarterly report: unaudited financials, MD&A and updates for Q1-Q3.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/0001193125-26-452412-index.htm",
+ "items": [],
+ "period": "2026-09-30",
+ "primary": "brka-20260930.htm",
+ "filers": [
+  {
+   "name": "BERKSHIRE HATHAWAY INC",
+   "role": "Filer",
+   "cik": 1067983,
+   "file_no": "001-14905"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-Q",
+   "name": "brka-20260930.htm",
+   "type": "10-Q",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-31.1",
+   "name": "brka-ex31_1.htm",
+   "type": "EX-31.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-31.2",
+   "name": "brka-ex31_2.htm",
+   "type": "EX-31.2",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-32.1",
+   "name": "brka-ex32_1.htm",
+   "type": "EX-32.1",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-32.2",
+   "name": "brka-ex32_2.htm",
+   "type": "EX-32.2",
+   "table": "doc"
+  },
+  {
+   "seq": "6",
+   "desc": "EX-95",
+   "name": "brka-ex95.htm",
+   "type": "EX-95",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001193125-26-452412.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+ "headline": "Berkshire revenue up 11.2%, net income down 28.2% on lower investment gains",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0001193125-26-452530",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-11-09"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "Revenues",
+   "unit": "USD",
+   "value": 105647000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 94972000000,
+   "change_pct": 11.2
+  },
+  {
+   "label": "Net income",
+   "concept": "NetIncomeLoss",
+   "unit": "USD",
+   "value": 22112000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 30796000000,
+   "change_pct": -28.2
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": 33914000000,
+   "period_end": "2026-09-30",
+   "days": 272,
+   "prior": 34777000000,
+   "change_pct": -2.5
+  }
+ ],
+ "summary": "Berkshire reported third-quarter revenue of $105.65 billion, up 11.2% from a year earlier, while net earnings attributable to shareholders fell 28.2% to $22.11 billion, mainly because pre-tax investment gains dropped to $11.9 billion from $21.9 billion. Operating businesses were mixed: after-tax earnings rose 19.3% at BNSF, 8.3% at BHE and 11.8% in manufacturing, service and retailing, but insurance underwriting earnings fell 42.9%, with GEICO's loss ratio at 76.6%, and insurance investment income declined on lower interest rates. Operating cash flow for the first nine months was $33.9 billion, down 2.5%. On capital allocation, Berkshire acquired $14.4 billion of its own stock in the nine months, closed OxyChem (about $9.4 billion) and Taylor Morrison (about $6.8 billion, July 24), spent $16.1 billion on capital expenditures, and held $352.3 billion of cash and Treasury bills; BHE and BNSF forecast about $4.7 billion more in capex for the rest of 2026. New this period, the Oregon Court of Appeals reversed the PacifiCorp wildfire (James) Phase I verdict in April, and the Oregon Supreme Court heard argument on November 3. PacifiCorp has accrued $2.85 billion cumulatively and says material additional losses are reasonably possible. The filing reports no impairments, restatements or material weaknesses, and disclosure controls were judged effective.",
+ "importance": 3,
+ "tags": [
+  "earnings",
+  "insurance",
+  "buybacks",
+  "acquisitions",
+  "wildfire litigation"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "BERKSHIRE HATHAWAY INC",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "sections_read": [
+   "Part I - Item 1. Financial Statements",
+   "Part I - Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "Part I - Item 3. Quantitative and Qualitative Disclosures About Market Risk",
+   "Part I - Item 4. Controls and Procedures",
+   "Part II - Item 1. Legal Proceedings",
+   "Part II - Item 1A. Risk Factors",
+   "Part II - Item 2. Unregistered Sales of Equity Securities and Use of Proceeds and Issuer Repurchases of Equity Securities",
+   "Part II - Item 3. Defaults Upon Senior Securities",
+   "Part II - Item 4. Mine Safety Disclosures",
+   "Part II - Item 5. Other Information",
+   "Part II - Item 6. Exhibits"
+  ],
+  "chars": 192119,
+  "truncated": false
+ }
+}

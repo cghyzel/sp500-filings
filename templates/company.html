@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "macros.html" import filing_card, event_row %}
+{% block title %}{{ co.name }} ({{ co.ticker }}){% endblock %}
+{% block description %}Major SEC reports by {{ co.name }} ({{ co.ticker }}), summarized, with links to every filing on EDGAR.{% endblock %}
+{% block main %}
+<section aria-labelledby="h1">
+  <p class="meta"><a href="index.html">Companies</a></p>
+  <h1 id="h1">{{ co.name }}</h1>
+  <p class="meta">{{ co.tickers | join(' · ') }} · CIK {{ co.cik }}{% if co.sector %} · {{ co.sector }}{% endif %}{% if co.industry %} · {{ co.industry }}{% endif %}</p>
+  {% if co.former_names %}<p class="meta">Formerly: {{ co.former_names | join(', ') }}</p>{% endif %}
+  <p class="card-links edgar-links">
+    <a class="pill" href="{{ edgar_company(co.cik) }}">All filings on EDGAR</a>
+    <a class="pill" href="{{ edgar_company(co.cik, '10-K') }}">10-K</a>
+    <a class="pill" href="{{ edgar_company(co.cik, '10-Q') }}">10-Q</a>
+    <a class="pill" href="{{ edgar_company(co.cik, '8-K') }}">8-K</a>
+    <a class="pill" href="{{ edgar_company(co.cik, 'DEF 14A') }}">Proxy</a>
+    <a class="pill" href="{{ edgar_company(co.cik, '4') }}">Insider (Form 4)</a>
+  </p>
+</section>
+<section aria-labelledby="h-major">
+  <h2 id="h-major">Major reports</h2>
+  {% for r in co.major %}{{ filing_card(r, root, show_company=False, full=True) }}
+  {% else %}<p class="muted">No 10-K, 10-Q or earnings release in the tracked window. <a href="{{ edgar_company(co.cik, '10-') }}">Earlier reports on EDGAR</a>.</p>{% endfor %}
+</section>
+{% if co.notable %}
+<section aria-labelledby="h-events">
+  <h2 id="h-events">Notable events</h2>
+  <ul class="events">{% for r in co.notable %}{{ event_row(r, root, show_company=False) }}{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,54 @@
+{
+ "week": "2026-W47",
+ "label": "16–20 Nov 2026",
+ "days": [
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-20"
+ ],
+ "accs": [
+  "0001045810-26-000088",
+  "0001193125-26-465884",
+  "0000019617-26-000407"
+ ],
+ "count": 517,
+ "by_form": {
+  "13F-HR": 2,
+  "144": 8,
+  "4": 32,
+  "424B2": 421,
+  "424B3": 22,
+  "DEFA14A": 5,
+  "FWP": 15,
+  "SCHEDULE 13G": 1,
+  "SCHEDULE 13G/A": 4,
+  "424B5": 2,
+  "8-K": 3,
+  "SCHEDULE 13D/A": 1,
+  "8-A12B": 1
+ },
+ "by_ticker": {
+  "BRK.B": 13,
+  "NVDA": 3,
+  "AMZN": 10,
+  "AAPL": 3,
+  "META": 19,
+  "GOOGL": 5,
+  "MSFT": 1,
+  "JPM": 458,
+  "TSLA": 5
+ },
+ "by_day": {
+  "2026-11-16": 106,
+  "2026-11-17": 146,
+  "2026-11-18": 66,
+  "2026-11-19": 128,
+  "2026-11-20": 71
+ },
+ "ai": true,
+ "headline": "Nvidia's revenue doubles to $115.8 billion",
+ "summary": "Nvidia's fiscal third-quarter revenue rose 103% to $115.8 billion, with Data Center revenue of $107.6 billion driven by the Rubin ramp and Blackwell Ultra. Net income rose 105% to $65.3 billion, and the company guided fourth-quarter revenue to $130 billion [0].\n\nWarren Buffett amended his Schedule 13D on his Berkshire Hathaway stake [1], and JPMorgan Chase reported a director or officer change [2].",
+ "model": "claude-opus-5-5"
+}

@@ -1,0 +1,153 @@
+{
+ "acc": "0001652044-26-000084",
+ "cik": 1652044,
+ "ticker": "GOOGL",
+ "company": "Alphabet Inc. (Class A)",
+ "form": "10-Q",
+ "date": "2026-10-29",
+ "category": "periodic",
+ "form_desc": "Quarterly report: unaudited financials, MD&A and updates for Q1-Q3.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+ "items": [],
+ "period": "2026-09-30",
+ "primary": "goog-20260930.htm",
+ "filers": [
+  {
+   "name": "Alphabet Inc.",
+   "role": "Filer",
+   "cik": 1652044,
+   "file_no": "001-37580"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-Q",
+   "name": "goog-20260930.htm",
+   "type": "10-Q",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-31.01",
+   "name": "googexhibit3101q32026.htm",
+   "type": "EX-31.01",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-31.02",
+   "name": "googexhibit3102q32026.htm",
+   "type": "EX-31.02",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-32.01",
+   "name": "googexhibit3201q32026.htm",
+   "type": "EX-32.01",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001652044-26-000084.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+ "headline": "Alphabet Q3 revenue up 24.7% on Cloud doubling; net income falls on investment losses",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0001652044-26-000080",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-10-28"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "Revenues",
+   "unit": "USD",
+   "value": 127577000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 102346000000,
+   "change_pct": 24.7
+  },
+  {
+   "label": "Operating income",
+   "concept": "OperatingIncomeLoss",
+   "unit": "USD",
+   "value": 40576000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 31228000000,
+   "change_pct": 29.9
+  },
+  {
+   "label": "Net income",
+   "concept": "NetIncomeLoss",
+   "unit": "USD",
+   "value": 26468000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 34979000000,
+   "change_pct": -24.3
+  },
+  {
+   "label": "Diluted EPS",
+   "concept": "EarningsPerShareDiluted",
+   "unit": "USD/shares",
+   "value": 2.12,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 2.87,
+   "change_pct": -26.1
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": 127149000000,
+   "period_end": "2026-09-30",
+   "days": 272,
+   "prior": 112311000000,
+   "change_pct": 13.2
+  }
+ ],
+ "summary": "Alphabet reported third-quarter 2026 revenue of $127.58 billion, up 24.7% year over year, led by Google Cloud revenue of $30.7 billion (up 103%) and Google Services up 11%. Operating income rose 29.9% to $40.58 billion, while net income fell 24.3% to $26.47 billion and diluted EPS fell 26.1% to $2.12, because other income swung to an $8.2 billion expense on unrealized losses on equity securities, largely SpaceX. Revenue backlog reached $567.7 billion, $560.8 billion of it Cloud. Nine-month operating cash flow was $127.15 billion, up 13.2%, against capital expenditures of $132.0 billion; the company expects to significantly increase 2026 technical infrastructure investment relative to 2025. Funding in 2026 included $80.8 billion of senior notes, a June common stock offering, $19.0 billion of mandatory convertible preferred stock, and a $40 billion at-the-market program, leaving long-term debt of $125.1 billion. No shares were repurchased, and a $0.22 quarterly dividend was declared. New items include the $29.5 billion Wiz acquisition, a final European Commission Android decision with a $5.2 billion payment, $1.0 billion of Digital Markets Act fine charges, a September ad-tech remedies ruling that denied divestiture, and $130.5 billion of data center and energy leases not yet commenced. Controls were deemed effective.",
+ "importance": 4,
+ "tags": [
+  "Google Cloud",
+  "AI capex",
+  "Antitrust",
+  "Equity issuance",
+  "Investment gains"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "Alphabet Inc.",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "sections_read": [
+   "Note About Forward-Looking Statements",
+   "Part I, Item 1. Financial Statements",
+   "Part I, Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "Part I, Item 3. Quantitative and Qualitative Disclosures About Market Risk",
+   "Part I, Item 4. Controls and Procedures",
+   "Part II, Item 1. Legal Proceedings",
+   "Part II, Item 1A. Risk Factors",
+   "Part II, Item 2. Unregistered Sales of Equity Securities and Use of Proceeds",
+   "Part II, Item 5. Other Information",
+   "Part II, Item 6. Exhibits"
+  ],
+  "chars": 222904,
+  "truncated": false
+ }
+}

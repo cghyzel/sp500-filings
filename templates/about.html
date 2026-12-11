@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+{% block main %}
+<section aria-labelledby="h1">
+  <h1 id="h1">About</h1>
+  <p class="bio">S&amp;P 500 Filings indexes every public SEC filing by S&amp;P 500 companies, explains what each one is, and summarizes the ones that matter, every business day.</p>
+  <h2>How it works</h2>
+  <ul class="bullets">
+    <li>Once a week a scheduled job checks EDGAR for new filings by tracked companies.</li>
+    <li>Quarterly and annual reports (10-Q, 10-K) get a one-paragraph summary by Claude Sonnet, written after it reads the whole report, financial statements included. Before a summary is kept, the company, form and period it reports from the cover page must match EDGAR's records. Earnings releases get a summary from the press release and the company's XBRL financial data.</li>
+    <li>Notable events, such as leadership changes, deals, restatements, activist stakes and late-filing notices, are listed with a factual headline taken from the filing's own data and a link to EDGAR. Every other filing is one click away on EDGAR from each company page.</li>
+    <li>Related reports are linked both ways: amendments and originals, earnings releases and the quarterly report that follows.</li>
+    <li>A weekly digest ranks the week's developments. The site is static HTML published on GitHub Pages.</li>
+  </ul>
+  <h2>Data and limits</h2>
+  <p>All data comes from the SEC's <a href="https://www.sec.gov/edgar/search/">EDGAR</a> system, accessed under the SEC's fair-access policy. Summaries are AI-generated and may contain errors: every summary links to the original filing, which is the authoritative source. This site is not investment advice. "S&amp;P 500" is a trademark of S&amp;P Dow Jones Indices; this site is not affiliated with or endorsed by S&amp;P Dow Jones Indices or the SEC.</p>
+  <p class="muted">Currently tracking {{ companies | length }} companies: {{ n_major }} major reports out of {{ n_filings }} filings{% if weeks %} from week {{ weeks[-1] }} to {{ weeks[0] }}{% endif %}.</p>
+  <h2>Made by</h2>
+  <p>Made by Chris Ghyzel — <a href="{{ homepage }}">{{ homepage }}</a>. Source code on <a href="{{ repo_url }}">GitHub</a>.</p>
+</section>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "macros.html" import filing_card, event_row, ref_item %}
+{% block title %}This week{% endblock %}
+{% block main %}
+<section aria-labelledby="h-top">
+  <h1 id="h-top">S&amp;P 500 Filings</h1>
+  <p class="bio">Major reports from {{ companies | length }} tracked S&amp;P 500 compan{{ "y" if companies | length == 1 else "ies" }}, summarized weekly, with notable events and links to every filing on EDGAR. New to SEC filings? Start with the <a href="{{ root }}filing-guide.html">filing guide</a>.</p>
+</section>
+{% if digest %}
+<section aria-labelledby="h-digest">
+  <div class="section-head"><h2 id="h-digest">Major developments · {{ digest.label }}{% if digest.partial %} (so far){% endif %}</h2><a class="pill" href="{{ root }}weekly/{{ digest.week }}.html">Full week</a></div>
+  <div class="digest card">
+    {% if digest.headline %}<p class="digest-headline">{{ digest.headline }}</p>{% endif %}
+    {% if digest.summary %}{{ digest.summary | paragraphs(digest.refs, root) }}
+    {% else %}<ol class="digest-list">{% for r in digest.refs[:8] %}<li>{{ ref_item(r, root) }}: {{ r.headline or r.form_desc }}</li>{% endfor %}</ol>{% endif %}
+  </div>
+</section>
+<section aria-labelledby="h-day">
+  <h2 id="h-day">Top filings this week</h2>
+  {% set majors = week_recs | selectattr('tier', 'equalto', 'major') | list %}
+  {% for r in majors %}{{ filing_card(r, root) }}{% endfor %}
+  {% set events = week_recs | rejectattr('tier', 'equalto', 'major') | list %}
+  {% if events %}<ul class="events">{% for r in events %}{{ event_row(r, root) }}{% endfor %}</ul>{% endif %}
+  {% if not week_recs %}<p class="muted">No major reports or notable events.</p>{% endif %}
+</section>
+{% endif %}
+<section aria-labelledby="h-week">
+  <div class="section-head"><h2 id="h-week">Previous weeks</h2><a class="pill" href="{{ root }}weekly/index.html">All weeks</a></div>
+  <ul class="posts">{% for d in recent_weeks %}<li class="post"><a href="{{ root }}weekly/{{ d.week }}.html">{{ d.label }}</a><span class="meta">{{ d.headline or 'No major developments' }}</span></li>{% endfor %}</ul>
+</section>
+{% endblock %}

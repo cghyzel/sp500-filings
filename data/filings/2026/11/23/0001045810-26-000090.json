@@ -1,0 +1,25 @@
+{
+ "acc": "0001045810-26-000090",
+ "cik": 1045810,
+ "ticker": "NVDA",
+ "company": "Nvidia",
+ "form": "8-K",
+ "date": "2026-11-23",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090-index.htm",
+ "items": [
+  "5.02",
+  "9.01"
+ ],
+ "period": "2026-11-22",
+ "primary": "nvda-20261122.htm",
+ "filers": [],
+ "documents": [],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+ "headline": "Director or officer changes",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

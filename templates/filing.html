@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% from "macros.html" import form_badge %}
+{% block title %}{{ r.company }} {{ r.form }} · {{ r.date }}{% endblock %}
+{% block description %}{{ r.headline or r.form_desc }}{% endblock %}
+{% block main %}
+<section aria-labelledby="h1">
+  <p class="meta"><a href="{{ root }}companies/{{ co.slug }}.html">{{ r.company }}</a> · <a href="{{ root }}weekly/{{ r.week }}.html">{{ r.date }}</a></p>
+  <h1 id="h1" class="filing-title">{{ r.headline or (r.company ~ ' ' ~ r.form) }}</h1>
+  <p class="filing-head">{{ form_badge(r, root) }} <span class="meta">{{ r.form_desc }}{% if r.period %} · period of report {{ r.period }}{% endif %} · accession {{ r.acc }}</span></p>
+  <p class="card-links"><a class="pill" href="{{ r.url_primary }}">Read the original on EDGAR</a> <a class="pill" href="{{ r.url_index }}">Filing index</a> <a class="pill" href="{{ root }}filing-guide.html#{{ r.form | form_slug }}">What is a {{ r.form }}?</a></p>
+</section>
+{% if r['items'] %}
+<section aria-labelledby="h-items"><h2 id="h-items">8-K items</h2>
+  <ul class="bullets">{% for i in r['items'] %}<li><strong>Item {{ i }}</strong> {{ i | item_name }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+<section aria-labelledby="h-sum">
+  <h2 id="h-sum">Summary</h2>
+  {% if r.summary %}<div class="summary">{{ r.summary | paragraphs }}</div>
+  <p class="meta">AI-generated{% if r.model %} by {{ r.model }}{% endif %}{% if r.read_check %} after reading the {{ "full " if not r.read_check.truncated }}{{ r.form }} ({{ "{:,}".format(r.read_check.chars) }} characters; checked against the cover page: {{ r.read_check.company_name }}, period ended {{ r.read_check.period_end }}){% else %} from the filing text{% endif %}{% if r.key_numbers %} and XBRL data{% endif %}. Check the original before relying on it.</p>
+  {% elif r.tier == 'index' %}<p>{{ r.form_desc }} This form type is listed but not summarized.</p>
+  {% else %}<p class="muted">Summary pending.</p>{% endif %}
+  {% if r.tags %}<ul class="chips">{% for t in r.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+</section>
+{% if r.key_numbers %}
+<section aria-labelledby="h-num">
+  <h2 id="h-num">Key numbers</h2>
+  <table class="data">
+    <thead><tr><th>Measure</th><th class="num">This period</th><th class="num">Year earlier</th><th class="num">Change</th></tr></thead>
+    <tbody>{% for n in r.key_numbers %}
+      <tr><td>{{ n.label }} <span class="meta">({{ n.days }} days to {{ n.period_end }})</span></td><td class="num">{{ n.value | money(n.unit) }}</td>
+      <td class="num">{% if n.prior is defined %}{{ n.prior | money(n.unit) }}{% else %}–{% endif %}</td>
+      <td class="num">{% if n.change_pct is defined %}{{ '%+.1f' % n.change_pct }}%{% else %}–{% endif %}</td></tr>
+    {% endfor %}</tbody>
+  </table>
+  <p class="meta">From the company's XBRL financial data (us-gaap concepts) for this filing.</p>
+</section>
+{% endif %}
+{% if r.links or r.referenced_by %}
+<section aria-labelledby="h-links">
+  <h2 id="h-links">Related filings</h2>
+  <ul class="posts">
+  {% for l in r.links %}{% set o = by_acc.get(l.acc) %}
+    <li class="post"><a href="{% if o and has_page(o) %}{{ root }}filings/{{ l.acc }}.html{% else %}{{ o.url_primary if o else '#' }}{% endif %}">{{ l.rel }}: {{ l.form }} · {{ l.date }}</a><span class="meta">{{ (o.headline or o.form_desc) if o else '' }}</span></li>
+  {% endfor %}
+  {% for l in r.referenced_by %}{% set o = by_acc.get(l.acc) %}
+    <li class="post"><a href="{% if o and has_page(o) %}{{ root }}filings/{{ l.acc }}.html{% else %}{{ o.url_primary if o else '#' }}{% endif %}">Referenced by · {{ l.rel }}: {{ l.form }} · {{ l.date }}</a><span class="meta">{{ (o.headline or o.form_desc) if o else '' }}</span></li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% if r.documents %}
+<section aria-labelledby="h-docs">
+  <h2 id="h-docs">Documents in this filing</h2>
+  <ul class="posts">{% for d in r.documents[:25] %}<li class="post"><a href="{{ r.url_index | replace(r.acc ~ '-index.htm', '') }}{{ d.name }}">{{ d.desc or d.name }}</a><span class="meta">{{ d.type }} · {{ d.name }}</span></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

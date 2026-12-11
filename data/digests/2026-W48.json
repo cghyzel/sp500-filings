@@ -1,0 +1,47 @@
+{
+ "week": "2026-W48",
+ "label": "23–27 Nov 2026",
+ "days": [
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27"
+ ],
+ "accs": [
+  "0001045810-26-000090"
+ ],
+ "count": 477,
+ "by_form": {
+  "144": 10,
+  "144/A": 1,
+  "4": 10,
+  "424B2": 432,
+  "8-K": 3,
+  "CERT": 1,
+  "DEFA14A": 1,
+  "FWP": 16,
+  "424B3": 2,
+  "PX14A6G": 1
+ },
+ "by_ticker": {
+  "AMZN": 14,
+  "META": 3,
+  "GOOGL": 4,
+  "NVDA": 2,
+  "JPM": 449,
+  "TSLA": 1,
+  "AAPL": 3,
+  "MSFT": 1
+ },
+ "by_day": {
+  "2026-11-23": 83,
+  "2026-11-24": 145,
+  "2026-11-25": 84,
+  "2026-11-27": 165
+ },
+ "ai": true,
+ "headline": "Nvidia reports another leadership change",
+ "summary": "Nvidia filed an 8-K reporting a director or officer change [0].",
+ "model": "claude-opus-5-5"
+}

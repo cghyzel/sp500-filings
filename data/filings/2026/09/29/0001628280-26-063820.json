@@ -1,0 +1,27 @@
+{
+ "acc": "0001628280-26-063820",
+ "cik": 1318605,
+ "ticker": "TSLA",
+ "company": "Tesla, Inc.",
+ "form": "8-K",
+ "date": "2026-09-29",
+ "category": "current",
+ "form_desc": "Current report on a material event, identified by numbered Items.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/0001628280-26-063820-index.htm",
+ "items": [
+  "1.01",
+  "1.02",
+  "2.03",
+  "9.01"
+ ],
+ "period": "2026-09-29",
+ "primary": "tsla-20260929.htm",
+ "filers": [],
+ "documents": [],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm",
+ "headline": "Entry into a material agreement; Termination of a material agreement; New direct financial obligation",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

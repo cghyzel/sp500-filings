@@ -1,0 +1,181 @@
+{
+ "acc": "0001628280-26-066775",
+ "cik": 1318605,
+ "ticker": "TSLA",
+ "company": "Tesla, Inc.",
+ "form": "10-Q",
+ "date": "2026-10-22",
+ "category": "periodic",
+ "form_desc": "Quarterly report: unaudited financials, MD&A and updates for Q1-Q3.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+ "items": [],
+ "period": "2026-09-30",
+ "primary": "tsla-20260930.htm",
+ "filers": [
+  {
+   "name": "Tesla, Inc.",
+   "role": "Filer",
+   "cik": 1318605,
+   "file_no": "001-34756"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-Q",
+   "name": "tsla-20260930.htm",
+   "type": "10-Q",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-10.1",
+   "name": "tsla-2026x09x30x10qxex101.htm",
+   "type": "EX-10.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-10.2",
+   "name": "tsla-2026x09x30x10qxex102.htm",
+   "type": "EX-10.2",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-10.3",
+   "name": "tsla-2026x09x30x10qxex103.htm",
+   "type": "EX-10.3",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-31.1",
+   "name": "tsla-2026x09x30xex311.htm",
+   "type": "EX-31.1",
+   "table": "doc"
+  },
+  {
+   "seq": "6",
+   "desc": "EX-31.2",
+   "name": "tsla-2026x09x30xex312.htm",
+   "type": "EX-31.2",
+   "table": "doc"
+  },
+  {
+   "seq": "7",
+   "desc": "EX-32.1",
+   "name": "tsla-2026x09x30xex321.htm",
+   "type": "EX-32.1",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001628280-26-066775.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+ "headline": "Tesla Q3 revenue flat at $28.05B as profit falls on higher R&D",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0001628280-26-064366",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-10-02"
+  },
+  {
+   "acc": "0001628280-26-066738",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-10-21"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "Revenues",
+   "unit": "USD",
+   "value": 28046000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 28095000000,
+   "change_pct": -0.2
+  },
+  {
+   "label": "Operating income",
+   "concept": "OperatingIncomeLoss",
+   "unit": "USD",
+   "value": 718000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 1624000000,
+   "change_pct": -55.8
+  },
+  {
+   "label": "Net income",
+   "concept": "NetIncomeLoss",
+   "unit": "USD",
+   "value": 787000000,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 1373000000,
+   "change_pct": -42.7
+  },
+  {
+   "label": "Diluted EPS",
+   "concept": "EarningsPerShareDiluted",
+   "unit": "USD/shares",
+   "value": 0.22,
+   "period_end": "2026-09-30",
+   "days": 91,
+   "prior": 0.39,
+   "change_pct": -43.6
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": 14897000000,
+   "period_end": "2026-09-30",
+   "days": 272,
+   "prior": 10934000000,
+   "change_pct": 36.2
+  }
+ ],
+ "summary": "Tesla reported third-quarter 2026 revenue of $28.05 billion, down 0.2% year over year, with operating income of $718 million (-55.8%), net income attributable to common stockholders of $787 million (-42.7%) and diluted EPS of $0.22 (-43.6%). Research and development rose 69% to $2.76 billion on super intelligence, Optimus and silicon programs, and SG&A rose 29%, largely from stock-based compensation on the 2025 CEO Performance Award, while total gross margin improved to 19.6% from 18.0%, helped by tariff refunds. Automotive sales fell 1%, regulatory credits fell 73% including a $475 million reversal, and energy revenue fell 16%. Nine-month operating cash flow rose 36.2% to $14.90 billion, while capital expenditures were $13.01 billion; management expects 2026 capital expenditures above $20 billion. In September 2026 Tesla signed $30 billion of credit facilities, a $20 billion delayed draw term loan and $10 billion of revolvers, all undrawn. Debt principal was $9.28 billion, and cash plus short-term investments totaled $45.45 billion. New items include a $2.00 billion SpaceX investment and a board special committee exploring a deeper relationship with SpaceX, possibly a business combination, with no assurance of a transaction. Controls were reported effective, and litigation updates include the Ninth Circuit vacating class certification in a driver-assistance case.",
+ "importance": 4,
+ "tags": [
+  "Tesla",
+  "SpaceX special committee",
+  "Credit facilities",
+  "R&D and capex",
+  "Tariff refunds"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "Tesla, Inc.",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "sections_read": [
+   "Part I, Item 1. Financial Statements",
+   "Part I, Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "Part I, Item 3. Quantitative and Qualitative Disclosures about Market Risk",
+   "Part I, Item 4. Controls and Procedures",
+   "Part II, Item 1. Legal Proceedings",
+   "Part II, Item 1A. Risk Factors",
+   "Part II, Item 2. Unregistered Sales of Equity Securities and Use of Proceeds",
+   "Part II, Item 3. Defaults Upon Senior Securities",
+   "Part II, Item 4. Mine Safety Disclosures",
+   "Part II, Item 5. Other Information",
+   "Part II, Item 6. Exhibits"
+  ],
+  "chars": 137239,
+  "truncated": false
+ }
+}

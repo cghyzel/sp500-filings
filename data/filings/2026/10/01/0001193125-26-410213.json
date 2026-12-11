@@ -1,0 +1,86 @@
+{
+ "acc": "0001193125-26-410213",
+ "cik": 19617,
+ "ticker": "JPM",
+ "company": "JPMorgan Chase",
+ "form": "SCHEDULE 13D/A",
+ "date": "2026-10-01",
+ "category": "insider",
+ "form_desc": "Activist stake above 5% with intent to influence.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/19617/000119312526410213/0001193125-26-410213-index.htm",
+ "items": [],
+ "period": null,
+ "primary": "xslSCHEDULE_13D_X02/primary_doc.xml",
+ "filers": [
+  {
+   "name": "JPMORGAN CHASE & CO",
+   "role": "Filed by",
+   "cik": 19617,
+   "file_no": null
+  },
+  {
+   "name": "BLACKROCK MUNIHOLDINGS FUND, INC.",
+   "role": "Subject",
+   "cik": 1034665,
+   "file_no": "005-84413"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "",
+   "name": "xslSCHEDULE_13D_X02/primary_doc.xml",
+   "type": "SCHEDULE 13D/A",
+   "table": "doc"
+  },
+  {
+   "seq": "1",
+   "desc": "",
+   "name": "primary_doc.xml",
+   "type": "SCHEDULE 13D/A",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-99.1",
+   "name": "ck0000000000-ex99_1.pdf",
+   "type": "EX-99.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-99.5",
+   "name": "ck0000000000-ex99_5.pdf",
+   "type": "EX-99.5",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-99.8",
+   "name": "ck0000000000-ex99_8.pdf",
+   "type": "EX-99.8",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-99.9",
+   "name": "ck0000000000-ex99_9.pdf",
+   "type": "EX-99.9",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001193125-26-410213.txt",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "standard",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/19617/000119312526410213/xslSCHEDULE_13D_X02/primary_doc.xml",
+ "about": "Blackrock Muniholdings Fund, Inc.",
+ "headline": "JPMorgan Chase reports an activist stake in Blackrock Muniholdings Fund, Inc. (amended)",
+ "auto_headline": true,
+ "links": [],
+ "referenced_by": []
+}

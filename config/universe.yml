@@ -1,0 +1,18 @@
+# mode: top10 = design trial on the 10 largest companies; sp500 = every constituent.
+mode: top10
+
+# The 10 largest S&P 500 companies by market cap (checked 2026-12-11; refresh when switching back to top10).
+# GOOGL and GOOG are one company (one CIK), listed once.
+top10: [NVDA, AAPL, MSFT, AMZN, GOOGL, AVGO, META, TSLA, BRK.B, JPM]
+
+# S&P 500 constituents with CIKs, refreshed on each run in sp500 mode.
+constituents_url: https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv
+
+# Models for summaries (see pipeline/summarize.py).
+models:
+  major: claude-sonnet-5-5     # 10-K/10-Q: one paragraph from the full document; earnings 8-K summaries
+  routine: claude-haiku-5-5    # currently unused: only major reports are summarized
+  digest: claude-sonnet-5-5    # daily "major developments"
+
+# Rough per-run cap on input tokens sent to the API; the run stops summarizing cleanly when reached.
+daily_token_budget: 3000000

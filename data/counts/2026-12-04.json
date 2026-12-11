@@ -1,0 +1,17 @@
+{
+ "total": 67,
+ "by_form": {
+  "4": 1,
+  "424B2": 55,
+  "8-K": 2,
+  "FWP": 3,
+  "NT 10-Q": 1,
+  "SCHEDULE 13G/A": 5
+ },
+ "by_ticker": {
+  "NVDA": 2,
+  "JPM": 63,
+  "AMZN": 1,
+  "TSLA": 1
+ }
+}
