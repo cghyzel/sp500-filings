@@ -10,9 +10,10 @@ Every public SEC filing by S&P 500 companies, explained and summarized weekly, p
   (checked against the cover page before saving), and of earnings releases;
   notable events (leadership changes, deals, activist stakes, late filings) listed with a link to EDGAR;
   every other filing is linked on EDGAR from each company page, not stored.
-- **Links both ways** between related filings: amendment ↔ original, earnings 8-K ↔ 10-Q/10-K,
-  Form 144 ↔ Form 4, shelf ↔ prospectus supplements; every summary links to the original on EDGAR.
+- **Links both ways** between related filings: amendment ↔ original and earnings 8-K ↔ 10-Q/10-K;
+  every summary links to the original on EDGAR.
 - **Filing guide** explaining every form type.
+- Full specification: [SPEC.md](SPEC.md).
 
 ## How it runs
 
