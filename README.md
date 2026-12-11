@@ -68,3 +68,7 @@ Environment variables (set them yourself; never commit them):
 
 Summaries are AI-generated and may contain errors; the original filing on EDGAR is authoritative. Not investment advice.
 "S&P 500" is a trademark of S&P Dow Jones Indices; this project is not affiliated with it or with the SEC.
+
+## License
+
+[MIT](LICENSE). SEC filings are public records; the original documents on EDGAR remain authoritative.

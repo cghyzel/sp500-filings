@@ -203,6 +203,8 @@ workflow, run the tests, build with `--site-only` and deploy to GitHub Pages. No
 .venv\Scripts\python -m pytest -q
 ```
 
+The repository is MIT licensed (`LICENSE`).
+
 ## 10. Security and privacy
 
 - `SEC_USER_AGENT` and any Claude API key live only in the user's environment (read from the process or the Windows
@@ -250,7 +252,6 @@ credentials, and expect the first backfill to take hours under the SEC's 8 reque
 - **Cloud schedule** (deferred by the owner): a cloud scheduled task would run with the PC off. It needs
   `SEC_USER_AGENT` in the cloud environment and push access to the repo; the local task is paused once it works.
 - **Full S&P 500 mode** (§11.2).
-- **License** for the repository (none yet).
 - **Homepage listing**: add this project to cghyzel.github.io's Projects (a separate repository; needs approval).
 - Confirm TradingView's current widget terms for long-term use.
 
