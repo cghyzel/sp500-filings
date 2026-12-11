@@ -13,7 +13,8 @@
    "NVIDIA CORP/CA"
   ],
   "sic": "Semiconductors & Related Devices",
-  "fiscal_year_end": "0131"
+  "fiscal_year_end": "0131",
+  "exchange": "NASDAQ"
  },
  {
   "ticker": "AAPL",
@@ -31,7 +32,8 @@
    "APPLE COMPUTER INC/ FA"
   ],
   "sic": "Electronic Computers",
-  "fiscal_year_end": "0925"
+  "fiscal_year_end": "0925",
+  "exchange": "NASDAQ"
  },
  {
   "ticker": "MSFT",
@@ -45,7 +47,8 @@
   "sec_name": "MICROSOFT CORP",
   "former_names": [],
   "sic": "Services-Prepackaged Software",
-  "fiscal_year_end": "0630"
+  "fiscal_year_end": "0630",
+  "exchange": "NASDAQ"
  },
  {
   "ticker": "AMZN",
@@ -59,7 +62,8 @@
   "sec_name": "AMAZON COM INC",
   "former_names": [],
   "sic": "Retail-Catalog & Mail-Order Houses",
-  "fiscal_year_end": "1231"
+  "fiscal_year_end": "1231",
+  "exchange": "NASDAQ"
  },
  {
   "ticker": "GOOGL",
@@ -74,7 +78,8 @@
   "sec_name": "Alphabet Inc.",
   "former_names": [],
   "sic": "Services-Computer Programming, Data Processing, Etc.",
-  "fiscal_year_end": "1231"
+  "fiscal_year_end": "1231",
+  "exchange": "NASDAQ"
  },
  {
   "ticker": "AVGO",
@@ -90,7 +95,8 @@
    "Broadcom Ltd"
   ],
   "sic": "Semiconductors & Related Devices",
-  "fiscal_year_end": "1101"
+  "fiscal_year_end": "1101",
+  "exchange": "NASDAQ"
  },
  {
   "ticker": "META",
@@ -106,7 +112,8 @@
    "Facebook Inc"
   ],
   "sic": "Services-Computer Programming, Data Processing, Etc.",
-  "fiscal_year_end": "1231"
+  "fiscal_year_end": "1231",
+  "exchange": "NASDAQ"
  },
  {
   "ticker": "TSLA",
@@ -122,7 +129,8 @@
    "TESLA MOTORS INC"
   ],
   "sic": "Motor Vehicles & Passenger Car Bodies",
-  "fiscal_year_end": "1231"
+  "fiscal_year_end": "1231",
+  "exchange": "NASDAQ"
  },
  {
   "ticker": "BRK.B",
@@ -138,7 +146,8 @@
    "NBH INC"
   ],
   "sic": "Fire, Marine & Casualty Insurance",
-  "fiscal_year_end": "1231"
+  "fiscal_year_end": "1231",
+  "exchange": "NYSE"
  },
  {
   "ticker": "JPM",
@@ -157,6 +166,7 @@
    "CHEMICAL BANKING CORP"
   ],
   "sic": "National Commercial Banks",
-  "fiscal_year_end": "1231"
+  "fiscal_year_end": "1231",
+  "exchange": "NYSE"
  }
 ]

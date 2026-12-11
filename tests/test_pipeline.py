@@ -133,7 +133,7 @@ def built_site(tmp_path, monkeypatch):
     dg = digest.build(week, [r for r in recs if digest.week_id(r["date"]) == week], digest.week_counts(week), None)
     dg.update(summary="Results rose [0].\n\nA leadership change [1].", ai=True)  # cites a notable event too
     digest.digest_path(week).write_text(json.dumps(dg), encoding="utf-8")
-    univ = [{"ticker": "EXM", "tickers": ["EXM"], "cik": 1234567, "name": "Example Corp", "sector": "Technology",
+    univ = [{"ticker": "EXM", "tickers": ["EXM"], "cik": 1234567, "name": "Example Corp", "sector": "Technology", "exchange": "NASDAQ",
              "industry": "Software", "former_names": ["Old Example Inc"]}]
     out = tmp_path / "site"
     stats = build_site.Site(out).build(univ)
@@ -302,3 +302,18 @@ def test_agent_summary_path(tmp_path, monkeypatch):
     saved = fetch.load_existing(rec["date"], rec["acc"])
     assert saved["read_check"]["period_end"] == "2026-09-30" and saved["headline"] == "Example Corp grows revenue"
     assert summaries.pending([forms.prepare(saved)]) == []
+
+
+def test_quote_widgets(built_site):
+    out, _ = built_site
+    company = (out / "companies" / "EXM.html").read_text(encoding="utf-8")
+    report = (out / "filings" / "0001-26-000002.html").read_text(encoding="utf-8")
+    assert 'data-symbol="NASDAQ:EXM" data-range="12M"' in company
+    assert 'data-symbol="NASDAQ:EXM" data-range="3M"' in report and "assets/quotes.js" in report
+
+
+def test_listing_exchange():
+    from pipeline.universe import listing_exchange
+    sub = {"tickers": ["BRK-B", "BRK-A"], "exchanges": ["NYSE", "NYSE"]}
+    assert listing_exchange("BRK.B", sub) == "NYSE"
+    assert listing_exchange("NVDA", {"tickers": ["NVDA"], "exchanges": ["Nasdaq"]}) == "NASDAQ"

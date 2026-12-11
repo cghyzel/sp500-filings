@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import filing_card, event_row %}
+{% from "macros.html" import filing_card, event_row, quote %}
 {% block title %}{{ co.name }} ({{ co.ticker }}){% endblock %}
 {% block description %}Major SEC reports by {{ co.name }} ({{ co.ticker }}), summarized, with links to every filing on EDGAR.{% endblock %}
 {% block main %}
@@ -16,6 +16,7 @@
     <a class="pill" href="{{ edgar_company(co.cik, 'DEF 14A') }}">Proxy</a>
     <a class="pill" href="{{ edgar_company(co.cik, '4') }}">Insider (Form 4)</a>
   </p>
+  {{ quote(co) }}
 </section>
 <section aria-labelledby="h-major">
   <h2 id="h-major">Major reports</h2>

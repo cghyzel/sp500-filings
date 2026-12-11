@@ -75,3 +75,9 @@ table.data tr:target { background: var(--card); outline: 2px solid var(--seal); 
 .maker-name a { color: var(--ink); text-decoration: none; }
 .maker-name a:hover { color: var(--link); text-decoration: underline; }
 .maker-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px !important; font-size: .9rem; }
+/* TradingView quote widgets */
+.tv-quote { margin: 16px 0; padding: 8px 12px; min-height: 200px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.tv-quote iframe { display: block; color-scheme: light; }
+.tv-quote .tradingview-widget-copyright { font-size: .8rem; margin-top: 4px; }
+.tv-quote .tradingview-widget-copyright a { color: var(--muted); }
+@media print { .tv-quote { display: none; } }

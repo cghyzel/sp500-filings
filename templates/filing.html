@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import form_badge %}
+{% from "macros.html" import form_badge, quote %}
 {% block title %}{{ r.company }} {{ r.form }} · {{ r.date }}{% endblock %}
 {% block description %}{{ r.headline or r.form_desc }}{% endblock %}
 {% block main %}
@@ -22,6 +22,13 @@
   {% else %}<p class="muted">Summary pending.</p>{% endif %}
   {% if r.tags %}<ul class="chips">{% for t in r.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
 </section>
+{% if co.exchange %}
+<section aria-labelledby="h-stock">
+  <h2 id="h-stock">{{ co.ticker }} stock</h2>
+  <p class="meta">Live quote and the last 3 months, which include this filing ({{ r.date }}).</p>
+  {{ quote(co, "3M", 200) }}
+</section>
+{% endif %}
 {% if r.key_numbers %}
 <section aria-labelledby="h-num">
   <h2 id="h-num">Key numbers</h2>

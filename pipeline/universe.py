@@ -89,6 +89,7 @@ def build(edgar: Edgar, cfg: dict | None = None, tickers: list[str] | None = Non
             co["former_names"] = [f["name"] for f in sub.get("formerNames", [])]
             co["sic"] = sub.get("sicDescription", "")
             co["fiscal_year_end"] = sub.get("fiscalYearEnd", "")
+            co["exchange"] = listing_exchange(co["ticker"], sub)
             if not co["sector"]:
                 co["sector"] = sub.get("sicDescription", "")
 
@@ -100,3 +101,15 @@ def build(edgar: Edgar, cfg: dict | None = None, tickers: list[str] | None = Non
 
 def load() -> list[dict]:
     return json.loads(UNIVERSE_FILE.read_text(encoding="utf-8"))
+
+
+EXCHANGE_CODES = {"Nasdaq": "NASDAQ", "NYSE": "NYSE", "CBOE": "CBOE", "NYSE American": "AMEX", "NYSE Arca": "AMEX"}
+
+
+def listing_exchange(ticker: str, sub: dict) -> str:
+    """The exchange the company's main ticker trades on, as a market-data code (e.g. NASDAQ, NYSE)."""
+    tickers = [t.replace("-", ".").upper() for t in sub.get("tickers", [])]
+    exchanges = sub.get("exchanges", [])
+    i = tickers.index(ticker.upper()) if ticker.upper() in tickers else 0
+    name = exchanges[i] if i < len(exchanges) else ""
+    return EXCHANGE_CODES.get(name, (name or "").upper())

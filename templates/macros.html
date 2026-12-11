@@ -25,3 +25,9 @@
 {% endmacro %}
 
 {% macro ref_item(r, root) %}{% if has_page(r) %}<a href="{{ root }}filings/{{ r.acc }}.html">{{ r.company }} · {{ r.form }}</a>{% else %}<a href="{{ r.url_index }}">{{ r.company }} · {{ r.form }}</a>{% endif %}{% endmacro %}
+
+{% macro quote(co, range="12M", height=220) %}{% if co.exchange %}
+<div class="tv-quote tradingview-widget-container" data-symbol="{{ co.exchange }}:{{ co.ticker }}" data-range="{{ range }}" data-height="{{ height }}">
+  <p class="muted">Stock quote for {{ co.ticker }} loads from TradingView. <a href="https://www.tradingview.com/symbols/{{ co.exchange }}-{{ co.ticker }}/">View {{ co.ticker }} on TradingView</a>.</p>
+</div>
+{% endif %}{% endmacro %}
