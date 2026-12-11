@@ -68,3 +68,10 @@ table.data tr:target { background: var(--card); outline: 2px solid var(--seal); 
 .event > a:not(.badge):not(.co) { color: var(--ink); font-weight: 500; }
 .event > a:not(.badge):not(.co):hover { color: var(--link); }
 .edgar-links { gap: 8px; }
+/* about: made by */
+.maker { flex-direction: row; align-items: center; gap: 16px; max-width: 480px; }
+.maker p { margin: 0; }
+.maker-name { font-size: 1.15rem; font-weight: 700; }
+.maker-name a { color: var(--ink); text-decoration: none; }
+.maker-name a:hover { color: var(--link); text-decoration: underline; }
+.maker-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px !important; font-size: .9rem; }

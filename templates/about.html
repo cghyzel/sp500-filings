@@ -3,7 +3,7 @@
 {% block main %}
 <section aria-labelledby="h1">
   <h1 id="h1">About</h1>
-  <p class="bio">S&amp;P 500 Filings indexes every public SEC filing by S&amp;P 500 companies, explains what each one is, and summarizes the ones that matter, every business day.</p>
+  <p class="bio">S&amp;P 500 Filings indexes every public SEC filing by S&amp;P 500 companies, explains what each one is, and summarizes the ones that matter, every week.</p>
   <h2>How it works</h2>
   <ul class="bullets">
     <li>Once a week a scheduled job checks EDGAR for new filings by tracked companies.</li>
@@ -15,7 +15,12 @@
   <h2>Data and limits</h2>
   <p>All data comes from the SEC's <a href="https://www.sec.gov/edgar/search/">EDGAR</a> system, accessed under the SEC's fair-access policy. Summaries are AI-generated and may contain errors: every summary links to the original filing, which is the authoritative source. This site is not investment advice. "S&amp;P 500" is a trademark of S&amp;P Dow Jones Indices; this site is not affiliated with or endorsed by S&amp;P Dow Jones Indices or the SEC.</p>
   <p class="muted">Currently tracking {{ companies | length }} companies: {{ n_major }} major reports out of {{ n_filings }} filings{% if weeks %} from week {{ weeks[-1] }} to {{ weeks[0] }}{% endif %}.</p>
-  <h2>Made by</h2>
-  <p>Made by Chris Ghyzel — <a href="{{ homepage }}">{{ homepage }}</a>. Source code on <a href="{{ repo_url }}">GitHub</a>.</p>
+  <h2 id="h-made">Made by</h2>
+  <div class="maker card">
+    <div>
+      <p class="maker-name"><a href="{{ homepage }}">Chris Ghyzel</a></p>
+      <p class="maker-links"><a class="pill" href="{{ homepage }}">Homepage</a> <a class="pill" href="{{ repo_url }}">Source on GitHub</a> <a class="pill" href="https://www.linkedin.com/in/cghyzel/">LinkedIn</a></p>
+    </div>
+  </div>
 </section>
 {% endblock %}
