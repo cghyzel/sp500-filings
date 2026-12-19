@@ -1,0 +1,212 @@
+{
+ "acc": "0001730168-26-000094",
+ "cik": 1730168,
+ "ticker": "AVGO",
+ "company": "Broadcom",
+ "form": "10-K",
+ "date": "2026-12-16",
+ "category": "periodic",
+ "form_desc": "Annual report: business, risk factors, MD&A and audited financial statements.",
+ "url_index": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+ "items": [],
+ "period": "2026-11-01",
+ "primary": "avgo-20261101.htm",
+ "filers": [
+  {
+   "name": "Broadcom Inc.",
+   "role": "Filer",
+   "cik": 1730168,
+   "file_no": "001-38449"
+  }
+ ],
+ "documents": [
+  {
+   "seq": "1",
+   "desc": "10-K",
+   "name": "avgo-20261101.htm",
+   "type": "10-K",
+   "table": "doc"
+  },
+  {
+   "seq": "2",
+   "desc": "EX-19.1",
+   "name": "ex191insidertradingcomplia.htm",
+   "type": "EX-19.1",
+   "table": "doc"
+  },
+  {
+   "seq": "3",
+   "desc": "EX-21.1",
+   "name": "listofsubsidiaries-ex211.htm",
+   "type": "EX-21.1",
+   "table": "doc"
+  },
+  {
+   "seq": "4",
+   "desc": "EX-23.1",
+   "name": "ex231brcmfy26consent.htm",
+   "type": "EX-23.1",
+   "table": "doc"
+  },
+  {
+   "seq": "5",
+   "desc": "EX-31.1",
+   "name": "ex31111012026.htm",
+   "type": "EX-31.1",
+   "table": "doc"
+  },
+  {
+   "seq": "6",
+   "desc": "EX-31.2",
+   "name": "ex31211012026.htm",
+   "type": "EX-31.2",
+   "table": "doc"
+  },
+  {
+   "seq": "7",
+   "desc": "EX-32.1",
+   "name": "ex32111012026.htm",
+   "type": "EX-32.1",
+   "table": "doc"
+  },
+  {
+   "seq": "8",
+   "desc": "EX-32.2",
+   "name": "ex32211012026.htm",
+   "type": "EX-32.2",
+   "table": "doc"
+  },
+  {
+   "seq": "14",
+   "desc": "",
+   "name": "avgo-20261101_g1.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "15",
+   "desc": "",
+   "name": "image_01.jpg",
+   "type": "GRAPHIC",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission text file",
+   "name": "0001730168-26-000094.txt",
+   "type": "",
+   "table": "doc"
+  },
+  {
+   "seq": "",
+   "desc": "Complete submission files archive",
+   "name": "0001730168-26-000094.zip",
+   "type": "",
+   "table": "doc"
+  }
+ ],
+ "tier": "major",
+ "url_primary": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+ "headline": "Broadcom fiscal 2026 revenue up 67% to $106.5B on AI chip demand",
+ "auto_headline": false,
+ "links": [],
+ "referenced_by": [
+  {
+   "acc": "0001730168-26-000089",
+   "rel": "Earnings release",
+   "form": "8-K",
+   "date": "2026-12-09"
+  }
+ ],
+ "key_numbers": [
+  {
+   "label": "Revenue",
+   "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "unit": "USD",
+   "value": 106531000000,
+   "period_end": "2026-11-01",
+   "days": 363,
+   "prior": 63887000000,
+   "change_pct": 66.7
+  },
+  {
+   "label": "Operating income",
+   "concept": "OperatingIncomeLoss",
+   "unit": "USD",
+   "value": 54742000000,
+   "period_end": "2026-11-01",
+   "days": 363,
+   "prior": 25484000000,
+   "change_pct": 114.8
+  },
+  {
+   "label": "Net income",
+   "concept": "ProfitLoss",
+   "unit": "USD",
+   "value": 45466000000,
+   "period_end": "2026-11-01",
+   "days": 363,
+   "prior": 23126000000,
+   "change_pct": 96.6
+  },
+  {
+   "label": "Diluted EPS",
+   "concept": "EarningsPerShareDiluted",
+   "unit": "USD/shares",
+   "value": 9.31,
+   "period_end": "2026-11-01",
+   "days": 363,
+   "prior": 4.77,
+   "change_pct": 95.2
+  },
+  {
+   "label": "Operating cash flow",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "unit": "USD",
+   "value": 47239000000,
+   "period_end": "2026-11-01",
+   "days": 363,
+   "prior": 27537000000,
+   "change_pct": 71.5
+  }
+ ],
+ "summary": "Broadcom's fiscal 2026 (52 weeks ended November 1, 2026) revenue rose 66.7% to $106.53 billion, with operating income up 114.8% to $54.74 billion, net income up 96.6% to $45.47 billion and diluted EPS up 95.2% to $9.31. Semiconductor solutions revenue rose 103% to $74.9 billion on demand for custom AI accelerators and AI networking, while infrastructure software grew 17% to $31.6 billion, helped by VCF license revenue on contracts without termination for convenience. Operating cash flow was $47.24 billion, up 71.5%. Shareholders received $12.39 billion in dividends ($2.60 per share) and $8.45 billion in buybacks, and debt principal fell to $58.83 billion; in December the board authorized a new $20 billion repurchase program and declared a $0.72 quarterly dividend. Capital expenditures are expected to be higher in fiscal 2027. New disclosures include remaining performance obligations of about $186.0 billion, including a long-term custom AI accelerator contract, and AI rack financing: residual value guarantees capped at $43 billion with a special purpose entity and $29 billion with an existing leasing entity, plus a $15.7 billion delayed draw loan commitment to a customer. No RVG liabilities were recorded and no loans were drawn. Purchase commitments total $130.5 billion. One distributor was 49% of revenue. Singapore's global minimum tax pushed the effective tax rate to 13.0%. Controls were effective, with no restatement or going-concern language.",
+ "importance": 4,
+ "tags": [
+  "AI semiconductors",
+  "VMware software",
+  "capital returns",
+  "residual value guarantees",
+  "annual report"
+ ],
+ "model": "claude-sonnet-5-5",
+ "read_check": {
+  "company_name": "Broadcom Inc.",
+  "form": "10-K",
+  "period_end": "2026-11-01",
+  "sections_read": [
+   "Part I, Item 1. Business",
+   "Part I, Item 1A. Risk Factors",
+   "Part I, Item 1B. Unresolved Staff Comments",
+   "Part I, Item 1C. Cybersecurity",
+   "Part I, Item 2. Properties",
+   "Part I, Item 3. Legal Proceedings",
+   "Part I, Item 4. Mine Safety Disclosures",
+   "Part II, Item 5. Market for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities",
+   "Part II, Item 6. [Reserved]",
+   "Part II, Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "Part II, Item 7A. Quantitative and Qualitative Disclosures About Market Risk",
+   "Part II, Item 8. Financial Statements and Supplementary Data",
+   "Part II, Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure",
+   "Part II, Item 9A. Controls and Procedures",
+   "Part II, Item 9B. Other Information",
+   "Part II, Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections",
+   "Part III, Items 10-14",
+   "Part IV, Item 15. Exhibits and Financial Statement Schedules",
+   "Part IV, Item 16. Form 10-K Summary",
+   "Signatures"
+  ],
+  "chars": 332892,
+  "truncated": false
+ }
+}

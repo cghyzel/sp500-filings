@@ -1,0 +1,48 @@
+{
+ "week": "2026-W51",
+ "label": "14–18 Dec 2026",
+ "days": [
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18"
+ ],
+ "accs": [
+  "0001730168-26-000094"
+ ],
+ "count": 405,
+ "by_form": {
+  "144": 7,
+  "144/A": 1,
+  "424B2": 351,
+  "424B3": 7,
+  "FWP": 8,
+  "3": 2,
+  "4": 27,
+  "8-K": 1,
+  "10-K": 1
+ },
+ "by_ticker": {
+  "AVGO": 9,
+  "META": 2,
+  "NVDA": 2,
+  "TSLA": 5,
+  "JPM": 367,
+  "MSFT": 3,
+  "GOOGL": 13,
+  "AAPL": 2,
+  "BRK.B": 2
+ },
+ "by_day": {
+  "2026-12-14": 62,
+  "2026-12-15": 105,
+  "2026-12-16": 112,
+  "2026-12-17": 62,
+  "2026-12-18": 64
+ },
+ "ai": true,
+ "headline": "Broadcom's fiscal 2026 revenue jumps 67% to $106.5B on AI chips",
+ "summary": "Broadcom's 10-K for fiscal 2026 reported revenue up 66.7% to $106.53 billion and diluted EPS up 95.2% to $9.31, with semiconductor revenue doubling to $74.9 billion on custom AI accelerators and AI networking while infrastructure software grew 17% to $31.6 billion. It disclosed about $186.0 billion of remaining performance obligations, AI rack financing that includes residual value guarantees capped at $43 billion and $29 billion and a $15.7 billion delayed draw loan commitment to a customer, and a new $20 billion buyback authorization; one distributor accounted for 49% of revenue. [0]",
+ "model": "claude-sonnet-5-5"
+}
