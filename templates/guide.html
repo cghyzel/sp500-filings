@@ -51,7 +51,7 @@
 <section id="insider" aria-labelledby="h-insider">
   <h2 id="h-insider">Insider trading and ownership</h2>
   <p><strong>Form 3</strong>: an insider's initial holdings, within 10 days of becoming an officer, director or 10% owner. <strong>Form 4</strong>: any change in holdings, within 2 business days; the most common filing. Transaction codes: <strong>P</strong> open-market purchase (the most informative), <strong>S</strong> sale, <strong>A</strong> grant, <strong>M</strong> option exercise, <strong>F</strong> shares withheld for tax, <strong>G</strong> gift. A 10b5-1 note means the trade was scheduled in advance. <strong>Form 5</strong>: an annual catch-up. <strong>Form 144</strong>: notice of an insider's intent to sell restricted or control stock, often followed by a Form 4.</p>
-  <p><strong>Schedule 13D</strong>: anyone buying more than 5% with intent to influence or control (activists), within 5 business days; Item 4 states their plans. <strong>Schedule 13G</strong>: the short form for passive holders such as index funds. <strong>13F-HR</strong>: quarterly holdings of institutional managers.</p>
+  <p><strong>Schedule 13D</strong>: holders of more than 5% who may seek influence or control, such as activists, or who don't qualify for the short form, such as some founders and their estates; due within 5 business days. Item 4 states their plans. <strong>Schedule 13G</strong>: the short form for passive holders such as index funds. <strong>13F-HR</strong>: quarterly holdings of institutional managers.</p>
   <p>This site doesn't list insider forms; each company page links to its Form 4 filings on EDGAR.</p>
 </section>
 
@@ -72,7 +72,7 @@
 
 <section id="reference" aria-labelledby="h-ref">
   <h2 id="h-ref">Reference table</h2>
-  <p class="muted">On this site, <strong>major reports</strong> (10-K, 10-Q, 20-F, 40-F and earnings 8-Ks) get a page and an AI summary: one paragraph written from the full report for 10-K and 10-Q filings. <strong>Notable events</strong> (for example 8-Ks on deals or leadership changes, activist stakes, late-filing notices, mergers and proxy statements) are listed with a link to EDGAR. Everything else is on EDGAR via each company page.</p>
+  <p class="muted">On this site, <strong>major reports</strong> (10-K, 10-Q, 20-F, 40-F and earnings 8-Ks) get a page and an AI summary: one paragraph written from the full report for 10-K and 10-Q filings. <strong>Notable events</strong> (for example 8-Ks on deals or leadership changes, large ownership stakes, late-filing notices, mergers and proxy statements) are listed with a link to EDGAR. Everything else is on EDGAR via each company page.</p>
   <table class="data">
     <thead><tr><th>Form</th><th>What it is</th><th>On this site</th></tr></thead>
     <tbody>{% for f, (cat, tier, desc) in forms_table.items() %}<tr id="{{ f | form_slug }}"><td class="nowrap"><strong>{{ f }}</strong></td><td>{{ desc }}</td><td>{{ "Summarized" if tier == "major" else ("Notable event" if f in notable_forms else "Linked on EDGAR") }}</td></tr>{% endfor %}</tbody>

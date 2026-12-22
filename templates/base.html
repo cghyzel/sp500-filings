@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}S&amp;P 500 Filings{% endblock %} · S&amp;P 500 Filings</title>
-  <meta name="description" content="{% block description %}Weekly summaries of major SEC reports by S&amp;P 500 companies, with an explainer for every filing type.{% endblock %}">
+  <meta name="description" content="{% block description %}Weekly summaries of major SEC reports by {{ scope }}, with an explainer for every filing type.{% endblock %}">
   <meta property="og:type" content="website">
   {% if page_path == '404.html' %}
   <meta name="robots" content="noindex">

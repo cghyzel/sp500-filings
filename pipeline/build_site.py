@@ -132,7 +132,9 @@ class Site:
         for r in recs:
             r["co_slug"] = co_by_cik[r["cik"]]["slug"]
 
-        common = dict(weeks=weeks, companies=companies, by_acc=by_acc,
+        n = len(companies)
+        scope = "S&P 500 companies" if n > 100 else f"the {n} largest S&P 500 companies"  # top10 mode
+        common = dict(scope=scope, weeks=weeks, companies=companies, by_acc=by_acc,
                       n_major=sum(1 for r in recs if r["tier"] == "major"),
                       n_filings=sum(dg.get("count", 0) for dg in digests.values()))
         # The home page leads with the most recent week that had major developments.

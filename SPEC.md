@@ -5,13 +5,13 @@ Last updated 2026-12-11.
 
 ## 1. Purpose
 
-A public website that follows the SEC filings of S&P 500 companies and turns them into something a reader can
+A public website that follows the SEC filings of S&P 500 companies (currently the 10 largest) and turns them into something a reader can
 follow week by week:
 
 - a **weekly digest** of the major developments;
 - a **one-paragraph summary** of every 10-K and 10-Q, written by an AI that has read the whole document, and a
   summary of every earnings release;
-- a list of **notable events** (leadership changes, deals, activist stakes, late filings, proxies), each linked to EDGAR;
+- a list of **notable events** (leadership changes, deals, large ownership stakes, late filings, proxies), each linked to EDGAR;
 - a **link to EDGAR** for everything else, instead of copying or summarizing it;
 - a **filing guide** explaining what each form type is;
 - a **live stock quote** next to each company and each major report.
@@ -88,7 +88,7 @@ reason logged.
 1. **Right document** (`extract.report_document`): the text is at least 20,000 characters and its cover page says
    `FORM <type>`. Reports over 1,000,000 characters fall back to the cover plus the main sections and are marked truncated.
 2. **Cover-page match** (`summarize.read_check_problem`): the model returns the company name, form, period end and
-   the sections it read; the form must match, the period must be within 7 days of EDGAR's period of report, and at
+   the sections it read; the company and form must match, the period must be within 7 days of EDGAR's period of report, and at
    least 3 sections must be named.
 3. **Read to the end** (agent path only, `summaries.check_answer`): three verification codes are inserted into the
    text at one third, two thirds and the very end. The summary must return all three; only their SHA-256 hashes are
@@ -258,7 +258,7 @@ credentials, and expect the first backfill to take hours under the SEC's 8 reque
 
 ## 13. Acceptance checks
 
-- `pytest` passes (19 tests: parsing, tiers, weekly pages, read check, agent summary path, digest links, quote widgets,
+- `pytest` passes (20 tests: parsing, tiers, weekly pages, read check, agent summary path, digest links, quote widgets,
   exchange lookup, no search page).
 - Every 10-K/10-Q on the site has a summary with a passing read check, or shows "Summary pending" with a logged reason.
 - Every major report page links to its EDGAR original; every notable event links to EDGAR.

@@ -1,6 +1,6 @@
 # S&P 500 Filings
 
-Every public SEC filing by S&P 500 companies, explained and summarized weekly, published at
+Public SEC filings by the 10 largest S&P 500 companies, explained and summarized weekly, published at
 **https://cghyzel.github.io/sp500-filings/** in the same style as [cghyzel.github.io](https://cghyzel.github.io/).
 
 <img src="docs/demo.gif" width="320" alt="The site on a phone: this week's major developments, a Broadcom earnings summary, then the filing's own page with links to EDGAR.">
@@ -8,7 +8,7 @@ Every public SEC filing by S&P 500 companies, explained and summarized weekly, p
 - **Weekly digest** of major developments, ranked from 8-K items, form types and summary importance.
 - **One-paragraph summaries** of 10-K and 10-Q reports, written by Claude Sonnet after reading the whole document
   (checked against the cover page before saving), and of earnings releases;
-  notable events (leadership changes, deals, activist stakes, late filings) listed with a link to EDGAR;
+  notable events (leadership changes, deals, large ownership stakes, late filings) listed with a link to EDGAR;
   every other filing is linked on EDGAR from each company page, not stored.
 - **Links both ways** between related filings: amendment ↔ original and earnings 8-K ↔ 10-Q/10-K;
   every summary links to the original on EDGAR.
@@ -20,7 +20,7 @@ Every public SEC filing by S&P 500 companies, explained and summarized weekly, p
 ```
 SEC EDGAR ──► pipeline.run ──► data/ (JSON, committed) ──► git push ──► GitHub Actions (pages.yml) ──► GitHub Pages
                  │                                                        builds site/ with --site-only
-                 └─ Claude API (summaries, digest)
+                 └─ Claude (summaries, digest): Claude Code agents, or the API with a key
 ```
 
 The weekly update is the Claude Code skill **`/weekly-filings`** (`.claude/skills/weekly-filings/SKILL.md`):

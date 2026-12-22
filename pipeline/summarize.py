@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 
 from . import forms
 from .extract import fmt_number
@@ -220,11 +221,24 @@ class Summarizer:
         return self._call(self.models["digest"], prompt, 8000, "medium")
 
 
+_COMPANY_SUFFIXES = {"inc", "incorporated", "corp", "corporation", "co", "company", "companies", "ltd", "limited", "plc",
+                     "llc", "lp", "nv", "sa", "ag", "the", "and"}
+
+
+def _company_key(name: str) -> str:
+    """A name without case, punctuation, state tags (/DE/) or legal suffixes: 'AMAZON COM INC' equals 'Amazon.com, Inc.'"""
+    name = re.sub(r"/[A-Za-z]{2,3}/?\s*$", " ", name or "").lower().replace("'", "").replace("\u2019", "")
+    return "".join(w for w in re.findall(r"[^\W_]+", name) if w not in _COMPANY_SUFFIXES)
+
+
 def read_check_problem(rec: dict, check: dict) -> str | None:
     """Why the model's facts from the document don't match EDGAR's record, or None if they do."""
     import datetime as dt
     if forms.base_form(check.get("form", "").upper().replace("FORM", "").strip()) != forms.base_form(rec["form"]):
         return f"form {check.get('form')!r} vs {rec['form']}"
+    names = [rec.get("company")] + [f.get("name") for f in rec.get("filers") or []]
+    if _company_key(check.get("company_name", "")) not in {_company_key(n) for n in names if n} - {""}:
+        return f"company {check.get('company_name')!r} vs {rec.get('company')!r}"
     if rec.get("period"):
         try:
             gap = abs((dt.date.fromisoformat(check["period_end"]) - dt.date.fromisoformat(rec["period"])).days)

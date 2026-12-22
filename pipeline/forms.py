@@ -42,8 +42,8 @@ FORMS: dict[str, tuple[str, str, str]] = {
     "4": ("insider", "rollup", "Change in insider ownership (buy, sell, grant, exercise), due in 2 business days."),
     "5": ("insider", "rollup", "Annual catch-up of insider transactions."),
     "144": ("insider", "rollup", "Notice of an insider's proposed sale of restricted or control stock."),
-    "SC 13D": ("insider", "standard", "Activist stake above 5% with intent to influence."),
-    "SCHEDULE 13D": ("insider", "standard", "Activist stake above 5% with intent to influence."),
+    "SC 13D": ("insider", "standard", "Stake above 5% whose holder may seek influence, or doesn't qualify for the shorter Schedule 13G."),
+    "SCHEDULE 13D": ("insider", "standard", "Stake above 5% whose holder may seek influence, or doesn't qualify for the shorter Schedule 13G."),
     "SC 13G": ("insider", "rollup", "Passive stake above 5% (index funds, large asset managers)."),
     "SCHEDULE 13G": ("insider", "rollup", "Passive stake above 5% (index funds, large asset managers)."),
     "13F-HR": ("insider", "index", "Quarterly holdings report of an institutional investment manager."),
@@ -169,12 +169,12 @@ def auto_headline(rec: dict) -> str:
     amend = " (amended)" if is_amendment(form) else ""
     if base in OWNERSHIP:
         fb, sj = stake_parties(rec)
-        kind = "activist" if "13D" in base else "passive"
-        art = "an" if kind == "activist" else "a"
+        kind = "stake" if "13D" in base else "passive stake"
+        note = (" (Schedule 13D, amended)" if amend else " (Schedule 13D)") if "13D" in base else amend
         if sj and sj.get("cik") != rec["cik"]:
-            return f"{rec['company']} reports {art} {kind} stake in {_clean_name(sj['name'])}{amend}"
+            return f"{rec['company']} reports a {kind} in {_clean_name(sj['name'])}{note}"
         if fb:
-            return f"{_clean_name(fb['name'])} reports {art} {kind} stake in {rec['company']}{amend}"
+            return f"{_clean_name(fb['name'])} reports a {kind} in {rec['company']}{note}"
     if base == "8-K" and rec.get("items"):
         names = [ITEMS_8K.get(i, f"Item {i}") for i in rec["items"] if i != "9.01"] or ["Exhibits"]
         return "; ".join(names) + amend
@@ -183,6 +183,7 @@ def auto_headline(rec: dict) -> str:
 
 def prepare(rec: dict) -> dict:
     """Derived fields for display; safe to call repeatedly."""
+    rec["form_desc"] = form_info(rec["form"])[2]  # current wording, not the wording saved with the record
     if base_form(rec["form"]) in OWNERSHIP:
         fb, sj = stake_parties(rec)
         if sj and sj.get("cik") != rec["cik"]:

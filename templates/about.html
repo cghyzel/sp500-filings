@@ -3,12 +3,12 @@
 {% block main %}
 <section aria-labelledby="h1">
   <h1 id="h1">About</h1>
-  <p class="bio">S&amp;P 500 Filings indexes every public SEC filing by S&amp;P 500 companies, explains what each one is, and summarizes the ones that matter, every week.</p>
+  <p class="bio">S&amp;P 500 Filings indexes every public SEC filing by {{ scope }}, explains what each one is, and summarizes the ones that matter, every week.</p>
   <h2>How it works</h2>
   <ul class="bullets">
     <li>Once a week a scheduled job checks EDGAR for new filings by tracked companies.</li>
     <li>Quarterly and annual reports (10-Q, 10-K) get a one-paragraph summary by Claude Sonnet, written after it reads the whole report, financial statements included. Before a summary is kept, the company, form and period it reports from the cover page must match EDGAR's records. Earnings releases get a summary from the press release and the company's XBRL financial data.</li>
-    <li>Notable events, such as leadership changes, deals, restatements, activist stakes and late-filing notices, are listed with a factual headline taken from the filing's own data and a link to EDGAR. Every other filing is one click away on EDGAR from each company page.</li>
+    <li>Notable events, such as leadership changes, deals, restatements, large ownership stakes and late-filing notices, are listed with a factual headline taken from the filing's own data and a link to EDGAR. Every other filing is one click away on EDGAR from each company page.</li>
     <li>Related reports are linked both ways: amendments and originals, earnings releases and the quarterly report that follows.</li>
     <li>A weekly digest ranks the week's developments. The site is static HTML published on GitHub Pages.</li>
   </ul>

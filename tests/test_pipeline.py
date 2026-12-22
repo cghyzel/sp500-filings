@@ -190,6 +190,9 @@ def test_auto_headlines_and_stake_subject():
     forms.prepare(stake)
     assert stake["headline"] == "Example Corp reports a passive stake in Delta Air Lines, Inc. (amended)"
     assert stake["about"] == "Delta Air Lines, Inc."
+    # A 13D says who holds the stake, not that they're an activist.
+    d13 = forms.prepare({**stake, "form": "SCHEDULE 13D", "headline": None})
+    assert d13["headline"] == "Example Corp reports a stake in Delta Air Lines, Inc. (Schedule 13D)"
     k8 = forms.prepare(_rec("0001-26-000011", "8-K", "2026-11-16", items=["5.02", "9.01"]))
     assert k8["headline"] == "Director or officer changes"
     # An AI headline is kept.
@@ -260,6 +263,10 @@ def test_read_check():
     assert read_check_problem(rec, ok) is None
     assert read_check_problem(rec, {**ok, "period_end": "2025-09-30"})
     assert read_check_problem(rec, {**ok, "form": "10-K"})
+    assert read_check_problem(rec, {**ok, "company_name": "Other Corp"})
+    assert read_check_problem(rec, {**ok, "company_name": ""})
+    amazon = {**rec, "company": "Amazon", "filers": [{"name": "AMAZON COM INC"}]}
+    assert read_check_problem(amazon, {**ok, "company_name": "AMAZON.COM, INC."}) is None
     assert read_check_problem(rec, {**ok, "sections_read": ["Cover"]})
 
 
