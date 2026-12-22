@@ -90,9 +90,9 @@ reason logged.
 2. **Cover-page match** (`summarize.read_check_problem`): the model returns the company name, form, period end and
    the sections it read; the company and form must match, the period must be within 7 days of EDGAR's period of report, and at
    least 3 sections must be named.
-3. **Read to the end** (agent path only, `summaries.check_answer`): three verification codes are inserted into the
-   text at one third, two thirds and the very end. The summary must return all three; only their SHA-256 hashes are
-   stored for checking.
+3. **Read to the end** (both paths, `summarize.with_codes`): three verification codes are inserted into the
+   text at one third, two thirds and the very end. The answer must return all three. On the agent path only their SHA-256
+   hashes are stored for checking. Good evidence of a full read, not proof, and it says nothing about accuracy.
 4. **Shape:** one paragraph of 130–280 words (earnings releases 100–360).
 
 ### 5.3 Two ways to run the summaries

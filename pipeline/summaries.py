@@ -21,14 +21,13 @@ import argparse
 import hashlib
 import json
 import re
-import secrets
 import shutil
 import sys
 
 from . import config, digest, extract, fetch, forms
 from .build_site import load_records
 from .edgar import Edgar
-from .summarize import MAJOR_INSTRUCTIONS, REPORT_INSTRUCTIONS, SYSTEM, Summarizer, read_check_problem
+from .summarize import MAJOR_INSTRUCTIONS, REPORT_INSTRUCTIONS, SYSTEM, Summarizer, clean_codes, read_check_problem, with_codes
 
 JOBS = config.CACHE / "summary-jobs"
 LINE_WIDTH = 400          # the Read tool truncates very long lines, so wrap them
@@ -53,15 +52,6 @@ def _wrap(text: str) -> list[str]:
             line = line[cut:].lstrip()
         lines.append(line)
     return lines
-
-
-def _with_codes(lines: list[str]) -> tuple[list[str], list[str]]:
-    codes = [f"{secrets.token_hex(2).upper()}-{secrets.token_hex(2).upper()}" for _ in range(3)]
-    n = len(lines)
-    out = list(lines)
-    for pos, label, code in sorted(zip([n, 2 * n // 3, n // 3], "CBA", codes[::-1]), reverse=True):
-        out.insert(pos, f"[[verification code {label}: {code}]]")
-    return out, codes
 
 
 def pending(recs: list[dict]) -> list[dict]:
@@ -114,7 +104,7 @@ def export(edgar: Edgar, accs: list[str] | None = None, log=print) -> list[dict]
             if doc["problem"]:
                 log(f"skip {r['ticker']} {r['form']} {r['date']}: {doc['problem']}")
                 continue
-            lines, codes = _with_codes(_wrap(doc["text"]))
+            lines, codes = with_codes(_wrap(doc["text"]))
             chars, truncated = doc["chars"], doc["truncated"]
             instructions = REPORT_INSTRUCTIONS.format(form=r["form"])
         else:
@@ -170,8 +160,7 @@ def check_answer(rec: dict, meta: dict, ans: dict) -> str | None:
     if meta["report"]:
         if "\n\n" in ans["summary"].strip():
             return "summary must be one paragraph"
-        codes = [str(c).strip().upper() for c in ans.get("verification_codes") or []]
-        if [_hash(c) for c in codes] != meta["code_hashes"]:
+        if [_hash(c) for c in clean_codes(ans)] != meta["code_hashes"]:
             return "verification codes don't match: the document wasn't read to the end"
         problem = read_check_problem(rec, ans.get("document_check") or {})
         if problem:

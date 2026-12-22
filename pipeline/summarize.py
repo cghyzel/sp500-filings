@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import secrets
 
 from . import forms
 from .extract import fmt_number
@@ -38,9 +39,11 @@ REPORT_SCHEMA = {
             "required": ["company_name", "form", "period_end", "sections_read"],
             "additionalProperties": False,
         },
+        "verification_codes": {"type": "array", "items": {"type": "string"},
+                               "description": "Codes A, B and C, exactly as written in the document."},
         **SCHEMA["properties"],
     },
-    "required": ["document_check"] + SCHEMA["required"],
+    "required": ["document_check", "verification_codes"] + SCHEMA["required"],
     "additionalProperties": False,
 }
 
@@ -162,17 +165,23 @@ class Summarizer:
         reading the full document. Returns None (leaving it pending) unless the read check passes."""
         if not self.enabled or doc.get("problem") or not doc.get("text"):
             return None
+        lines, codes = with_codes(doc["text"].splitlines())
+        text = "\n".join(lines)
         prompt = (
             self._header(rec, numbers)
             + (f"Note: the document is {doc['chars']:,} characters, so only the cover page, risk factors "
                "and MD&A are included below.\n" if doc.get("truncated") else "")
-            + "\n" + REPORT_INSTRUCTIONS.format(form=rec["form"]) + "\n\n"
-            + f"<filing_text>\n{doc['text']}\n</filing_text>"
+            + "\n" + REPORT_INSTRUCTIONS.format(form=rec["form"])
+            + " The document contains three verification codes (A, B and C), the last at the very end: copy "
+              "them into 'verification_codes', and leave them out of the summary.\n\n"
+            + f"<filing_text>\n{text}\n</filing_text>"
         )
         res = self._call(self.models["major"], prompt, 16000, "high", REPORT_SCHEMA)
         if not res:
             return None
-        problem = read_check_problem(rec, res["document_check"])
+        problem = ("verification codes don't match" if clean_codes(res) != codes
+                   else read_check_problem(rec, res["document_check"]))
+        res.pop("verification_codes", None)
         if problem:
             self.log(f"  {rec['ticker']} {rec['form']} {rec['date']}: read check failed ({problem}); left pending")
             return None
@@ -219,6 +228,21 @@ class Summarizer:
             "several filings tell one story (an earnings release and its 10-Q), cover them in one paragraph. "
             "Importance is for the whole set, 1-5.\n\n" + lines)
         return self._call(self.models["digest"], prompt, 8000, "medium")
+
+
+def with_codes(lines: list[str]) -> tuple[list[str], list[str]]:
+    """The document with three random codes: a third of the way in, two thirds, and at the end. An answer
+    that can't quote all three is rejected, on both the agent and the API path."""
+    codes = [f"{secrets.token_hex(2).upper()}-{secrets.token_hex(2).upper()}" for _ in range(3)]
+    n = len(lines)
+    out = list(lines)
+    for pos, label, code in sorted(zip([n, 2 * n // 3, n // 3], "CBA", codes[::-1]), reverse=True):
+        out.insert(pos, f"[[verification code {label}: {code}]]")
+    return out, codes
+
+
+def clean_codes(answer: dict) -> list[str]:
+    return [str(c).strip().upper() for c in answer.get("verification_codes") or []]
 
 
 _COMPANY_SUFFIXES = {"inc", "incorporated", "corp", "corporation", "co", "company", "companies", "ltd", "limited", "plc",

@@ -287,15 +287,23 @@ def test_summarize_report_discards_unverified_summary():
     answer = {"document_check": {"company_name": "Example Corp", "form": "10-Q", "period_end": "2026-09-30",
                                  "sections_read": ["Item 1", "Item 2", "Item 1A"]},
               "headline": "h", "summary": "One paragraph.", "importance": 3, "tags": []}
-    sent = {}
+    sent, wrong_codes = {}, []
 
     def fake_call(model, prompt, max_tokens, effort, schema=None):
         sent.update(model=model, prompt=prompt, effort=effort)
-        return json.loads(json.dumps(answer))
+        found = re.findall(r"\[\[verification code [ABC]: (\S+)\]\]", prompt)
+        return {**json.loads(json.dumps(answer)), "verification_codes": wrong_codes or found}
     s.client, s._call = object(), fake_call
     res = s.summarize_report(rec, doc, [])
     assert res["read_check"]["period_end"] == "2026-09-30" and res["read_check"]["chars"] == doc["chars"]
-    assert sent["model"] == "claude-sonnet-5-5" and doc["text"] in sent["prompt"]
+    assert sent["model"] == "claude-sonnet-5-5" and "verification_codes" not in res
+    text = sent["prompt"].split("<filing_text>\n")[1].split("\n</filing_text>")[0]
+    assert len(re.findall(r"\[\[verification code", text)) == 3 and text.endswith("]]")
+    kept = [line for line in text.splitlines() if not line.startswith("[[verification code")]
+    assert kept == doc["text"].splitlines()  # nothing else changed
+    wrong_codes[:] = ["0000-0000"] * 3
+    assert s.summarize_report(rec, doc, []) is None
+    wrong_codes.clear()
     answer["document_check"]["period_end"] = "2026-06-30"
     assert s.summarize_report(rec, doc, []) is None
 
