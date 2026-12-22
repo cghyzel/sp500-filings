@@ -59,12 +59,17 @@ def nice_date(s: str) -> str:
     return f"{d:%a} {d.day} {d:%b %Y}"
 
 
+def page_url(path: str) -> str:
+    """The page's one public address: index pages are known by their folder."""
+    return config.SITE_URL + re.sub(r"(^|/)index\.html$", r"\1", path)
+
+
 class Site:
     def __init__(self, out: Path = config.SITE):
         self.out = out
         self.env = Environment(loader=FileSystemLoader(config.TEMPLATES),
                                autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True)
-        self.env.filters.update(paragraphs=paragraphs, nice_date=nice_date, money=fmt_number,
+        self.env.filters.update(paragraphs=paragraphs, page_url=page_url, nice_date=nice_date, money=fmt_number,
                                 form_slug=forms.slug, item_name=lambda i: forms.ITEMS_8K.get(i, ""))
         self.env.globals.update(site_url=config.SITE_URL, repo_url=config.REPO_URL,
                                 homepage=config.HOMEPAGE_URL, year=dt.date.today().year,
@@ -78,6 +83,14 @@ class Site:
         dest = self.out / path
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(self.env.get_template(template).render(**ctx), encoding="utf-8")
+
+    def write_sitemap(self) -> None:
+        """List every page except the 404, for search engines."""
+        paths = sorted(p.relative_to(self.out).as_posix() for p in self.out.rglob("*.html") if p.name != "404.html")
+        urls = "".join(f"  <url><loc>{html.escape(page_url(p))}</loc></url>\n" for p in paths)
+        (self.out / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding="utf-8")
 
     def build(self, universe: list[dict]) -> dict:
         recs = load_records()
@@ -149,5 +162,6 @@ class Site:
                     items_8k=forms.ITEMS_8K, notable_forms=forms.notable_forms(), **common)
         self.render("about.html", "about.html", nav="about", **common)
         self.render("404.html", "404.html", nav="", root=config.SITE_URL, **common)
+        self.write_sitemap()
         return {"pages": sum(1 for _ in self.out.rglob("*.html")), "major": common["n_major"],
                 "notable": len(recs) - common["n_major"], "weeks": len(weeks)}

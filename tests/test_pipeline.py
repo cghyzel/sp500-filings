@@ -160,6 +160,19 @@ def test_site_builds_and_internal_links_resolve(built_site):
     assert not broken, broken[:10]
 
 
+def test_sitemap_matches_canonical_urls(built_site):
+    out, _ = built_site
+    listed = re.findall(r"<loc>([^<]+)</loc>", (out / "sitemap.xml").read_text(encoding="utf-8"))
+    canonical = []
+    for page in out.rglob("*.html"):
+        found = re.findall(r'<link rel="canonical" href="([^"]+)"', page.read_text(encoding="utf-8"))
+        assert len(found) == (0 if page.name == "404.html" else 1), page.name
+        canonical += found
+    assert sorted(listed) == sorted(canonical)
+    assert config.SITE_URL in listed and config.SITE_URL + "weekly/" in listed
+    assert 'content="noindex"' in (out / "404.html").read_text(encoding="utf-8")
+
+
 def test_about_links_homepage(built_site):
     out, _ = built_site
     about = (out / "about.html").read_text(encoding="utf-8")

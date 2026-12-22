@@ -130,7 +130,8 @@ Static HTML built by `python -m pipeline.run --site-only` (`pipeline/build_site.
 | Filing pages (`filings/<accession>.html`) | Major reports only: headline, form badge, links to the original and filing index, 8-K items, summary with read-check note, stock widget, key numbers, related filings, documents. |
 | Filing guide (`filing-guide.html`) | What each form type is and which ones the site tracks as notable. |
 | About (`about.html`) | What the site is, how it runs (every week), data sources, TradingView credit, disclaimer, and a "Made by" card: Chris Ghyzel with Homepage, Source on GitHub and LinkedIn links. |
-| `404.html` | Not found. |
+| `404.html` | Not found; kept out of search engines. |
+| `sitemap.xml` | Every page but the 404, at the same canonical URL the page names. Listed in the homepage repo's sitemap index. |
 
 ### 7.2 Links between filings
 

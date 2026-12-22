@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% from "macros.html" import filing_card, event_row, ref_item %}
-{% block title %}Week of {{ digest.label }}{% endblock %}
+{% block title %}SEC filings, week of {{ digest.label }}{% endblock %}
 {% block description %}Major SEC filings by S&amp;P 500 companies in the week of {{ digest.label }}{% if digest.headline %}: {{ digest.headline }}{% endif %}{% endblock %}
 {% block main %}
 <section aria-labelledby="h1">

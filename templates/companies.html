@@ -1,5 +1,6 @@
 {% extends "base.html" %}
-{% block title %}Companies{% endblock %}
+{% block title %}SEC filings by company{% endblock %}
+{% block description %}SEC filings by company: {{ companies | length }} tracked S&amp;P 500 companies, each with its latest major reports and EDGAR links.{% endblock %}
 {% block main %}
 <section aria-labelledby="h1">
   <h1 id="h1">Companies</h1>

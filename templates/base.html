@@ -6,7 +6,12 @@
   <title>{% block title %}S&amp;P 500 Filings{% endblock %} · S&amp;P 500 Filings</title>
   <meta name="description" content="{% block description %}Weekly summaries of major SEC reports by S&amp;P 500 companies, with an explainer for every filing type.{% endblock %}">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="{{ site_url }}{{ page_path }}">
+  {% if page_path == '404.html' %}
+  <meta name="robots" content="noindex">
+  {% else %}
+  <link rel="canonical" href="{{ page_path | page_url }}">
+  {% endif %}
+  <meta property="og:url" content="{{ page_path | page_url }}">
   <meta property="og:title" content="{{ self.title() }}">
   <meta property="og:description" content="{{ self.description() }}">
   <link rel="icon" href="{{ root }}assets/icon.svg" type="image/svg+xml">
