@@ -173,6 +173,15 @@ def test_sitemap_matches_canonical_urls(built_site):
     assert 'content="noindex"' in (out / "404.html").read_text(encoding="utf-8")
 
 
+def test_coverage_says_largest_only_for_the_top10():
+    def univ(*tickers):
+        return [{"ticker": t} for t in tickers]
+    top = config.load()["top10"]
+    assert build_site.coverage(univ(*top)) == f"the {len(top)} largest S&P 500 companies"
+    assert build_site.coverage(univ("AAPL", "MSFT")) == "2 S&P 500 companies"
+    assert build_site.coverage(univ(*(f"T{i}" for i in range(500)))) == "S&P 500 companies"
+
+
 def test_about_links_homepage(built_site):
     out, _ = built_site
     about = (out / "about.html").read_text(encoding="utf-8")

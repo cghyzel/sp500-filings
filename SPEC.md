@@ -258,7 +258,7 @@ credentials, and expect the first backfill to take hours under the SEC's 8 reque
 
 ## 13. Acceptance checks
 
-- `pytest` passes (20 tests: parsing, tiers, weekly pages, read check, agent summary path, digest links, quote widgets,
+- `pytest` passes (21 tests: parsing, tiers, weekly pages, read check, agent summary path, digest links, quote widgets,
   exchange lookup, no search page).
 - Every 10-K/10-Q on the site has a summary with a passing read check, or shows "Summary pending" with a logged reason.
 - Every major report page links to its EDGAR original; every notable event links to EDGAR.
