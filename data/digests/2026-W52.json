@@ -1,0 +1,36 @@
+{
+ "week": "2026-W52",
+ "label": "21–25 Dec 2026",
+ "days": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ],
+ "accs": [
+  "0001193125-26-505717"
+ ],
+ "count": 145,
+ "by_form": {
+  "144": 4,
+  "3": 1,
+  "424B2": 134,
+  "FWP": 5,
+  "SCHEDULE 13D/A": 1
+ },
+ "by_ticker": {
+  "AVGO": 3,
+  "META": 1,
+  "BRK.B": 2,
+  "JPM": 139
+ },
+ "by_day": {
+  "2026-12-21": 60,
+  "2026-12-22": 85
+ },
+ "ai": true,
+ "headline": "Estate of Warren E. Buffett files amended Schedule 13D on Berkshire Hathaway",
+ "summary": "Berkshire Hathaway: the personal corepresentatives of the Estate of Warren E. Buffett, Deceased, filed an amended Schedule 13D covering their stake in the company on December 21, 2026 [0].",
+ "model": "claude-sonnet-5-5"
+}
