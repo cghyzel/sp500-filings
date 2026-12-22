@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from pipeline import build_site, config, digest, extract, fetch, forms, links
+from pipeline import build_site, config, digest, extract, fetch, figures, forms, links
 
 DAILY_INDEX = """Description:           Daily Index of EDGAR Dissemination Feed by Form Type
 Last Data Received:    December 10, 2026
@@ -304,6 +304,11 @@ def test_summarize_report_discards_unverified_summary():
     wrong_codes[:] = ["0000-0000"] * 3
     assert s.summarize_report(rec, doc, []) is None
     wrong_codes.clear()
+    answer["summary"] = "Revenue was $9.9 billion."  # not in the filing
+    assert s.summarize_report(rec, doc, []) is None
+    xbrl = {"label": "Revenue", "unit": "USD", "value": 9.9e9, "period_end": "2026-09-30", "days": 91}
+    assert s.summarize_report(rec, doc, [xbrl]) is not None  # but fine if the key numbers have it
+    answer["summary"] = "One paragraph."
     answer["document_check"]["period_end"] = "2026-06-30"
     assert s.summarize_report(rec, doc, []) is None
 
@@ -334,11 +339,49 @@ def test_agent_summary_path(tmp_path, monkeypatch):
     assert "read check" in attempt(document_check={**answer["document_check"], "period_end": "2026-06-30"})
     assert "words" in attempt(summary="Too short.")
     assert "one paragraph" in attempt(summary=" ".join(["word"] * 90) + "\n\n" + " ".join(["word"] * 90))
+    invented = " ".join(["word"] * 180) + " Margin was 41.7%."
+    assert "41.7%" in attempt(summary=invented)
     assert fetch.load_existing(rec["date"], rec["acc"]).get("summary") is None
+    assert ": saved " in summaries.apply(rec["acc"], figures_ok=True)  # checked by hand
     assert ": saved " in attempt()
     saved = fetch.load_existing(rec["date"], rec["acc"])
     assert saved["read_check"]["period_end"] == "2026-09-30" and saved["headline"] == "Example Corp grows revenue"
     assert summaries.pending([forms.prepare(saved)]) == []
+
+
+FIGURES_TEXT = """Condensed statements (in millions, except per share data)
+Revenue
+$
+64,601
+51,242
+Costs 51,613 30,707 68 %
+Units delivered 486,532 -2%
+Diluted EPS $ 3.83 $ 1.05
+We expect revenue of $73-76 billion and a tax rate of 15-17%. Foreign exchange cost 400 basis points, or 4%.
+We issued $45.0 billion of dollar notes and $35.8 billion of euro notes.
+"""
+
+
+@pytest.mark.parametrize("claim", [
+    "Revenue was $64.60 billion.", "Revenue was $64.6B.", "Revenue was $64,601 million.", "Costs rose 68 percent.",
+    "Revenue rose 26% to $64.6 billion.",              # computed from the two amounts
+    "It delivered 486,532 units, down 2%.", "EPS was $3.83.", "It guided to $73-76 billion and a 15% to 17% tax rate.",
+    "Currency cost 400 basis points.", "It issued $80.8 billion of notes.",  # a sum
+    "On October 21, 2026 it filed a 10-Q for Q3 under Item 2.02 with Exhibit 99.1.",  # names, not figures
+])
+def test_figures_found(claim):
+    assert figures.check(claim, figures.Source(FIGURES_TEXT))["missing"] == []
+
+
+@pytest.mark.parametrize("claim, missing", [
+    ("Revenue was $46.60 billion.", "$46.60 billion"), ("Revenue was $64.61 billion.", "$64.61 billion"),
+    ("Revenue was $64.6 million.", "$64.6 million"),   # right digits, wrong unit
+    ("Revenue rose 29% to $64.6 billion.", "29%"), ("Costs rose 86%.", "86%"),
+    ("It delivered 468,532 units.", "468,532"), ("It guided to $73-79 billion.", "$73-79 billion"),
+])
+def test_figures_missing(claim, missing):
+    res = figures.check(claim, figures.Source(FIGURES_TEXT))
+    assert res["missing"] == [missing] and missing in figures.problem(res)
 
 
 def test_quote_widgets(built_site):

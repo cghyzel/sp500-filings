@@ -7,7 +7,7 @@
   <h2>How it works</h2>
   <ul class="bullets">
     <li>Once a week a scheduled job checks EDGAR for new filings by tracked companies.</li>
-    <li>Quarterly and annual reports (10-Q, 10-K) get a one-paragraph summary by Claude Sonnet, written after it reads the whole report, financial statements included. Before a summary is kept, the company, form and period it reports from the cover page must match EDGAR's records. Earnings releases get a summary from the press release and the company's XBRL financial data.</li>
+    <li>Quarterly and annual reports (10-Q, 10-K) get a one-paragraph summary by Claude Sonnet, written after it reads the whole report, financial statements included. Before a summary is kept, the company, form and period it reports from the cover page must match EDGAR's records. Earnings releases get a summary from the press release and the company's XBRL financial data. Every figure in a summary is then looked up in the filing, and a summary with a figure that isn't there is held back. That catches many wrong numbers, not all of them.</li>
     <li>Notable events, such as leadership changes, deals, restatements, large ownership stakes and late-filing notices, are listed with a factual headline taken from the filing's own data and a link to EDGAR. Every other filing is one click away on EDGAR from each company page.</li>
     <li>Related reports are linked both ways: amendments and originals, earnings releases and the quarterly report that follows.</li>
     <li>A weekly digest ranks the week's developments. The site is static HTML published on GitHub Pages.</li>

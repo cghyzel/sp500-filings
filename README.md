@@ -7,7 +7,7 @@ Public SEC filings by the 10 largest S&P 500 companies, explained and summarized
 
 - **Weekly digest** of major developments, ranked from 8-K items, form types and summary importance.
 - **One-paragraph summaries** of 10-K and 10-Q reports, written by Claude Sonnet after reading the whole document
-  (checked against the cover page before saving), and of earnings releases;
+  (checked against the cover page, and every figure looked up in the filing, before saving), and of earnings releases;
   notable events (leadership changes, deals, large ownership stakes, late filings) listed with a link to EDGAR;
   every other filing is linked on EDGAR from each company page, not stored.
 - **Links both ways** between related filings: amendment ↔ original and earnings 8-K ↔ 10-Q/10-K;

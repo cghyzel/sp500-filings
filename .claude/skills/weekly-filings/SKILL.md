@@ -53,9 +53,12 @@ Skip this step if the pipeline already wrote the summaries through the API.
    reports in one context, and don't read document.txt in the main session.
 3. `python -m pipeline.summaries apply <acc> [<acc> ...]` checks and saves each answer. It rejects an
    answer whose verification codes don't match (the document wasn't read to the end), whose cover-page
-   facts don't match EDGAR, or whose summary isn't one paragraph of about 150-250 words (earnings
+   facts don't match EDGAR, that states a figure the filing doesn't contain, or whose summary isn't one paragraph of about 150-250 words (earnings
    releases: 1-2 paragraphs). For a rejection, delete that `answer.json`, start a fresh subagent with the
    rejection reason added to its prompt, and apply again. After a second rejection leave it pending.
+   If a "figures not found" figure is really supported by the filing in another form (look it up in
+   document.txt), save it with `apply <acc> --figures-ok` and name the figure in the report. Never use the
+   flag without checking.
 4. Weekly digests: `python -m pipeline.summaries status` lists weeks without a written digest. For each
    (this one is small; do it yourself), run `python -m pipeline.summaries digest-input <week>`, follow its
    instructions using only the facts it gives, write the JSON to `.cache/summary-jobs/digest-<week>.json`,

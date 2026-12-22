@@ -82,7 +82,7 @@ acquisition 2.01 / change in control 5.01 / SC 13D / S-4 / DEFM14A / NT 10-K = 7
 
 ### 5.2 Proof of reading (read check)
 
-A 10-K/10-Q summary is saved only if it passes these checks; otherwise the report stays "Summary pending" with the
+A 10-K/10-Q summary is saved only if it passes these checks (earnings releases: 4 and 5); otherwise the report stays "Summary pending" with the
 reason logged.
 
 1. **Right document** (`extract.report_document`): the text is at least 20,000 characters and its cover page says
@@ -93,7 +93,14 @@ reason logged.
 3. **Read to the end** (both paths, `summarize.with_codes`): three verification codes are inserted into the
    text at one third, two thirds and the very end. The answer must return all three. On the agent path only their SHA-256
    hashes are stored for checking. Good evidence of a full read, not proof, and it says nothing about accuracy.
-4. **Shape:** one paragraph of 130–280 words (earnings releases 100–360).
+4. **Figures** (both paths, and earnings releases too; `figures.py`): every amount, percentage and count in the headline
+   and summary must be in the filing's text or key numbers, allowing for units and rounding. A change between two nearby
+   amounts, or a sum of two written together, also counts. On the agent path `summaries apply --figures-ok` saves a
+   summary anyway, after a person has checked the figure. `summaries figures` rechecks every saved summary.
+   *Limits:* it shows a number is in the filing, not that it's used correctly. In a test on the 21 summaries of
+   2026-12-22 (660 figures, all found), it caught about 70% of figures altered at random by 3–30%: about 80% of
+   counts, 70% of amounts and 64% of percentages, since long filings contain many numbers.
+5. **Shape:** one paragraph of 130–280 words (earnings releases 100–360).
 
 ### 5.3 Two ways to run the summaries
 
@@ -258,7 +265,7 @@ credentials, and expect the first backfill to take hours under the SEC's 8 reque
 
 ## 13. Acceptance checks
 
-- `pytest` passes (21 tests: parsing, tiers, weekly pages, read check, agent summary path, digest links, quote widgets,
+- `pytest` passes (39 tests: parsing, tiers, weekly pages, read check, agent summary path, digest links, quote widgets,
   exchange lookup, no search page).
 - Every 10-K/10-Q on the site has a summary with a passing read check, or shows "Summary pending" with a logged reason.
 - Every major report page links to its EDGAR original; every notable event links to EDGAR.

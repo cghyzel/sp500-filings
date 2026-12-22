@@ -5,6 +5,7 @@ checks each answer before saving it:
 
     python -m pipeline.summaries export                  # write jobs for every pending major report
     python -m pipeline.summaries apply <acc>             # validate the job's answer.json and save it
+    python -m pipeline.summaries figures                 # recheck the figures in every saved summary
     python -m pipeline.summaries digest-input <week>     # the week's ranked filings, for the digest
     python -m pipeline.summaries apply-digest <week>     # validate the week's digest answer and save it
     python -m pipeline.summaries status                  # pending reports and weeks
@@ -13,7 +14,8 @@ Each job folder (.cache/summary-jobs/<acc>/) holds document.txt (the full filing
 instructions for the reading agent) and, once written, answer.json. For 10-K/10-Q/20-F/40-F reports,
 document.txt carries three verification codes (a third of the way in, two thirds, and at the end);
 the answer must quote all three, which shows the agent read to the end, and the cover-page facts it
-reports must match EDGAR's record (see summarize.read_check_problem).
+reports must match EDGAR's record (see summarize.read_check_problem). Every figure in any summary must
+be in its filing (see figures.py); --figures-ok saves one anyway, after checking the figures by hand.
 """
 from __future__ import annotations
 
@@ -24,10 +26,10 @@ import re
 import shutil
 import sys
 
-from . import config, digest, extract, fetch, forms
+from . import config, digest, extract, fetch, figures, forms
 from .build_site import load_records
 from .edgar import Edgar
-from .summarize import MAJOR_INSTRUCTIONS, REPORT_INSTRUCTIONS, SYSTEM, Summarizer, clean_codes, read_check_problem, with_codes
+from .summarize import MAJOR_INSTRUCTIONS, REPORT_INSTRUCTIONS, SYSTEM, Summarizer, clean_codes, figure_problem, read_check_problem, with_codes
 
 JOBS = config.CACHE / "summary-jobs"
 LINE_WIDTH = 400          # the Read tool truncates very long lines, so wrap them
@@ -168,7 +170,28 @@ def check_answer(rec: dict, meta: dict, ans: dict) -> str | None:
     return None
 
 
-def apply(acc: str, model: str = "claude-sonnet-5-5") -> str:
+def _document(acc: str) -> str:
+    """The job's filing text, without the verification codes."""
+    text = (JOBS / acc / "document.txt").read_text(encoding="utf-8")
+    return re.sub(r"\[\[verification code [ABC]: \S+\]\]\n?", "", text)
+
+
+def check_saved_figures() -> list[str]:
+    """Recheck saved summaries against the filing texts still in the job cache."""
+    out = []
+    for r in load_records():
+        if not r.get("summary"):
+            continue
+        name = f"{r['acc']} {r['ticker']} {r['form']} {r['date']}"
+        if not (JOBS / r["acc"] / "document.txt").exists():
+            out.append(f"{name}: not checked, no filing text in the cache")
+            continue
+        res = figures.check(f"{r['headline']}\n{r['summary']}", figures.Source(_document(r["acc"]), r.get("key_numbers")))
+        out.append(f"{name}: {figures.problem(res) or 'ok'} ({res['figures']} figures, {res['computed']} computed)")
+    return out
+
+
+def apply(acc: str, model: str = "claude-sonnet-5-5", figures_ok: bool = False) -> str:
     folder = JOBS / acc
     meta = json.loads((folder / "meta.json").read_text(encoding="utf-8"))
     rec = fetch.load_existing(meta["date"], acc)
@@ -181,6 +204,8 @@ def apply(acc: str, model: str = "claude-sonnet-5-5") -> str:
     except json.JSONDecodeError as e:
         return f"{acc}: answer.json is not valid JSON ({e})"
     problem = check_answer(rec, meta, ans)
+    if not problem and not figures_ok:
+        problem = figure_problem(ans, _document(acc), rec.get("key_numbers") or [])
     if problem:
         return f"{acc}: REJECTED: {problem}"
     rec.update(headline=ans["headline"].strip(), summary=ans["summary"].strip(), importance=ans["importance"],
@@ -239,6 +264,8 @@ def main(argv: list[str] | None = None) -> int:
     a = sub.add_parser("apply")
     a.add_argument("accs", nargs="+")
     a.add_argument("--model", default="claude-sonnet-5-5")
+    a.add_argument("--figures-ok", action="store_true", help="save even if a figure isn't found; check it by hand first")
+    sub.add_parser("figures")
     di = sub.add_parser("digest-input")
     di.add_argument("week")
     ad = sub.add_parser("apply-digest")
@@ -250,9 +277,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "export":
         print(json.dumps(export(Edgar(), args.accs or None), indent=1))
     elif args.cmd == "apply":
-        results = [apply(acc, args.model) for acc in args.accs]
+        results = [apply(acc, args.model, args.figures_ok) for acc in args.accs]
         print("\n".join(results))
         return 0 if all(": saved " in r for r in results) else 1
+    elif args.cmd == "figures":
+        results = check_saved_figures()
+        print("\n".join(results))
+        return 1 if any("not found" in r for r in results) else 0
     elif args.cmd == "digest-input":
         print(json.dumps(digest_input(args.week), indent=1, ensure_ascii=False))
     elif args.cmd == "apply-digest":

@@ -6,7 +6,7 @@ import os
 import re
 import secrets
 
-from . import forms
+from . import figures, forms
 from .extract import fmt_number
 
 SCHEMA = {
@@ -180,7 +180,7 @@ class Summarizer:
         if not res:
             return None
         problem = ("verification codes don't match" if clean_codes(res) != codes
-                   else read_check_problem(rec, res["document_check"]))
+                   else read_check_problem(rec, res["document_check"]) or figure_problem(res, doc["text"], numbers))
         res.pop("verification_codes", None)
         if problem:
             self.log(f"  {rec['ticker']} {rec['form']} {rec['date']}: read check failed ({problem}); left pending")
@@ -211,7 +211,12 @@ class Summarizer:
             f"<filing_text>\n{text}\n</filing_text>"
         )
         model = self.models["major"] if major else self.models["routine"]
-        return self._call(model, prompt, 8000 if major else 2000, "medium" if major else "low")
+        res = self._call(model, prompt, 8000 if major else 2000, "medium" if major else "low")
+        problem = res and figure_problem(res, text, numbers)
+        if problem:
+            self.log(f"  {rec['ticker']} {rec['form']} {rec['date']}: {problem}; left pending")
+            return None
+        return res
 
     def digest(self, week: str, items: list[dict]) -> dict | None:
         if not self.enabled or not items:
@@ -239,6 +244,12 @@ def with_codes(lines: list[str]) -> tuple[list[str], list[str]]:
     for pos, label, code in sorted(zip([n, 2 * n // 3, n // 3], "CBA", codes[::-1]), reverse=True):
         out.insert(pos, f"[[verification code {label}: {code}]]")
     return out, codes
+
+
+def figure_problem(answer: dict, text: str, numbers: list[dict]) -> str | None:
+    """Why the answer's figures can't be trusted, or None if the filing contains all of them."""
+    source = figures.Source(text, numbers)
+    return figures.problem(figures.check(f"{answer['headline']}\n{answer['summary']}", source))
 
 
 def clean_codes(answer: dict) -> list[str]:
