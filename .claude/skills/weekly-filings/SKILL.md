@@ -63,6 +63,8 @@ Skip this step if the pipeline already wrote the summaries through the API.
    (this one is small; do it yourself), run `python -m pipeline.summaries digest-input <week>`, follow its
    instructions using only the facts it gives, write the JSON to `.cache/summary-jobs/digest-<week>.json`,
    and run `python -m pipeline.summaries apply-digest <week> .cache/summary-jobs/digest-<week>.json`.
+   It rejects figures that aren't in the top filings' summaries: fix the text. Use `--figures-ok` only after
+   looking the figure up, and name it in the report.
 5. `python -m pipeline.run --site-only` rebuilds the site with the new summaries.
 
 ## 3. Check the result

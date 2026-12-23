@@ -56,6 +56,7 @@ def summarize_records(edgar: Edgar, summ: Summarizer, recs: list[dict], force: b
         if res:
             r.update(headline=res["headline"], summary=res["summary"], importance=res["importance"],
                      tags=res["tags"][:5], model=res.get("model"), auto_headline=False)
+            r.pop("figures_override", None)  # this summary passed the figure check
             if "read_check" in res:
                 r["read_check"] = res["read_check"]
             done += 1

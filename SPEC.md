@@ -96,10 +96,13 @@ reason logged.
 4. **Figures** (both paths, and earnings releases too; `figures.py`): every amount, percentage and count in the headline
    and summary must be in the filing's text or key numbers, allowing for units and rounding. A change between two nearby
    amounts, or a sum of two written together, also counts. On the agent path `summaries apply --figures-ok` saves a
-   summary anyway, after a person has checked the figure. `summaries figures` rechecks every saved summary.
+   summary anyway, after whoever runs it (a person or the agent) has looked the figure up in the filing; the
+   figures not found are recorded on the record as `figures_override`. `summaries figures` rechecks every saved
+   summary and digest.
    *Limits:* it shows a number is in the filing, not that it's used correctly. In a test on the 21 summaries of
    2026-12-22 (660 figures, all found), it caught about 70% of figures altered at random by 3–30%: about 80% of
    counts, 70% of amounts and 64% of percentages, since long filings contain many numbers.
+   Small round amounts match by chance most easily, and figures stated in words ("tripled") aren't checked.
 5. **Shape:** one paragraph of 130–280 words (earnings releases 100–360).
 
 ### 5.3 Two ways to run the summaries
@@ -121,6 +124,8 @@ One per ISO week (`data/digests/<week>.json`, `pipeline/digest.py`):
 - the top filings of the week (score > 1, up to 12);
 - filing counts by day, by form and by company, from `data/counts/`.
 
+A written digest is saved only if its figures are in the headlines, summaries and key numbers of the top filings
+(the same check, `digest.figure_check`); `apply-digest --figures-ok` overrides it and records `figures_override`.
 An existing written digest is kept when the week's set of filings hasn't changed.
 
 ## 7. Website
@@ -265,7 +270,7 @@ credentials, and expect the first backfill to take hours under the SEC's 8 reque
 
 ## 13. Acceptance checks
 
-- `pytest` passes (39 tests: parsing, tiers, weekly pages, read check, agent summary path, digest links, quote widgets,
+- `pytest` passes (42 tests: parsing, tiers, weekly pages, read check, agent summary path, digest links, quote widgets,
   exchange lookup, no search page).
 - Every 10-K/10-Q on the site has a summary with a passing read check, or shows "Summary pending" with a logged reason.
 - Every major report page links to its EDGAR original; every notable event links to EDGAR.

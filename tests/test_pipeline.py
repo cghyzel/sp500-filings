@@ -342,8 +342,10 @@ def test_agent_summary_path(tmp_path, monkeypatch):
     invented = " ".join(["word"] * 180) + " Margin was 41.7%."
     assert "41.7%" in attempt(summary=invented)
     assert fetch.load_existing(rec["date"], rec["acc"]).get("summary") is None
-    assert ": saved " in summaries.apply(rec["acc"], figures_ok=True)  # checked by hand
+    assert ": saved " in summaries.apply(rec["acc"], figures_ok=True)  # looked up by whoever ran it
+    assert fetch.load_existing(rec["date"], rec["acc"])["figures_override"] == ["41.7%"]
     assert ": saved " in attempt()
+    assert "figures_override" not in fetch.load_existing(rec["date"], rec["acc"])
     saved = fetch.load_existing(rec["date"], rec["acc"])
     assert saved["read_check"]["period_end"] == "2026-09-30" and saved["headline"] == "Example Corp grows revenue"
     assert summaries.pending([forms.prepare(saved)]) == []
@@ -376,12 +378,21 @@ def test_figures_found(claim):
 @pytest.mark.parametrize("claim, missing", [
     ("Revenue was $46.60 billion.", "$46.60 billion"), ("Revenue was $64.61 billion.", "$64.61 billion"),
     ("Revenue was $64.6 million.", "$64.6 million"),   # right digits, wrong unit
+    ("Revenue was $2026 million.", "$2026 million"),   # not a year
+    ("In June 45% of sales were direct.", "45%"),      # not a date
     ("Revenue rose 29% to $64.6 billion.", "29%"), ("Costs rose 86%.", "86%"),
     ("It delivered 468,532 units.", "468,532"), ("It guided to $73-79 billion.", "$73-79 billion"),
 ])
 def test_figures_missing(claim, missing):
     res = figures.check(claim, figures.Source(FIGURES_TEXT))
     assert res["missing"] == [missing] and missing in figures.problem(res)
+
+
+def test_digest_figures():
+    top = [{"headline": "Revenue rises to $64.6 billion", "summary": "Net income was $12 billion, up 26%."}]
+    ok = {"headline": "A $64.6 billion quarter", "summary": "Acme: net income of $12 billion, up 26% [0]."}
+    assert digest.figure_check(ok, top)["missing"] == []
+    assert digest.figure_check({**ok, "summary": "Acme: net income of $21 billion [0]."}, top)["missing"] == ["$21 billion"]
 
 
 def test_quote_widgets(built_site):

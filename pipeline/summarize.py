@@ -246,10 +246,14 @@ def with_codes(lines: list[str]) -> tuple[list[str], list[str]]:
     return out, codes
 
 
+def figure_check(answer: dict, text: str, numbers: list[dict]) -> dict:
+    """figures.check of the answer's headline and summary against the filing."""
+    return figures.check(f"{answer['headline']}\n{answer['summary']}", figures.Source(text, numbers))
+
+
 def figure_problem(answer: dict, text: str, numbers: list[dict]) -> str | None:
     """Why the answer's figures can't be trusted, or None if the filing contains all of them."""
-    source = figures.Source(text, numbers)
-    return figures.problem(figures.check(f"{answer['headline']}\n{answer['summary']}", source))
+    return figures.problem(figure_check(answer, text, numbers))
 
 
 def clean_codes(answer: dict) -> list[str]:

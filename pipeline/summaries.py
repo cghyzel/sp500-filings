@@ -15,7 +15,8 @@ instructions for the reading agent) and, once written, answer.json. For 10-K/10-
 document.txt carries three verification codes (a third of the way in, two thirds, and at the end);
 the answer must quote all three, which shows the agent read to the end, and the cover-page facts it
 reports must match EDGAR's record (see summarize.read_check_problem). Every figure in any summary must
-be in its filing (see figures.py); --figures-ok saves one anyway, after checking the figures by hand.
+be in its filing (see figures.py), and every figure in a digest must be in the summaries it was written
+from. --figures-ok saves one anyway, after looking the figures up, and records them as figures_override.
 """
 from __future__ import annotations
 
@@ -29,7 +30,7 @@ import sys
 from . import config, digest, extract, fetch, figures, forms
 from .build_site import load_records
 from .edgar import Edgar
-from .summarize import MAJOR_INSTRUCTIONS, REPORT_INSTRUCTIONS, SYSTEM, Summarizer, clean_codes, figure_problem, read_check_problem, with_codes
+from .summarize import MAJOR_INSTRUCTIONS, REPORT_INSTRUCTIONS, SYSTEM, Summarizer, clean_codes, figure_check, read_check_problem, with_codes
 
 JOBS = config.CACHE / "summary-jobs"
 LINE_WIDTH = 400          # the Read tool truncates very long lines, so wrap them
@@ -188,6 +189,13 @@ def check_saved_figures() -> list[str]:
             continue
         res = figures.check(f"{r['headline']}\n{r['summary']}", figures.Source(_document(r["acc"]), r.get("key_numbers")))
         out.append(f"{name}: {figures.problem(res) or 'ok'} ({res['figures']} figures, {res['computed']} computed)")
+    records = load_records()
+    for week in sorted({digest.week_id(r["date"]) for r in records}):
+        d = digest.load(week)
+        if d and d.get("ai"):
+            top = digest.top_filings([r for r in records if digest.week_id(r["date"]) == week])
+            res = digest.figure_check(d, top)
+            out.append(f"digest {week}: {figures.problem(res) or 'ok'} ({res['figures']} figures)")
     return out
 
 
@@ -204,14 +212,20 @@ def apply(acc: str, model: str = "claude-sonnet-5-5", figures_ok: bool = False) 
     except json.JSONDecodeError as e:
         return f"{acc}: answer.json is not valid JSON ({e})"
     problem = check_answer(rec, meta, ans)
-    if not problem and not figures_ok:
-        problem = figure_problem(ans, _document(acc), rec.get("key_numbers") or [])
+    unfound = []
+    if not problem:
+        checked = figure_check(ans, _document(acc), rec.get("key_numbers") or [])
+        unfound = checked["missing"]
+        problem = None if figures_ok else figures.problem(checked)
     if problem:
         return f"{acc}: REJECTED: {problem}"
     rec.update(headline=ans["headline"].strip(), summary=ans["summary"].strip(), importance=ans["importance"],
                tags=[str(t) for t in ans["tags"][:5]], model=model, auto_headline=False)
     if meta["report"]:
         rec["read_check"] = {**ans["document_check"], "chars": meta["chars"], "truncated": meta["truncated"]}
+    rec.pop("figures_override", None)
+    if unfound:
+        rec["figures_override"] = unfound
     fetch.save(rec)
     return f"{acc}: saved {rec['ticker']} {rec['form']}: {rec['headline']}"
 
@@ -233,7 +247,7 @@ def digest_input(week: str) -> dict:
     }
 
 
-def apply_digest(week: str, answer_path: str, model: str = "claude-sonnet-5-5") -> str:
+def apply_digest(week: str, answer_path: str, model: str = "claude-sonnet-5-5", figures_ok: bool = False) -> str:
     ans = json.loads(open(answer_path, encoding="utf-8").read())
     if not isinstance(ans.get("headline"), str) or not isinstance(ans.get("summary"), str):
         return f"{week}: REJECTED: needs 'headline' and 'summary' strings"
@@ -242,7 +256,12 @@ def apply_digest(week: str, answer_path: str, model: str = "claude-sonnet-5-5") 
     if not refs or max(refs) >= n:
         return f"{week}: REJECTED: references must be [0]-[{n - 1}]"
     recs = [r for r in load_records() if digest.week_id(r["date"]) == week]
+    checked = digest.figure_check(ans, digest.top_filings(recs))
+    if checked["missing"] and not figures_ok:
+        return f"{week}: REJECTED: {figures.problem(checked)}"
     d = digest.build(week, recs, digest.week_counts(week), None, force=True)
+    if checked["missing"]:
+        d["figures_override"] = checked["missing"]
     d.update(headline=ans["headline"].strip(), summary=ans["summary"].strip(), ai=True, model=model)
     digest.digest_path(week).write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding="utf-8")
     return f"{week}: saved digest: {d['headline']}"
@@ -264,7 +283,7 @@ def main(argv: list[str] | None = None) -> int:
     a = sub.add_parser("apply")
     a.add_argument("accs", nargs="+")
     a.add_argument("--model", default="claude-sonnet-5-5")
-    a.add_argument("--figures-ok", action="store_true", help="save even if a figure isn't found; check it by hand first")
+    a.add_argument("--figures-ok", action="store_true", help="save even if a figure isn't found; look it up first")
     sub.add_parser("figures")
     di = sub.add_parser("digest-input")
     di.add_argument("week")
@@ -272,6 +291,7 @@ def main(argv: list[str] | None = None) -> int:
     ad.add_argument("week")
     ad.add_argument("answer")
     ad.add_argument("--model", default="claude-sonnet-5-5")
+    ad.add_argument("--figures-ok", action="store_true", help="save even if a figure isn't found; look it up first")
     sub.add_parser("status")
     args = ap.parse_args(argv)
     if args.cmd == "export":
@@ -287,7 +307,7 @@ def main(argv: list[str] | None = None) -> int:
     elif args.cmd == "digest-input":
         print(json.dumps(digest_input(args.week), indent=1, ensure_ascii=False))
     elif args.cmd == "apply-digest":
-        r = apply_digest(args.week, args.answer, args.model)
+        r = apply_digest(args.week, args.answer, args.model, args.figures_ok)
         print(r)
         return 1 if "REJECTED" in r else 0
     else:

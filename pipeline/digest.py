@@ -3,8 +3,9 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 
-from . import config, forms
+from . import config, figures, forms
 
 
 def score(rec: dict) -> float:
@@ -77,6 +78,14 @@ def load(week: str) -> dict | None:
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
+def figure_check(answer: dict, top: list[dict]) -> dict:
+    """figures.check of a written digest against what it was written from: the top filings' headlines,
+    summaries and key numbers. References like [3] aren't figures."""
+    text = "\n".join(f"{r.get('headline') or r.get('form_desc', '')}\n{r.get('summary') or ''}" for r in top)
+    source = figures.Source(text, [n for r in top for n in r.get("key_numbers") or []])
+    return figures.check(re.sub(r"\[\d+\]", "", f"{answer['headline']}\n{answer['summary']}"), source)
+
+
 def build(week: str, recs: list[dict], counts: dict, summarizer, force: bool = False) -> dict:
     """`recs` are the week's major reports and notable events; `counts` covers every filing that week."""
     top = top_filings(recs)
@@ -92,6 +101,10 @@ def build(week: str, recs: list[dict], counts: dict, summarizer, force: bool = F
          "by_ticker": counts.get("by_ticker", {}), "by_day": counts.get("by_day", {}),
          "ai": False, "headline": None, "summary": None}
     res = summarizer.digest(week_label(week), top) if summarizer and summarizer.enabled else None
+    problem = res and figures.problem(figure_check(res, top))
+    if problem:
+        print(f"  digest {week}: {problem}; left unwritten")
+        res = None
     if res:
         d.update(headline=res["headline"], summary=res["summary"], ai=True, model=res.get("model"))
     elif top:

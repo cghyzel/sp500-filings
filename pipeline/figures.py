@@ -20,11 +20,14 @@ _NUM = r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?|\.\d+"
 _TO = r"(?:[-–]|\s(?:to|[-–])\s)"  # "15-17%" or "$18 to $19", but not the table cells "486,532 -2%"
 _WORD = r"thousand|million|billion|trillion"
 _MONTH = r"(?:Jan|Feb|Mar|Apr|May|June?|July?|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?"
+_UNIT = rf"(?:percent\b|(?:{_WORD})\b)"
 NEARBY = 6  # how many numbers ahead to look for the other half of a computed change
 
 # Numbers that name something instead of measuring it.
 _NAMES = re.compile(
-    rf"\b{_MONTH}\s+\d{{1,2}}(?:,?\s+\d{{4}})?\b|\b(?:19|20)\d\d\b(?!,\d)|\bFY\s?\d+\b|\bQ[1-4]\b"
+    # A day or year followed by a unit, or a year after "$", is a figure: "In June 45%", "$2026 million".
+    rf"\b{_MONTH}\s+\d{{1,2}}(?![\d%]|\.\d|\s?{_UNIT})(?:,?\s+\d{{4}}\b)?"
+    rf"|(?<!\$)\b(?:19|20)\d\d\b(?!,\d|\.\d|%|\s?{_UNIT})|\bFY\s?\d+\b|\bQ[1-4]\b"
     r"|\b(?:10|20|40|8|6)-[KQF](?:/A)?\b|\b(?:Items?|Exhibits?|Section|Rule|Note|Part|Level|Tier|Model|Schedule|Phase)\s+\d[\d.]*[A-Z]?\b"
     r"|\b\d{1,2}:\d\d\b|\b\d+-(?:year|month|week|day|for)\b|\b[A-Za-z]+\d[\w.]*\b")
 _CLAIM = re.compile(
