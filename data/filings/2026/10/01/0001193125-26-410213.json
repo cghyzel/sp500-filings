@@ -6,7 +6,7 @@
  "form": "SCHEDULE 13D/A",
  "date": "2026-10-01",
  "category": "insider",
- "form_desc": "Activist stake above 5% with intent to influence.",
+ "form_desc": "Stake above 5% whose holder may seek influence, or doesn't qualify for the shorter Schedule 13G.",
  "url_index": "https://www.sec.gov/Archives/edgar/data/19617/000119312526410213/0001193125-26-410213-index.htm",
  "items": [],
  "period": null,
@@ -79,7 +79,7 @@
  "tier": "standard",
  "url_primary": "https://www.sec.gov/Archives/edgar/data/19617/000119312526410213/xslSCHEDULE_13D_X02/primary_doc.xml",
  "about": "Blackrock Muniholdings Fund, Inc.",
- "headline": "JPMorgan Chase reports an activist stake in Blackrock Muniholdings Fund, Inc. (amended)",
+ "headline": "JPMorgan Chase reports a stake in Blackrock Muniholdings Fund, Inc. (Schedule 13D, amended)",
  "auto_headline": true,
  "links": [],
  "referenced_by": []

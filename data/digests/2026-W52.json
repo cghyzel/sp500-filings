@@ -11,23 +11,26 @@
  "accs": [
   "0001193125-26-505717"
  ],
- "count": 145,
+ "count": 278,
  "by_form": {
-  "144": 4,
+  "144": 7,
   "3": 1,
-  "424B2": 134,
-  "FWP": 5,
-  "SCHEDULE 13D/A": 1
+  "424B2": 256,
+  "FWP": 7,
+  "SCHEDULE 13D/A": 1,
+  "4": 6
  },
  "by_ticker": {
-  "AVGO": 3,
-  "META": 1,
+  "AVGO": 9,
+  "META": 2,
   "BRK.B": 2,
-  "JPM": 139
+  "JPM": 263,
+  "AAPL": 2
  },
  "by_day": {
   "2026-12-21": 60,
-  "2026-12-22": 85
+  "2026-12-22": 113,
+  "2026-12-23": 105
  },
  "ai": true,
  "headline": "Estate of Warren E. Buffett files amended Schedule 13D on Berkshire Hathaway",

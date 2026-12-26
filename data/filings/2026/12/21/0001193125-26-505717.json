@@ -6,7 +6,7 @@
  "form": "SCHEDULE 13D/A",
  "date": "2026-12-21",
  "category": "insider",
- "form_desc": "Activist stake above 5% with intent to influence.",
+ "form_desc": "Stake above 5% whose holder may seek influence, or doesn't qualify for the shorter Schedule 13G.",
  "url_index": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/0001193125-26-505717-index.htm",
  "items": [],
  "period": null,
@@ -57,7 +57,7 @@
  ],
  "tier": "standard",
  "url_primary": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml",
- "headline": "Estate of Warren E. Buffett, Deceased, Personal Corepresentatives reports an activist stake in Berkshire Hathaway (amended)",
+ "headline": "Estate of Warren E. Buffett, Deceased, Personal Corepresentatives reports a stake in Berkshire Hathaway (Schedule 13D, amended)",
  "auto_headline": true,
  "links": [],
  "referenced_by": []
